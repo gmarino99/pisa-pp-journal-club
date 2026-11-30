@@ -7,11 +7,6 @@
         "title": "Learning from one-point correlators: new observables at LEP",
         "minutes": 20,
         "slides": "data/talks/2026-11-24-marino-correlators.html"
-      },
-      {
-        "speaker": "Mateusz Duch",
-        "title": "Cosmological vacuum selection in dynamical symmetry breaking at zero vacuum energy",
-        "minutes": 15
       }
     ],
     "papers": [
@@ -27,7 +22,13 @@
   },
   {
     "date": "2026-12-01",
-    "talks": [],
+    "talks": [
+      {
+        "speaker": "Mateusz Duch",
+        "title": "Cosmological vacuum selection in dynamical symmetry breaking at zero vacuum energy",
+        "minutes": 15
+      }
+    ],
     "papers": [
       "2611.31587",
       "2611.30113",
@@ -35,7 +36,8 @@
       "2611.33295",
       "2611.30487"
     ],
-    "notes": ""
+    "notes": "",
+    "room": "Room 230"
   },
   {
     "date": "2026-12-08",
