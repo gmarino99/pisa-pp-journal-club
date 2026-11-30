@@ -380,6 +380,12 @@
     "interest": [
       "Ferraz",
       "Strumia"
+    ],
+    "explain": [
+      "Question: can dark matter coupled only through gravity be produced at all, and how heavy can it be?",
+      "Method: pair production by graviton exchange in collisions of runaway bubble walls from a transition of duration $1/\\beta$.",
+      "Result: a Dirac fermion reaches $Y_X\\simeq6.8\\times10^{-3}(H/\\beta)(T_{\\rm reh}/M_{\\rm P})^3$, flat in mass, giving dark matter up to about $10^{17}$ GeV.",
+      "Why it matters: it opens superheavy dark matter far above the reheating temperature, where freeze-in fails."
     ]
   },
   {
@@ -544,6 +550,12 @@
     "interest": [
       "Marino",
       "Zantedeschi"
+    ],
+    "explain": [
+      "Question: can binary pulsar orbits reveal ultralight dark matter coupled directly to ordinary matter?",
+      "Method: perturbed orbital elements grow secularly when the field frequency matches an orbital harmonic; fit NANOGrav 15 yr timing of 50 binaries, sampling the coupling with amplitude, phase and direction.",
+      "Result: constraints on a linear and a quadratic scalar coupling and on a $B-L$ vector, for masses between $10^{-23}$ and $10^{-18}$ eV.",
+      "Why it matters: it turns pulsar timing into a probe of ultralight dark matter couplings, complementary to other searches."
     ]
   },
   {
@@ -587,6 +599,12 @@
       "Barducci",
       "Buttazzo",
       "Korajac"
+    ],
+    "explain": [
+      "Question: how can an $e\\mu$-flavour-violating neutral scalar $X$ be probed at FCC-ee?",
+      "Method: study $e^+e^-\\to e^\\pm\\mu^\\mp X$ with $X\\to e^\\pm\\mu^\\mp$, split into charge-balanced and same-sign four-lepton channels, with detector simulation.",
+      "Result: the charge-balanced channel has a large prompt background, the same-sign channel a small one under benchmark assumptions, at $\\sqrt s=240$ GeV and 10.8 ab$^{-1}$.",
+      "Why it matters: charge-resolved final states make a clean search for lepton flavour violation beyond the Standard Model."
     ]
   },
   {
@@ -629,6 +647,12 @@
     "interest": [
       "Vichi",
       "Marino"
+    ],
+    "explain": [
+      "Question: which multi-point energy correlators are allowed by positivity of the energy flux, for sources of arbitrary spin?",
+      "Method: a family of positive operators $\\mathscr{E}^{(N,k)}$ gives outer bounds; linear programming over ensembles of collider events gives inner bounds.",
+      "Result: outer and inner bounds converge as numerical precision increases, and fix the allowed higher-point correlators once lower-point ones are given.",
+      "Why it matters: it maps the space of consistent collider observables, a bootstrap-style tool for QFT and for energy correlator studies."
     ]
   },
   {
@@ -858,6 +882,12 @@
       "Gaggero",
       "Juliano",
       "Trincherini"
+    ],
+    "explain": [
+      "Question: how does a dark matter halo around a black hole change the gravitational-wave ringdown?",
+      "Method: compute axial and polar quasinormal modes (fundamental plus three overtones) for a black hole in a relativistic Hernquist-type halo.",
+      "Result: at small compactness the modes follow the gravitational redshift law; most deviation at larger compactness comes from the horizon lapse factor of the background.",
+      "Why it matters: it separates geometry effects from matter response in ringdowns of black holes in astrophysical environments."
     ]
   },
   {

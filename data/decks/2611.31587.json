@@ -1,0 +1,171 @@
+{
+ "paper": "2611.31587",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Energy correlators in one slide",
+   "text": [
+    "An energy detector at angle $\\vec n$ measures the energy flux at infinity. Correlators of several detectors describe how energy is distributed in an event, with no need for jets."
+   ],
+   "math": [
+    "\\mathcal E(\\vec n)=\\lim_{r\\to\\infty}r^2\\!\\int dt\\; n^i\\,T^{0}{}_{i}(t,r\\vec n)",
+    "\\langle \\mathcal E(\\vec n_1)\\cdots\\mathcal E(\\vec n_N)\\rangle_{\\psi}"
+   ],
+   "figure": {
+    "type": "events",
+    "caption": "Energy flow in an event: collimated (left) versus isotropic (right). Schematic.",
+    "panels": [
+     {
+      "label": "Jets",
+      "mode": "jets"
+     },
+     {
+      "label": "Isotropic",
+      "mode": "isotropic"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Positivity: the starting point",
+   "text": [
+    "In a unitary QFT the energy flux detector is a positive operator (averaged null energy condition). Any state gives non-negative expectation values:"
+   ],
+   "math": [
+    "\\mathcal E(\\vec n)\\ge 0\\;\\Rightarrow\\;\\langle\\psi|\\mathcal E(\\vec n_1)\\cdots\\mathcal E(\\vec n_N)|\\psi\\rangle\\ge 0"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "A source creates a state, detectors measure its energy flux. Positivity holds for every state.",
+    "nodes": [
+     {
+      "id": "s",
+      "label": "source\n(any spin)",
+      "x": 14,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "e",
+      "label": "detectors\n$\\mathcal E(n_i)$",
+      "x": 52,
+      "y": 50,
+      "step": 1,
+      "accent": true
+     },
+     {
+      "id": "p",
+      "label": "$\\ge 0$",
+      "x": 88,
+      "y": 50,
+      "step": 2
+     }
+    ],
+    "edges": [
+     {
+      "from": "s",
+      "to": "e",
+      "label": "state"
+     },
+     {
+      "from": "e",
+      "to": "p",
+      "label": "expectation"
+     }
+    ]
+   }
+  },
+  {
+   "title": "A family of positive operators",
+   "text": [
+    "The paper develops a framework giving the full set of positivity bounds on multi-point energy correlators for sources of arbitrary spin. The constraints are organised in positive operators $\\mathscr{E}^{(N,k)}$ with $k=0,\\dots,\\lfloor N/2\\rfloor$."
+   ],
+   "math": [
+    "\\langle\\psi|\\mathscr{E}^{(N,k)}|\\psi\\rangle\\ge 0,\\qquad k=0,\\dots,\\lfloor N/2\\rfloor"
+   ]
+  },
+  {
+   "title": "Outer and inner bounds",
+   "text": [
+    "Two complementary approaches bracket the allowed region of correlators."
+   ],
+   "bullets": [
+    "Outer bounds: exclude any correlator that violates positivity of $\\mathscr{E}^{(N,k)}$",
+    "Inner bounds: construct ensembles of consistent collider events by linear programming",
+    "Both converge as numerical precision increases"
+   ],
+   "figure": {
+    "type": "hierarchy",
+    "caption": "Schematic: allowed correlators are squeezed between the inner and the outer bound.",
+    "sets": [
+     {
+      "label": "All correlators"
+     },
+     {
+      "label": "Outer bound: positivity of $\\mathscr{E}^{(N,k)}$"
+     },
+     {
+      "label": "Inner bound: LP event ensembles"
+     }
+    ]
+   }
+  },
+  {
+   "title": "What it buys us",
+   "bullets": [
+    "Characterises the allowed higher-point correlators once the lower-point correlators are determined",
+    "Gives necessary conditions that any measured or computed correlator must obey",
+    "Turns positivity into a practical numerical tool"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Lower-point data constrain the allowed range of higher-point correlators.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "2-pt, 3-pt\ncorrelators",
+      "x": 15,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "b",
+      "label": "positivity\nbounds",
+      "x": 50,
+      "y": 50,
+      "step": 1,
+      "accent": true
+     },
+     {
+      "id": "c",
+      "label": "allowed\nN-pt range",
+      "x": 85,
+      "y": 50,
+      "step": 2
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "constrain"
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How sharp can the bounds become for realistic QCD-like sources?",
+    "Could the bounds validate or flag energy-correlator computations and measurements, e.g. at LEP?",
+    "How do they relate to the conformal and S-matrix bootstrap?",
+    "Which spin structures give the strongest constraints?"
+   ]
+  }
+ ]
+}

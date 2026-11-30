@@ -1,0 +1,213 @@
+{
+ "paper": "2611.33295",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Ringdown and quasinormal modes",
+   "text": [
+    "After a merger the remnant black hole rings with damped oscillations: complex frequencies called quasinormal modes (QNMs), with overtones $n=0,1,2,\\dots$."
+   ],
+   "math": [
+    "h(t)\\sim\\sum_n A_n\\,e^{-i\\omega_n t},\\qquad \\omega_n=\\omega_n^R-i\\,\\omega_n^I"
+   ],
+   "figure": {
+    "type": "spectrum",
+    "caption": "Schematic: a vacuum QNM frequency (fixed) and its shift in an environment (moving).",
+    "xrange": [
+     0,
+     1
+    ],
+    "xlabel": "$\\omega M$ (arbitrary)",
+    "fixed": {
+     "x": 0.37,
+     "label": "vacuum Schwarzschild mode"
+    },
+    "moving": {
+     "from": 0.37,
+     "to": 0.55,
+     "label": "mode in a halo"
+    }
+   }
+  },
+  {
+   "title": "Matter around the black hole",
+   "text": [
+    "Matter changes the ringdown in two ways: through the background geometry and through the response of the matter itself."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Two effects of the environment on the ringdown.",
+    "nodes": [
+     {
+      "id": "e",
+      "label": "DM halo",
+      "x": 15,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "g",
+      "label": "background\ngeometry",
+      "x": 55,
+      "y": 25,
+      "step": 1,
+      "accent": true
+     },
+     {
+      "id": "m",
+      "label": "matter\nperturbation",
+      "x": 55,
+      "y": 75,
+      "step": 1
+     },
+     {
+      "id": "q",
+      "label": "QNM shift",
+      "x": 88,
+      "y": 50,
+      "step": 2
+     }
+    ],
+    "edges": [
+     {
+      "from": "e",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "e",
+      "to": "m",
+      "label": ""
+     },
+     {
+      "from": "g",
+      "to": "q",
+      "label": ""
+     },
+     {
+      "from": "m",
+      "to": "q",
+      "label": ""
+     }
+    ]
+   }
+  },
+  {
+   "title": "The set-up",
+   "text": [
+    "The black hole sits in a relativistic Hernquist-type dark matter halo. Axial and polar gravitational modes are computed for the fundamental mode and the first three overtones associated with the vacuum Schwarzschild spectrum. The polar sector couples metric and matter perturbations."
+   ],
+   "bullets": [
+    "Axial: metric perturbations",
+    "Polar: metric and matter perturbations coupled"
+   ]
+  },
+  {
+   "title": "The redshift law",
+   "text": [
+    "At small halo compactness both sectors follow the familiar gravitational redshift law: frequencies are rescaled by the redshift of the background at the mode location."
+   ],
+   "math": [
+    "\\omega\\;\\propto\\;\\sqrt{-g_{tt}}\\quad(\\text{redshift factor})"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic shape only (no numbers from the paper): the mode frequency departs from the redshift law as compactness grows.",
+    "xrange": [
+     0,
+     1
+    ],
+    "yrange": [
+     0,
+     1.2
+    ],
+    "xlabel": "halo compactness (arbitrary)",
+    "ylabel": "$\\omega/\\omega_{\\rm vac}$ (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0,
+        1
+       ],
+       [
+        0.25,
+        0.95
+       ],
+       [
+        0.5,
+        0.8
+       ],
+       [
+        0.75,
+        0.6
+       ],
+       [
+        1,
+        0.4
+       ]
+      ],
+      "label": "full result"
+     },
+     {
+      "points": [
+       [
+        0,
+        1
+       ],
+       [
+        0.25,
+        0.96
+       ],
+       [
+        0.5,
+        0.85
+       ],
+       [
+        0.75,
+        0.7
+       ],
+       [
+        1,
+        0.55
+       ]
+      ],
+      "label": "redshift law",
+      "dashed": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "Where the departure comes from",
+   "bullets": [
+    "Most of the departure at larger compactness is accounted for by the exact horizon lapse factor of the background",
+    "Only a residual departure is left, attributable to the other effects of the halo"
+   ],
+   "figure": {
+    "type": "hierarchy",
+    "caption": "Schematic decomposition of the shift of the mode frequency.",
+    "sets": [
+     {
+      "label": "Total deviation from vacuum ringdown"
+     },
+     {
+      "label": "Redshift law (small compactness)"
+     },
+     {
+      "label": "Horizon lapse factor of the background"
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Is a Hernquist profile realistic for the dark matter around real black holes?",
+    "Can ringdown observations separate geometry from matter response?",
+    "How do overtones help, given the debate on their detectability?",
+    "What changes for other environments such as accretion discs or ultralight clouds?"
+   ]
+  }
+ ]
+}

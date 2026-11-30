@@ -1,0 +1,196 @@
+{
+ "paper": "2611.30113",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "A dark particle that only feels gravity",
+   "text": [
+    "If the dark matter $X$ has no couplings except gravity, thermal production is hopeless. The paper asks whether non-thermal processes in the early Universe can still make it."
+   ],
+   "math": [
+    "\\Omega_X h^2\\propto m_X\\,Y_X,\\qquad Y_X=\\frac{n_X}{s}"
+   ],
+   "bullets": [
+    "Freeze-in needs a thermal bath hot enough to make $X$",
+    "For $m_X\\gg T_{\\rm reh}$ it fails"
+   ]
+  },
+  {
+   "title": "Bubbles and runaway walls",
+   "text": [
+    "In a first-order phase transition, bubbles of the new vacuum nucleate and expand. For runaway walls the wall keeps accelerating. The transition lasts a time of order $1/\\beta$, while the vacuum energy sets the Hubble rate $H$."
+   ],
+   "figure": {
+    "type": "potential",
+    "caption": "First-order transition: tunnelling through the barrier nucleates bubbles of the true vacuum.",
+    "barrierLabel": "barrier",
+    "tunnelLabel": "bubble nucleation"
+   }
+  },
+  {
+   "title": "Production by graviton exchange",
+   "text": [
+    "When two walls collide, the wall field oscillates and gravitons mediate pair production of $X$. The parameter $\nu$ of order one sets the wall-field excursion."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Wall collision producing a pair of $X$ through a graviton.",
+    "nodes": [
+     {
+      "id": "w1",
+      "label": "wall 1",
+      "x": 12,
+      "y": 25,
+      "step": 0
+     },
+     {
+      "id": "w2",
+      "label": "wall 2",
+      "x": 12,
+      "y": 75,
+      "step": 0
+     },
+     {
+      "id": "g",
+      "label": "graviton",
+      "x": 48,
+      "y": 50,
+      "step": 1,
+      "accent": true
+     },
+     {
+      "id": "x",
+      "label": "$X\\bar X$",
+      "x": 86,
+      "y": 50,
+      "step": 2
+     }
+    ],
+    "edges": [
+     {
+      "from": "w1",
+      "to": "g",
+      "label": "collide"
+     },
+     {
+      "from": "w2",
+      "to": "g",
+      "label": ""
+     },
+     {
+      "from": "g",
+      "to": "x",
+      "label": "$h_{\\mu\nu}$"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The yield",
+   "text": [
+    "$H$: Hubble rate of the vacuum energy; $T_{\\rm reh}$: reheating temperature; $M_{\\rm P}$: reduced Planck mass. The yield is flat up to masses near the bound above."
+   ],
+   "math": [
+    "Y_X\\simeq6.8\\times10^{-3}\\left(\\frac{H}{\\beta}\\right)\\left(\\frac{T_{\\rm reh}}{M_{\\rm P}}\\right)^{3}",
+    "m_X\\lesssim \\frac{(H/\\beta)\\,M_{\\rm P}}{\nu^{2}}"
+   ]
+  },
+  {
+   "title": "How the yield depends on mass",
+   "text": [
+    "The yield does not depend on the mass until the wall-field energy can no longer reach $2m_X$, then it drops."
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic shape only (no numbers from the paper): flat yield up to a mass near $(H/\\beta)M_{\\rm P}/\nu^2$, then a fall.",
+    "xlog": true,
+    "ylog": true,
+    "xrange": [
+     1,
+     1000
+    ],
+    "yrange": [
+     0.001,
+     10
+    ],
+    "xlabel": "$m_X$ (arbitrary units)",
+    "ylabel": "$Y_X$ (arbitrary units)",
+    "curves": [
+     {
+      "points": [
+       [
+        1,
+        1
+       ],
+       [
+        10,
+        1
+       ],
+       [
+        40,
+        1
+       ],
+       [
+        60,
+        0.6
+       ],
+       [
+        100,
+        0.1
+       ],
+       [
+        200,
+        0.01
+       ],
+       [
+        400,
+        0.002
+       ],
+       [
+        1000,
+        0.001
+       ]
+      ],
+      "label": "yield"
+     }
+    ],
+    "markers": [
+     {
+      "x": 50,
+      "y": 1,
+      "label": "$\\sim(H/\\beta)M_{\\rm P}/\nu^2$"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Result",
+   "bullets": [
+    "Gravity alone gives dark matter up to about $10^{17}$ GeV",
+    "Works at reheating temperatures far below the dark matter mass, where freeze-in fails",
+    "No coupling to the Standard Model needed"
+   ],
+   "figure": {
+    "type": "hierarchy",
+    "caption": "Schematic ordering of production regimes.",
+    "sets": [
+     {
+      "label": "Gravity-only production"
+     },
+     {
+      "label": "Freeze-in (needs $T_{\\rm reh}\\gtrsim m_X$)"
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Which phase transitions have runaway walls and small $\\beta/H$?",
+    "Are there observable signatures, e.g. gravitational waves from the same transition?",
+    "How robust is the estimate to the wall-field dynamics, i.e. to $\nu$?",
+    "Isocurvature and structure-formation constraints for such heavy relics?"
+   ]
+  }
+ ]
+}

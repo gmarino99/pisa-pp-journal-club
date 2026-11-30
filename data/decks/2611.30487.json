@@ -1,0 +1,185 @@
+{
+ "paper": "2611.30487",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Ultralight dark matter as an oscillating field",
+   "text": [
+    "For $m\\lesssim 10^{-18}$ eV the dark matter is a classical wave. Locally it oscillates at a frequency set by its mass, with amplitude fixed by the local density."
+   ],
+   "math": [
+    "\\phi(t)\\simeq\\frac{\\sqrt{2\\rho_{\\rm DM}}}{m}\\cos(mt+\\delta),\\qquad f=\\frac{mc^2}{h}\\approx 2.4\\times10^{14}\\,{\\rm Hz}\\left(\\frac{m}{\\rm eV}\\right)"
+   ],
+   "figure": {
+    "type": "waves",
+    "caption": "Density of a random superposition of waves: granules appear and move.",
+    "label": "|ψ|² granules"
+   }
+  },
+  {
+   "title": "Couplings to matter",
+   "text": [
+    "Three couplings are constrained: a linear and a quadratic universal coupling of a scalar to matter, and a vector field coupled to baryon minus lepton number ($B-L$)."
+   ],
+   "math": [
+    "\\mathcal L\\supset -\\,g_1\\,\\phi\\,\\mathcal O_{\\rm m}\\;-\\;g_2\\,\\phi^2\\,\\mathcal O_{\\rm m}\\;-\\;g_{B-L}\\,A_\\mu J^\\mu_{B-L}\\quad(\\text{schematic})"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "The field acts on the two bodies of the binary.",
+    "nodes": [
+     {
+      "id": "d",
+      "label": "ULDM field",
+      "x": 15,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "p",
+      "label": "pulsar",
+      "x": 55,
+      "y": 25,
+      "step": 1,
+      "accent": true
+     },
+     {
+      "id": "c",
+      "label": "companion",
+      "x": 55,
+      "y": 75,
+      "step": 1
+     },
+     {
+      "id": "o",
+      "label": "orbit\nperturbed",
+      "x": 88,
+      "y": 50,
+      "step": 2
+     }
+    ],
+    "edges": [
+     {
+      "from": "d",
+      "to": "p",
+      "label": ""
+     },
+     {
+      "from": "d",
+      "to": "c",
+      "label": ""
+     },
+     {
+      "from": "p",
+      "to": "o",
+      "label": ""
+     },
+     {
+      "from": "c",
+      "to": "o",
+      "label": ""
+     }
+    ]
+   }
+  },
+  {
+   "title": "Resonance with the orbit",
+   "text": [
+    "The orbital perturbation grows secularly when the field frequency matches a harmonic of the orbital motion:"
+   ],
+   "math": [
+    "f=\\frac{m c^2}{h}\\;\\simeq\\;k\\,\\frac{1}{P_b},\\qquad k=1,2,\\dots"
+   ],
+   "figure": {
+    "type": "spectrum",
+    "caption": "Schematic: a harmonic of the orbital frequency (fixed) and the field frequency scanned by the mass (moving).",
+    "xrange": [
+     0,
+     10
+    ],
+    "xlabel": "frequency (arbitrary)",
+    "fixed": {
+     "x": 5,
+     "label": "orbital harmonic $k/P_b$"
+    },
+    "moving": {
+     "from": 0.5,
+     "to": 9.5,
+     "label": "ULDM frequency $m/2\\pi$"
+    }
+   }
+  },
+  {
+   "title": "The analysis",
+   "text": [
+    "For each of the 50 binary pulsars of the NANOGrav 15 yr wideband data set, and for masses between $10^{-23}$ and $10^{-18}$ eV, the timing signature is built from the perturbed orbital elements. The coupling is then sampled together with the local amplitude, phase and direction of the field."
+   ],
+   "bullets": [
+    "The amplitude, phase and direction are nuisance parameters, as the field is stochastic",
+    "Constraints are placed on the three couplings"
+   ]
+  },
+  {
+   "title": "What comes out",
+   "text": [
+    "Upper limits on the three couplings as a function of the mass in the range $10^{-23}$ to $10^{-18}$ eV."
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic shape only (no numbers from the paper): a limit on the coupling versus the mass, with the excluded region above.",
+    "xlog": true,
+    "xrange": [
+     1e-23,
+     1e-18
+    ],
+    "yrange": [
+     0,
+     10
+    ],
+    "xlabel": "$m$ [eV]",
+    "ylabel": "coupling (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        1e-23,
+        8
+       ],
+       [
+        1e-22,
+        6
+       ],
+       [
+        1e-21,
+        4
+       ],
+       [
+        1e-20,
+        3
+       ],
+       [
+        1e-19,
+        2.5
+       ],
+       [
+        1e-18,
+        3.5
+       ]
+      ],
+      "label": "upper limit",
+      "fill": "above"
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How does this compare with PTA searches for ULDM-induced pulsar timing residuals?",
+    "Is the equivalence-principle test with binary pulsars competitive for the quadratic coupling?",
+    "How sensitive is the result to the local density and to granule structure?",
+    "Could future pulsar data extend the mass range?"
+   ]
+  }
+ ]
+}

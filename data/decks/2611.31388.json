@@ -1,0 +1,214 @@
+{
+ "paper": "2611.31388",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Lepton flavour violation with a scalar",
+   "text": [
+    "The Standard Model conserves lepton flavour. The paper considers a real neutral scalar $X$ with a single flavour off-diagonal coupling $h_{e\\mu}=h_{\\mu e}\\equiv h$."
+   ],
+   "math": [
+    "\\mathcal L\\supset -\\,h\\,X\\left(\\bar e\\,\\mu+\\bar\\mu\\, e\\right)"
+   ]
+  },
+  {
+   "title": "Production and decay",
+   "text": [
+    "The coupling induces associated production and a flavour-violating decay:"
+   ],
+   "math": [
+    "e^+e^-\\to e^\\pm\\mu^\\mp X,\\qquad X\\to e^\\pm\\mu^\\mp"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Process: associated production followed by $X\\to e\\mu$.",
+    "nodes": [
+     {
+      "id": "i",
+      "label": "$e^+e^-$",
+      "x": 12,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "p",
+      "label": "$e^\\pm\\mu^\\mp X$",
+      "x": 45,
+      "y": 50,
+      "step": 1,
+      "accent": true
+     },
+     {
+      "id": "d",
+      "label": "$X\\to e^\\pm\\mu^\\mp$",
+      "x": 85,
+      "y": 50,
+      "step": 2
+     }
+    ],
+    "edges": [
+     {
+      "from": "i",
+      "to": "p",
+      "label": "produce"
+     },
+     {
+      "from": "p",
+      "to": "d",
+      "label": "decay"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Charge-resolved four-lepton channels",
+   "text": [
+    "The final state has two electrons and two muons. Two categories:"
+   ],
+   "bullets": [
+    "Charge-balanced: $e^+e^-\\mu^+\\mu^-$, with a large prompt continuum background",
+    "Same-sign same-flavour: $e^\\pm e^\\pm\\mu^\\mp\\mu^\\mp$, with a small estimated background under the benchmark assumptions"
+   ],
+   "figure": {
+    "type": "events",
+    "caption": "Schematic: four-lepton topologies; no real events.",
+    "panels": [
+     {
+      "label": "Charge-balanced",
+      "mode": "jets"
+     },
+     {
+      "label": "Same-sign",
+      "mode": "isotropic"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Analysis set-up",
+   "text": [
+    "Both channels are analysed at FCC-ee at $\\sqrt s=240$ GeV with $\\mathcal L=10.8~\\mathrm{ab}^{-1}$, including a detector simulation. The signal appears as a peak in the $e\\mu$ invariant mass."
+   ],
+   "math": [
+    "m_{e\\mu}^2=(p_e+p_\\mu)^2\\;\\Rightarrow\\;m_{e\\mu}\\approx m_X"
+   ],
+   "figure": {
+    "type": "histogram",
+    "caption": "Schematic only (invented counts): a narrow peak over a falling continuum, as in the charge-balanced channel.",
+    "background": [
+     900,
+     700,
+     520,
+     380,
+     270,
+     190,
+     130,
+     90,
+     60,
+     40
+    ],
+    "signal": [
+     0,
+     0,
+     5,
+     40,
+     120,
+     40,
+     5,
+     0,
+     0,
+     0
+    ],
+    "data": [
+     900,
+     700,
+     525,
+     420,
+     390,
+     230,
+     135,
+     90,
+     60,
+     40
+    ],
+    "xlabel": "$m_{e\\mu}$ (arbitrary bins)",
+    "ylabel": "events",
+    "bgLabel": "prompt continuum",
+    "sigLabel": "$X\\to e\\mu$"
+   }
+  },
+  {
+   "title": "Take-away",
+   "bullets": [
+    "Charge resolution separates a high-background channel from a nearly background-free one",
+    "The abstract available to us is cut off before the quantitative reach: see the paper for the sensitivity on $h$ and $m_X$"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Two complementary channels probe the same coupling $h$.",
+    "nodes": [
+     {
+      "id": "h",
+      "label": "coupling $h$",
+      "x": 15,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "a",
+      "label": "charge-balanced",
+      "x": 60,
+      "y": 25,
+      "step": 1
+     },
+     {
+      "id": "b",
+      "label": "same-sign",
+      "x": 60,
+      "y": 75,
+      "step": 1,
+      "accent": true
+     },
+     {
+      "id": "r",
+      "label": "reach",
+      "x": 90,
+      "y": 50,
+      "step": 2
+     }
+    ],
+    "edges": [
+     {
+      "from": "h",
+      "to": "a",
+      "label": ""
+     },
+     {
+      "from": "h",
+      "to": "b",
+      "label": ""
+     },
+     {
+      "from": "a",
+      "to": "r",
+      "label": ""
+     },
+     {
+      "from": "b",
+      "to": "r",
+      "label": ""
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How realistic is the background estimate for the same-sign channel?",
+    "How does this compare with low-energy limits, e.g. $\\mu\\to e\\gamma$ and $\\mu\\to e$ conversion?",
+    "What UV models give a single off-diagonal $e\\mu$ coupling?",
+    "What can a muon collider or LHC add?"
+   ]
+  }
+ ]
+}
