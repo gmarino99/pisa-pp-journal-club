@@ -915,5 +915,178 @@
     "interest": [
       "Gaggero"
     ]
+  },
+  {
+    "id": "2611.35115",
+    "title": "First Measurement of Bottom Flux in $e^+e^-$ Collisions at $\\sqrt{s}=91.2$ GeV with DELPHI Open Data",
+    "authors": "S. Ko, K. Lee, D. Liko et al.",
+    "area": "hep-ex",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "First measurement of the bottom-quark forward-backward asymmetry at the Z pole using charge flux correlators on DELPHI open data, with no jet or axis reconstruction.",
+    "abstract": "The forward-backward asymmetries of quarks at the $Z$ pole are key observables of the electroweak precision program. They have recently been formulated as fluxes of conserved charges, which require no reconstruction of quark directions, jet, or hemisphere axes. The bottom flux is the angular distribution of the bottom charge carried by hadrons, and it determines the forward-backward asymmetry of $b$ hadrons, which is related to the $b$-quark asymmetry through calculable QCD and electroweak corrections. We present the first measurement of the bottom flux, using the DELPHI open data recorded in 1994 at $\\sqrt{s}=91.2$~GeV. With a simple cut-based tagger, calibrated in situ on the data themselv",
+    "interest": [
+      "Marino"
+    ]
+  },
+  {
+    "id": "2611.36215",
+    "title": "Observation of Rare Semi-leptonic Decay $\\Sigma^{+}\\to pe^{+}e^{-}$",
+    "authors": "BESIII Collaboration",
+    "area": "hep-ex",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "BESIII observes the rare decay Σ+→p e+e− at 6.3σ with 10 billion J/ψ. Together with related hyperon decays it tests long-distance dominance in flavour-changing neutral currents.",
+    "abstract": "Using $(10087\\pm 44)\\times 10^6$ $J/\\psi$ events collected with the BESIII detector, the rare semi-leptonic decay $\\Sigma^{+}\\to pe^{+}e^{-}$ is studied at an electron-positron collider experiment for the first time. The absolute branching fraction is measured to be $({2.07^{+0.74}_{-0.61}}_{\\rm stat.} \\pm 0.10_{\\rm syst.})\\times 10^{-5}$ with a statistical significance of $6.3\\sigma$. As is typical for flavor-changing neutral-current hyperon decays, the $\\Sigma^{+}\\to pe^{+}e^{-}$ decay is dominated by long-distance contributions. The measurement of its branching fraction, combined with the branching fractions of the already observed decays $\\Sigma^+\\to p\\gamma$ and $\\Sigma^+ \\to p \\mu^+\\mu",
+    "interest": [
+      "Buttazzo"
+    ]
+  },
+  {
+    "id": "2611.35096",
+    "title": "Ultralight Dark Matter Profiles near Planets and Stars",
+    "authors": "M. Bauer, E. Demiray, A. Eberhart et al.",
+    "area": "hep-ph",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Computes how ultralight bosonic fields vary near planets and stars for all leading operators. Needed to interpret dark matter and fifth-force searches that assume a vacuum field value.",
+    "abstract": "Bosonic, ultralight fields with interactions to nucleons or electrons have spatially varying classical field values in the vicinity of planetary or stellar surfaces. We present a comprehensive analysis of field profiles for all effective operator structures at leading order, including analytic solutions where possible. We consider interactions with the matter density and with the spin density, for which we use global maps of Earth's magnetic field to compute the dominant effect on a possible axion background. These results are important for future dark matter searches and searches for fifth forces, which rely on assumptions about the classical field value in vacuum.",
+    "interest": [
+      "Trincherini",
+      "Zantedeschi"
+    ]
+  },
+  {
+    "id": "2611.35404",
+    "title": "Tight bound on nanohertz Gravitational-Wave Background with 17.6 years of Fermi-LAT data",
+    "authors": "Z. Xia, X. Huang, Q. Yuan et al.",
+    "area": "astro-ph.HE",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "17.6 years of Fermi-LAT pulsar timing find no evidence for a nanohertz gravitational-wave background and set a 95% upper limit on its strain amplitude of 3.7e-15.",
+    "abstract": "With 17.6 yr of Fermi-LAT Gamma-ray Pulsar Timing Array (GPTA) data, spanning October 2008 to June 2026, we construct four datasets with different observing cadences and perform Bayesian analyses to search for a stochastic gravitational-wave background (GWB) with the Hellings-Downs spatial correlation pattern, adopting a fixed spectral index of $\\gamma=13/3$, corresponding to the standard supermassive black hole binary background. All four datasets yield Bayes factors close to unity, indicating no strong statistical preference for either the GWB model or the null hypothesis. We therefore place a 95\\% upper limit on the strain amplitude of $A_{\\rm GWB}<3.72\\times10^{-15}$ at a reference frequ",
+    "interest": [
+      "Marino"
+    ]
+  },
+  {
+    "id": "2611.35343",
+    "title": "A Multi-Wavelength Search for Nearby Black Holes Accreting from the Interstellar Medium",
+    "authors": "A. Nosirov, C. Bambi, A. Santangelo et al.",
+    "area": "astro-ph.HE",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Searches infrared, optical and radio catalogues for isolated stellar-mass black holes within a few tens of pc accreting from the interstellar medium, yielding 13 gold candidates.",
+    "abstract": "Theoretical models suggest that the Galaxy hosts a large population of stellar-mass black holes, and most of these objects are isolated, without any companion. Within 15 pc of the Solar System, there may be a few black holes. Here we report our attempt to find nearby black hole candidates accreting from the interstellar medium in existing catalogs. We start by selecting high proper motion sources in the IR catalog CatWISE2020, and then we use the optical catalog NSC DR2, the IR catalogs AllWISE, VHS, and UHS, and the radio catalogs VLASS QL1, RACS-mid, and RACS-high. Eventually, we find 13 \"gold\" candidates, 188 \"silver\" candidates, and 2,186 \"bronze\" candidates. The nature of these sources ",
+    "interest": [
+      "Gaggero"
+    ]
+  },
+  {
+    "id": "2611.35090",
+    "title": "From CFT Data to Thermal Observables and Back Again in 3d Ising",
+    "authors": "A. L. Fitzpatrick, N. Ring",
+    "area": "hep-th",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Connects new 3d Ising CFT data to thermal observables, testing the Eigenstate Thermalization Hypothesis with subleading corrections and building thermal partition functions from operator data.",
+    "abstract": "We investigate the relationship between thermal observables and new results for Conformal Field Theory (CFT) data in the 3d Ising CFT. On one hand, we explore the Eigenstate Thermalization Hypothesis (ETH) with subleading corrections and its relation to the low-dimension diagonal OPE coefficients of $\\epsilon$, and compare to data for primaries with $\\Delta < 15$ and $J\\leq 4$. We also compare the actual counts of primary states with various spins to predictions from a high-temperature analysis. On the other hand, we explicitly perform Boltzmann sums over CFT data to construct thermal CFT observables on $S^2$, in particular the partition function and the thermal one-point function of $\\epsil",
+    "interest": [
+      "Vichi"
+    ]
+  },
+  {
+    "id": "2611.35084",
+    "title": "Spin-Orbit Alignment of Gravitational Atoms in Binaries",
+    "authors": "G. M. Tomaselli, R. R. Rafikov",
+    "area": "gr-qc",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Studies how a binary companion's tidal field depletes ultralight-boson superradiant clouds around a spinning black hole, including inclined orbits and the evolution of spin, cloud and orbit.",
+    "abstract": "Ultralight bosons can form superradiant clouds around rotating black holes (BHs). When the BH is a part of a binary, its companion's tidal field can mix the superradiant state with decaying ones, and deplete the cloud even when the binary separation is away from resonances. We consider orbits inclined with respect to the BH spin, and study the full vectorial evolution of the BH spin, the cloud, and the orbit under the static (i.e., orbit-averaged) part of the tidal potential, finding two distinct regimes. At large separations, the cloud remains locked to the BH spin direction and the system drifts along the superradiant threshold, with two possible outcomes. If the BH spin starts close enoug",
+    "interest": [
+      "Trincherini",
+      "Zantedeschi"
+    ]
+  },
+  {
+    "id": "2611.35959",
+    "title": "Warm Inflation with Environmental Backreaction from Schwinger--Keldysh Effective Field Theory",
+    "authors": "K. Nishii, T. Noumi, F. Sano",
+    "area": "hep-ph",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Builds a Schwinger–Keldysh effective theory of warm inflation including fluid fluctuations and sphaleron-driven reactions, and estimates how slow thermal modes affect primordial perturbations.",
+    "abstract": "We construct a Schwinger--Keldysh effective field theory for warm inflation, modeling the thermal environment based on the effective field theory of fluctuating hydrodynamics. Keeping the fluid dynamical allows us to incorporate local fluctuations of temperature, chemical potentials, and fluid velocity, as well as to describe energy transfer and dissipation in a generally covariant manner. The framework also includes charge-changing reactions, with applications to sphaleron-driven scenarios in mind. For illustration, we study a setup motivated by Standard Model warm inflation and quantify the effects of slow environmental modes on primordial perturbations. We find that chemical-potential flu",
+    "interest": [
+      "Strumia",
+      "Ferraz"
+    ]
+  },
+  {
+    "id": "2611.35408",
+    "title": "Gravitational waves from the instability of cosmological phase transition fronts",
+    "authors": "A. Mégevand, F. A. Membiela",
+    "area": "astro-ph.CO",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Includes the corrugation instability of deflagration bubble walls in the gravitational-wave spectrum of a first-order electroweak transition, giving a high-frequency peak possibly visible to BBO or DECIGO.",
+    "abstract": "We calculate the spectrum of gravitational waves resulting from a first-order electroweak phase transition, taking into account the hydrodynamic instability of deflagrations. This instability causes the walls of bubbles to corrugate and fluid perturbations to grow within a thin shell next to them. The corrugation length scale is several orders of magnitude smaller than the typical bubble radius. The result is a peak and a \"knee\" in the gravitational wave spectrum at a frequency several orders of magnitude higher than the bubble collision peak. This signal may be detectable by future gravitational wave observatories such as BBO or DECIGO.",
+    "interest": [
+      "Strumia",
+      "Ekhterachian"
+    ]
+  },
+  {
+    "id": "2611.36488",
+    "title": "Cosmic Ray-Dark Matter Interactions shining as PeV photons",
+    "authors": "P. De la Torre Luque, J. Terol Calvo",
+    "area": "hep-ph",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Constrains sub-GeV dark matter scattering off Galactic cosmic rays, which would give TeV–PeV photons, using LHAASO, H.E.S.S. and HAWC diffuse data.",
+    "abstract": "Inelastic scattering of Galactic cosmic rays (CRs) off sub-GeV dark matter (DM) produces neutral mesons whose decays yield TeV--PeV gamma rays. We constrain this process with the diffuse Galactic emission measured by LHAASO, H.E.S.S.\\ and HAWC, using spatially varying CR distributions and Monte Carlo simulations of deep-inelastic scattering, hadronization and decays. We study Dirac DM with masses from $1$~keV to $100\\MeV$, coupled to quarks through scalar, pseudoscalar, vector or axial-vector mediators. The LHAASO inner-Galaxy data give the strongest baseline constraints. Including the conventional CR background, the vector benchmark with $m_V=5\\GeV$ reaches an elastic DM--proton cross secti",
+    "interest": [
+      "Gaggero",
+      "Panci"
+    ]
+  },
+  {
+    "id": "2611.36167",
+    "title": "Polyquark bound states in composite Higgs models",
+    "authors": "G. Cacciapaglia, J. Hadlik, M. Kunkel",
+    "area": "hep-ph",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Classifies hypercolour polyquark bound states in composite Higgs models with partial compositeness and studies coloured tetra- and pentaquarks at the LHC and a 100 TeV collider.",
+    "abstract": "Composite Higgs models with partial compositeness predict hypercolour bound states with more than three hyperfermion constituents. We identify polyquark states whose hypercolour structure cannot be factorised into singlets. Based on the symmetry of the total wavefunction, we determine the allowed combinations of spin and flavour multiplets in a class of minimal composite Higgs models. We study the collider phenomenology of coloured tetra- and pentaquarks, for which we calculate the leading-order cross section at LHC and a future $100\\,\\mathrm{TeV}$ hadron collider. We derive their decay channels, showing that the heavy polyquarks decay through multibody decay channels, yielding up to twelve ",
+    "interest": [
+      "Ekhterachian",
+      "Di Lecce"
+    ]
+  },
+  {
+    "id": "2611.37658",
+    "title": "Searching for axions from the Galactic nuclear star cluster with NuSTAR",
+    "authors": "R. Zatini, F. Calore, J. Martin Camalich et al.",
+    "area": "hep-ph",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "First estimate of the X-ray signal from axion-like particles made by massive stars in the Galactic Centre cluster, converting in magnetic fields; NuSTAR data are used to probe it.",
+    "abstract": "The innermost region of the Milky Way hosts a young star cluster with a total mass exceeding $10^4\\,M_\\odot$, including several tens of very massive stars ($M\\gtrsim 60\\,M_\\odot$) whose core conditions favor the production of axions and axion-like particles via the Primakoff process. Emitted with energies of tens of keV, these exotic particles would efficiently convert into X-ray photons in the magnetised environments they cross, from the central parsecs around the Galactic Center to the local Galactic medium. We present the first calculation of this signal, relying on stellar simulations with the MESA stellar evolution code and state-of-the-art input concerning magnetic fields and gas densi",
+    "interest": [
+      "Marino"
+    ]
+  },
+  {
+    "id": "2611.37391",
+    "title": "A precise test of the $\\Lambda$CDM cosmology with baryon acoustic oscillations and supernovae",
+    "authors": "G. Efstathiou",
+    "area": "astro-ph.CO",
+    "announced": "2026-11-30",
+    "digest": "2026-11-30",
+    "gist": "Tests ΛCDM from Planck and ACT against new DESI BAO and DES supernova data, separating a geometric test from the matter-density measurement; perpendicular distances agree closely.",
+    "abstract": "We test the LCDM cosmology inferred from Planck and the Atacama Cosmology Telescope (ACT) using updated baryon acoustic oscillation (BAO) measurements from the Dark Energy Spectroscopic Instrument (DESI) combined with the new Unite and Dark Energy Survey (DES) Dovekie supernova compilations. We rotate the BAO distances into components perpendicular and parallel to the cosmic microwave background (CMB) degeneracy lines, which isolate a geometric test of LCDM from a measurement of the matter density $\\omega_m$ at each BAO redshift. The perpendicular distances agree with the Planck-ACT+SN LCDM predictions over the redshift range 0.51-2.33 to extremely high precision. For the lowest DESI redshif",
+    "interest": []
   }
 ]
