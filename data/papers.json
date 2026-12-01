@@ -1088,5 +1088,204 @@
     "gist": "Tests ΛCDM from Planck and ACT against new DESI BAO and DES supernova data, separating a geometric test from the matter-density measurement; perpendicular distances agree closely.",
     "abstract": "We test the LCDM cosmology inferred from Planck and the Atacama Cosmology Telescope (ACT) using updated baryon acoustic oscillation (BAO) measurements from the Dark Energy Spectroscopic Instrument (DESI) combined with the new Unite and Dark Energy Survey (DES) Dovekie supernova compilations. We rotate the BAO distances into components perpendicular and parallel to the cosmic microwave background (CMB) degeneracy lines, which isolate a geometric test of LCDM from a measurement of the matter density $\\omega_m$ at each BAO redshift. The perpendicular distances agree with the Planck-ACT+SN LCDM predictions over the redshift range 0.51-2.33 to extremely high precision. For the lowest DESI redshif",
     "interest": []
+  },
+  {
+    "id": "2611.37986",
+    "title": "The Light Dark Matter eXperiment",
+    "authors": "LDMX Collaboration",
+    "area": "hep-ex",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Describes the LDMX missing-momentum experiment for sub-GeV dark matter at SLAC and its strategy to suppress backgrounds by 14 orders of magnitude.",
+    "abstract": "Dark matter (DM) with a mass between 1 MeV and 1 GeV is strongly motivated by thermal freeze-out scenarios, yet remains largely unexplored by accelerator experiments. The proposed Light Dark Matter eXperiment (LDMX) will send the 8 GeV LCLS-II electron beam at SLAC onto a thin target to produce sub-GeV DM directly, and will identify it by the momentum and energy that the recoiling electron is missing. These proceedings describe the detector design and the strategy to suppress standard model backgrounds by 14 orders of magnitude. An updated background rejection study is presented, with the latest detector geometry, more realistic tracking, and three times more simulated events. A boosted deci",
+    "interest": [
+      "Barducci",
+      "Di Lecce",
+      "Panci"
+    ]
+  },
+  {
+    "id": "2611.38131",
+    "title": "Gotta Catch 'Em All: Uncovered LHC signatures",
+    "authors": "J. Niedziela",
+    "area": "hep-ex",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Counts which combinations of leptons, photons, jets and heavy particles have no public ATLAS, CMS or LHCb search, mapping signatures still uncovered at the LHC.",
+    "abstract": "Each combination of physics objects defines a signature in which new physics can be sought at the LHC. This paper attempts to quantify how many of these signatures have been covered. I~compare combinations of electrons, muons, tau leptons, photons, jets, and heavy Standard Model particles with a catalogue based on public ATLAS, CMS, and LHCb results. Matching is exact in the visible objects, except that a $b$ jet can also fill a generic jet slot, and it includes an object-content proxy for CMS MUSiC. No exact match is found in this catalogue for 4 of 55 two-object, 59 of 220 three-object, and 507 of 715 four-object signatures. Of these 570 signatures, 69 can arise in simplified beyond-the-St",
+    "interest": [
+      "Barducci"
+    ]
+  },
+  {
+    "id": "2611.40150",
+    "title": "Measurement of the time-dependent $CP$ asymmetry in $B^0\\to\\rho^0\\gamma$ decays",
+    "authors": "Belle and Belle II Collaborations",
+    "area": "hep-ex",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Combined Belle and Belle II measurement of time-dependent CP violation in B0→ρ0γ, the most precise so far for this radiative penguin decay.",
+    "abstract": "We present a measurement of the time-dependent $CP$ asymmetry in $B^{0}\\rightarrow\\rho^{0}\\gamma$ decays using a large data sample of $1.29\\times 10^9$ $B\\overline{B}$ pairs collected by the Belle and Belle II experiments in $e^{+}e^{-}$ collisions at the $\\Upsilon (4S)$ resonance. We perform a simultaneous fit to the Belle and Belle II datasets and measure $CP$-violating parameters $C_{\\rho\\gamma}=0.59\\pm 0.23\\pm 0.05$ and $S_{\\rho\\gamma}=-0.86\\pm 0.51\\pm 0.12$. These are the most precise measurements to date of $CP$ violation in this radiative penguin decay. The measured values are consistent with expectations based on the Standard Model.",
+    "interest": [
+      "Buttazzo",
+      "Korajac"
+    ]
+  },
+  {
+    "id": "2611.38124",
+    "title": "Quark Mass Dependence in Gauge Theory Bootstrap",
+    "authors": "N. Evans, W. Fan, Y. He et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Studies how QCD resonances and low-energy constants from the Gauge Theory Bootstrap change with quark mass, comparing with lattice and chiral perturbation theory.",
+    "abstract": "We study the quark mass dependence of the Gauge Theory Bootstrap analysis of QCD. The quark mass enters as a free UV parameter through the scalar sum rules, and is related to the pion mass by the Gell-Mann-Oakes-Renner relation. For the quark mass ranging from $1/8$ to 9 times its physical value, we extract the $\\sigma,\\rho$ and $f_2$ resonances, compute the low energy effective field theory parameters and analyze their quark mass/pion mass dependence. The results compare reasonably well with known lattice and chiral perturbation theory results. In particular, as the pion mass is increased, the $\\sigma$-meson pole reaches the real axis on the second sheet, below threshold, and separates into",
+    "interest": [
+      "Vichi"
+    ]
+  },
+  {
+    "id": "2611.40076",
+    "title": "Can the ultimate direct detection experiments reveal multiple dark matter species?",
+    "authors": "C. E. Yaguna",
+    "area": "hep-ph",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Shows that, given current LZ limits, XLZD and DarkSide-type detectors could establish whether dark matter has more than one species.",
+    "abstract": "Whether signals in direct detection experiments can establish that dark matter consists of more than one species has been studied for a long time, under various assumptions about the signal strength, the exposures of future experiments and the dark matter interactions. Two developments now allow a definite answer to this question. First, current limits, led by LZ, have become so stringent that they fix the maximum signal rate that any future experiment can observe. Second, the planned exposures of the ultimate xenon and argon detectors, the xenon observatory XLZD and the argon program of DarkSide-20k and ARGO, are well defined. In view of these developments, we revisit the question within th",
+    "interest": [
+      "Di Lecce",
+      "Panci"
+    ]
+  },
+  {
+    "id": "2611.40444",
+    "title": "Novel Heavy Neutral Lepton Searches With Next-Generation Muon Accelerators",
+    "authors": "C. A. Argüelles, G. Herrera, N. W. Kamp et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Assesses heavy neutral lepton production and detection at multi-TeV muon facilities: storage-ring neutrino factory, beam dumps and colliders.",
+    "abstract": "We investigate the production and detection of heavy neutral leptons (HNLs) at a next-generation muon facility, where an intense multi-TeV muon beam is available either as a stored beam or as a collider beam. Three proposals are considered: (1) a heavy neutrino factory, with HNL production in muon decays in a storage ring and detection in a long, low-density detector aligned with a straight section; (2) a muon beam dump, studied with a dense tungsten or water target followed by a helium-filled or evacuated decay volume, and with an Earth target paired with either an atmospheric decay region observed by an air-Cherenkov camera or an evacuated tunnel; and (3) a muon-ion collider, in which HNLs",
+    "interest": [
+      "Barducci",
+      "Buttazzo"
+    ]
+  },
+  {
+    "id": "2611.38848",
+    "title": "From Bubble Collisions to Sound Waves: the Role of Bubble Oscillations",
+    "authors": "G. Chen, J. Dai, Y. Xiao et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Shows that scalar-field oscillations after bubble collisions keep feeding the fluid, modifying the initial conditions of sound waves that source gravitational waves.",
+    "abstract": "Sound waves generated by expanding bubbles during cosmological first-order phase transitions can persist long after bubble collisions and constitute an important source of gravitational waves (GWs). These waves are often assumed to propagate freely after bubble collisions. However, residual scalar field oscillations can continue to transfer energy and momentum to the fluid as the field relaxes toward the true vacuum. Using the harmonic approximation to describe these oscillations, we derive the resulting acoustic response and incorporate it into effective initial conditions for free acoustic propagation. We test this description using three-dimensional lattice simulations of the coupled scal",
+    "interest": [
+      "Strumia"
+    ]
+  },
+  {
+    "id": "2611.38176",
+    "title": "Microcausality Bounds on Real Dispersion Relations",
+    "authors": "E. Pajer, B. Salehian",
+    "area": "hep-th",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Derives sharp bounds on non-relativistic dispersion relations from microcausality, recasting them as a moment problem.",
+    "abstract": "We constrain non-relativistic dispersion relations from relativistic causality. For a non-dissipative dispersion branch $\\omega(k)$ that is analytic in a disk of complex momentum, microcausality requires $|\\Im\\omega(k)|\\le|\\Im k|$. We show that such branches are in one-to-one correspondence with real functions bounded between $-1$ and $1$, which we call profiles. Taylor coefficients of the branch expansion inside a complex-momentum convergence disk are moments of the profile, turning causal constraint into a Markov \\(L\\)-moment problem. We derive sharp analytic bounds on each coefficient, selected joint bounds on pairs and triplets and a simple sphere bound on the sum of squares. Saturating ",
+    "interest": [
+      "Trincherini",
+      "Vichi"
+    ]
+  },
+  {
+    "id": "2611.38818",
+    "title": "New and Enhanced Cosmological Collider Shapes from Light--Heavy Field Mixing",
+    "authors": "Z. Qin, J. Wu, Z.-Z. Xianyu",
+    "area": "hep-th",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Finds new and enhanced cosmological collider signals from mixing between a light and a heavy scalar during inflation.",
+    "abstract": "We study the cosmological collider shapes generated by mixing a light scalar with a heavy scalar during inflation. The tree-level $s$-channel trispectrum generated by a boost-breaking two-point mixing between the two fields yields a new oscillatory shape in the leading mixed contribution, in which a power-law scaling factor from the light field multiplies the logarithmic oscillation from the principal field, giving a parametric enhancement in the squeezed limit. We also study the one-loop bispectrum generated by a bubble with one complementary and one principal internal line. Unlike a heavy-particle-only loop, whose nonanalytic signal is always subleading to its analytic background, the sign",
+    "interest": [
+      "Strumia"
+    ]
+  },
+  {
+    "id": "2611.40829",
+    "title": "What Schwarzschild Ringdown Can and Cannot Reveal about Gravity",
+    "authors": "X.-H. Feng, J. Peng",
+    "area": "gr-qc",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Argues that Schwarzschild quasinormal modes alone cannot always fix the gravitational action, since some sixth-degree interactions leave the spectrum unchanged.",
+    "abstract": "Even a complete quasinormal-mode (QNM) spectrum need not determine the gravitational action. For parity-invariant algebraic curvature interactions in four-dimensional vacuum gravity, the leading and subleading real-frequency responses in the first-order eikonal expansion distinguish all independent Schwarzschild curvature responses at each degree above two, at fixed ADM mass and overtone. At degree six, a numerical calculation shows that the two quadrupolar fundamental modes already determine these responses. Nevertheless, a sixth-degree interaction leaves the linearized vacuum equations unchanged while generating a nonzero on-shell mixed-helicity six-graviton amplitude. Thus even an exact l",
+    "interest": [
+      "Trincherini"
+    ]
+  },
+  {
+    "id": "2611.39472",
+    "title": "Black Holes and Quasinormal Modes in Scalar-Tensor Effective Field Theory",
+    "authors": "S. Hirano, M. Kimura, M. Yamaguchi",
+    "area": "gr-qc",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Computes black holes and quasinormal modes in a scalar-tensor effective field theory with operators up to dimension eight, with implications for ringdown.",
+    "abstract": "We study black hole solutions and quasinormal modes in a covariant scalar-tensor effective field theory with scalar-curvature operators up to mass dimension eight, focusing on black hole perturbations and their implications for ringdown. We construct static and slowly rotating black hole solutions and examine how these interactions affect the black hole geometry. We then analyze the coupled scalar and gravitational perturbations of the static solutions, examining how different interactions modify the quasinormal mode spectrum. For a light scalar, we give an example in which the background remains Schwarzschild but the coupled mode frequencies depend on the scalar mass. In the heavy scalar li",
+    "interest": [
+      "Trincherini"
+    ]
+  },
+  {
+    "id": "2611.40843",
+    "title": "Evolving dark energy after DESI: Nearby supernovae and an AdS future",
+    "authors": "I. D. Gialamas",
+    "area": "astro-ph.CO",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Examines how the DESI evidence for evolving dark energy depends on low-redshift supernovae, and what it implies for an AdS future.",
+    "abstract": "We discuss the indications of evolving dark energy from fits to DESI baryon acoustic oscillation (BAO) measurements, compressed CMB data and the DES-SN5YR supernova sample. In fits using first-year DESI BAO data, excluding supernovae at $z<0.1$ substantially weakens the preference for evolving dark energy. The three-year DESI BAO measurements, however, favour a departure from $\\Lambda$CDM when combined with CMB data alone. Both truncated parametrizations and canonical scalar-field models fit the combined data well without requiring a phantom phase. To explore the implications for the future expansion of the Universe, we consider a simple scalar-field model with a Higgs-like potential that ac",
+    "interest": []
+  },
+  {
+    "id": "2611.41018",
+    "title": "Testing Negative Effective Neutrino Mass Cosmologies with 21 cm Observations",
+    "authors": "Y. Dai, W. Liao",
+    "area": "astro-ph.CO",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Tests whether future 21 cm observations can distinguish cosmologies with negative effective neutrino mass, as favoured by BAO plus CMB, from the standard one.",
+    "abstract": "Recent baryon acoustic oscillation (BAO) measurements, when combined with cosmic microwave background (CMB) observations, have shown a preference for negative values of neutrino masses within the $\\Lambda$CDM framework. In this work, we investigate whether future 21 cm observations can distinguish cosmologies with negative effective neutrino masses favored by CMB and BAO data from a reference cosmology with $\\sum m_\\nu \\simeq 0.06~{\\rm eV}$. Using two phenomenological extrapolation schemes, we obtain three representative cosmologies with negative effective neutrino mass whose predictions for CMB and BAO observables are consistent. We then calculate the corresponding 21 cm power spectra and p",
+    "interest": [
+      "Gaggero"
+    ]
+  },
+  {
+    "id": "2611.41198",
+    "title": "The Galactic Cosmic-Ray Knee in the LHAASO Era",
+    "authors": "B. T. Zhang, Z. Cao",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Reviews the origin of the Galactic cosmic-ray knee in light of LHAASO proton and helium spectra and ultra-high-energy gamma-ray sources.",
+    "abstract": "The origin of the Galactic cosmic-ray (CR) knee remains unresolved, largely because measurements of individual nuclear spectra around the knee have been limited and direct observational constraints on Galactic PeVatrons remain scarce. Recent measurements of the proton and helium spectra by LHAASO provide evidence for a distinct high-energy component, suggesting that the knee may mark the termination of a CR population rather than simply a feature in the all-particle spectrum. At the same time, observations of ultra-high-energy (UHE) gamma rays from Galactic sources, including microquasars, provide growing evidence for particle acceleration to energies in the PeV range. In this review, we sum",
+    "interest": [
+      "Gaggero"
+    ]
+  },
+  {
+    "id": "2611.38983",
+    "title": "Extreme Ultraviolet Microlensing of Primordial Black Hole Dark Matter in the Asteroid-Mass Window",
+    "authors": "S. Choheili, A. Ray, J. Bramante",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-01",
+    "digest": "2026-12-01",
+    "gist": "Proposes extreme-ultraviolet microlensing as a probe of asteroid-mass primordial black hole dark matter and derives bounds from archival EUVE data.",
+    "abstract": "Primordial black holes (PBHs) in the asteroid-mass range $[10^{-16}$--$10^{-11}]\\,M_\\odot$ could comprise the majority of dark matter, and this possibility remains stubbornly unexplored. In this work, we propose the use of extreme ultraviolet (EUV) microlensing as a novel probe of asteroid-mass PBH dark matter. This work implements the full microlensing formalism including wave optics, finite source effects, and energy-averaged magnification, and systematically identify optimal targets across all EUVE source classes. Using archival data from the Extreme Ultraviolet Explorer (EUVE), we derive a limit $f_{\\rm PBH} \\gtrsim 100$ over the mass range $[5 \\times 10^{-13}$--$10^{-11}]\\,M_\\odot$. Whi",
+    "interest": [
+      "Gaggero"
+    ]
   }
 ]
