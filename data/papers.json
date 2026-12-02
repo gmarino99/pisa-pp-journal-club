@@ -1287,5 +1287,182 @@
     "interest": [
       "Gaggero"
     ]
+  },
+  {
+    "id": "2612.00104",
+    "title": "Twisting and reducing the superconformal bootstrap",
+    "authors": "M. Woolley",
+    "area": "hep-th",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "PhD thesis on superconformal Ward identities: twisting gives exactly solvable 4-pt correlators, reducing gives simple block decompositions, for SCFTs in d=3-6.",
+    "abstract": "In this PhD thesis, we explore two consequences of extended supersymmetry on 4-pt. correlators in conformal field theories in dimensions $d=3,4,5,6$. Specifically, we demonstrate how solutions to the superconformal Ward identities can be ``twisted\" to obtain exactly solvable correlators and ``reduced\" such that all dynamical information is captured in ``reduced correlators\" with a simple block decomposition. For the latter, we consider mixed correlators of 1/2-BPS operators in SCFTs with 8 real Poincar\\'e supercharges, namely the 3d $\\mathcal{N}=4$, 4d $\\mathcal{N}=2$, 5d $\\mathcal{N}=1$, and 6d $\\mathcal{N}=(1,0)$ theories and in SCFTs with 16 real Poincar\\'e supercharges, i.e. the 3d $\\mat",
+    "interest": [
+      "Vichi"
+    ]
+  },
+  {
+    "id": "2612.00158",
+    "title": "Screening mass of the critical $3d$ Ising model from thermal bootstrap",
+    "authors": "J. Barrat",
+    "area": "hep-th",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Links long-distance screening and short-distance thermal OPE in the critical 3d Ising model via a positive spectral representation, estimating the thermal mass from bootstrap data.",
+    "abstract": "At finite temperature, spin correlations in the critical $3d$ Ising model are screened: they decay at long distances with the thermal mass, while their short-distance behavior is fixed by the thermal OPE. We connect the two regimes with a positive spectral representation, sum rules for its moments, and a model of the continuum near threshold supported by lattice data. With the one-point functions of the two available bootstrap determinations, we estimate $m_\\text{th} \\beta = 0.82(4)$ and $0.79(8)$, in agreement with our Monte Carlo value $0.834(9)$ and with recent Monte Carlo determinations.",
+    "interest": [
+      "Vichi"
+    ]
+  },
+  {
+    "id": "2612.01349",
+    "title": "Horizon Resonances Give Black Holes Cubic Love Numbers",
+    "authors": "A. Zhang",
+    "area": "gr-qc",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Shows that a third-order resonance gives black holes nonzero cubic static Love numbers, including near-extremal Reissner-Nordström, overturning the linear-theory expectation.",
+    "abstract": "Static Love numbers of black holes vanish in linear theory, and integer near-horizon exponents suggested that static tides leave extremal Reissner-Nordstr\\\"om horizons smooth. We show that one resonance at third order in the tide undoes both. Away from extremality, regularity at the horizon generates cubic Love numbers at every charge down to Schwarzschild, where they reproduce a recently found octupolar response and fix the quadrupole-octupole couplings. At extremality the same resonance produces logarithms on the horizon: for a nonzero quadrupole tide the horizon is smooth if and only if the tide has a common axis, and integrability then makes it real-analytic. The tide of a single compani",
+    "interest": [
+      "Trincherini",
+      "Juliano"
+    ]
+  },
+  {
+    "id": "2612.00198",
+    "title": "Nonlinear gravitational tails",
+    "authors": "A. Rostworowski",
+    "area": "gr-qc",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Shows second-order gravitational tails vanish for quadrupole and hexadecapole seeds in axisymmetric perturbations of Minkowski spacetime, a nonlinear result relevant for ringdown and tails.",
+    "abstract": "We study the evolution of axisymmetric, twist-free gravitational perturbations and their relaxation to Minkowski spacetime. We show that second-order gravitational tails are absent for quadrupole ($\\ell=2$) and hexadecapole ($\\ell=4$) seeds and for their coupling, with arbitrary radial profiles: the tail-relevant part of the second-order source (for all multipoles it generates) is the wave operator acting on a function localized near the light cone, so that the leading and all subleading contributions to the tail cancel. Nonlinear gravitational tails first appear at third order, and we predict their spacetime dependence up to multiplicative factors, which are the only trace of the initial da",
+    "interest": [
+      "Juliano",
+      "Trincherini"
+    ]
+  },
+  {
+    "id": "2612.00258",
+    "title": "A bound on the nanohertz gravitational-wave background from \\textit{Gaia} DR3 quasar proper motions, and a forecast for DR4",
+    "authors": "C. Contaldi, G. Mentasti",
+    "area": "gr-qc",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Uses Gaia DR3 quasar proper motions to bound the nanohertz gravitational-wave background, with systematics independent of pulsar timing arrays.",
+    "abstract": "Astrometric surveys are sensitive to a stochastic gravitational-wave (GW) background at nanohertz frequencies, with systematics that are independent of those of pulsar timing arrays. We use the proper motions of the $1.3\\times10^{6}$ quasars of the Quaia catalogue, built from \\textit{Gaia}~DR3, to bound the energy density of the background. We decompose the proper-motion field into $E$ and $B$ modes with a spin-1 harmonic transform, and we use the fact that the response to a background has no power below the quadrupole and equal $E$- and $B$-mode power at every multipole. Including the sampling variance of the quadrupole, we obtain $\\Omega_{\\rm GW} < \\OmegaBound$ and $h_c < \\hcBound$ at $95\\",
+    "interest": [
+      "Marino"
+    ]
+  },
+  {
+    "id": "2612.00154",
+    "title": "An Impact-Parameter Representation of Power Corrections to EEC",
+    "authors": "H. Chen",
+    "area": "hep-th",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Derives an all-order integral representation for next-to-leading-power logs of the back-to-back energy-energy correlator in N=4 SYM, using twist-two data and crossing.",
+    "abstract": "We derive an integral representation, valid to all orders in perturbation theory, for next-to-leading-power logarithms of the back-to-back energy-energy correlator in $\\mathcal N=4$ super Yang--Mills theory. The inputs are the large-spin anomalous dimensions and operator product expansion (OPE) coefficients of twist-two operators. Crossing fixes the enhanced twist-four terms needed for the logarithms from the same data. The integral develops an endpoint divergence from subleading terms in the large-spin expansion. We treat this divergence by applying a single analytic regulator directly to conformal spin and taking the finite part. The perturbative expansion reproduces the known logarithmic ",
+    "interest": [
+      "Marino",
+      "Brunello"
+    ]
+  },
+  {
+    "id": "2612.01255",
+    "title": "Low-mass dark showers in the ATLAS instanton search",
+    "authors": "A. Capolupo, G. Pisacane",
+    "area": "hep-ph",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Tests whether a confining dark sector with heavy vectorlike colour triplets could explain the ATLAS low-mass instanton search excess; finds the required rates are not reached.",
+    "abstract": "The excess reported by ATLAS in its search for low-mass instantons in quantum chromodynamics (QCD) motivates alternative interpretations of soft, nearly isotropic hadronic events. We investigate the production rates required for a confining dark sector to contribute to the excess. Next-to-leading-order QCD calculations show that narrow scalar and pseudoscalar portals generated by heavy vectorlike color triplets fall well below the required rate under the specified mass, Yukawa, and asymptotic-freedom conditions. Direct quark production gives larger rates, but remains insufficient for the narrow vectors considered here. A broad scalar can raise the inclusive rate at a large effective gluon co",
+    "interest": [
+      "Marino"
+    ]
+  },
+  {
+    "id": "2612.00669",
+    "title": "A Fixed-Target Neutrino Experiment with Muon Accelerators: Probing GeV-Scale Heavy Neutral Leptons",
+    "authors": "K. Akita, T. Yokoyama",
+    "area": "hep-ph",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Studies a fixed-target neutrino experiment with muon accelerators, using the collimated neutrino flux to probe GeV-scale heavy neutral leptons.",
+    "abstract": "Muon decays in a muon collider or accelerator would produce an intense and collimated high-energy neutrino flux, and a forward neutrino detector can probe it. We study several configurations for this experiment to probe GeV-scale heavy neutral leptons (HNLs). HNLs are produced in a long, transversely narrow, and dense fixed target such as lead in front of the detector when the highly collimated neutrino flux interacts with the target. In the HNL decay region, we consider an evacuated decay volume to suppress background from neutrino scattering. We find that some setups could achieve strong sensitivities to HNLs complementary to and beyond those of the current and proposed experiments. Beyond",
+    "interest": [
+      "Barducci",
+      "Buttazzo"
+    ]
+  },
+  {
+    "id": "2612.00102",
+    "title": "Vacuum selection and competing symmetry-breaking patterns in the \\(SU(5)\\times SU(3)_H\\) fake GUT",
+    "authors": "B. Yu, R. Zhou",
+    "area": "hep-ph",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Gives a tree-level criterion for why the Standard Model gauge-preserving vacuum is the ground state in an SU(5)xSU(3)_H fake GUT, reduced to a sign condition on the colour-triplet mass.",
+    "abstract": "The \\(SU(5)\\times SU(3)_H\\) fake grand unified theory preserves the Standard Model (SM) gauge symmetry when the bifundamental has rank two with equal nonzero singular values and the adjoint is scalar on its support. What makes this configuration the ground state? We give a tree level criterion that reduces the global comparison to the sign of the color-triplet squared mass on a specified domain of couplings. Along a path that lowers the adjoint mass parameter, the SM vacuum is still the unique minimum when this squared mass vanishes. The third singular value then grows continuously. A subsequent first-order transition takes the adjoint expectation value to zero while the bifundamental retain",
+    "interest": [
+      "Strumia",
+      "Zantedeschi"
+    ]
+  },
+  {
+    "id": "2612.00202",
+    "title": "Photon amplification from stimulated axion decay in dark matter spikes",
+    "authors": "C. Smarra, P. Soerensen, E. Todarello",
+    "area": "hep-ph",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Analyses stimulated axion decay in a photon background with Boltzmann equations and explores exponential photon amplification in dense dark matter environments such as spikes.",
+    "abstract": "While spontaneous axion decay is typically negligible over cosmological timescales, the presence of a photon background can stimulate the process, which may lead to exponential photon amplification. In this work, we investigate this mechanism using Boltzmann equations, deriving the photon growth rate and demonstrating its agreement with the classical Maxwell-field description in the incoherent regime. We then explore the possibility of exponential amplification of the photon background in dense dark matter spikes surrounding black holes, showing that gravitational redshift does not necessarily prevent this mechanism, as the finite axion velocity dispersion allows photons to remain resonant o",
+    "interest": [
+      "Gaggero",
+      "Ferraz"
+    ]
+  },
+  {
+    "id": "2612.01431",
+    "title": "Measurements of the $A_{FB}$ and $\\sin^2\\theta_W^{\\mathrm{eff}}$ at Future Circular Electron Positron Colliders with Deep Learning",
+    "authors": "L. Liao et al.",
+    "area": "hep-ex",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Simulation study of forward-backward asymmetries at a future Z-pole run, with improved heavy-flavour tagging, to extract the effective weak mixing angle.",
+    "abstract": "The $Z$-pole run is a key part of the physics program at future circular electron--positron colliders. It will produce a very large sample of $Z$ bosons, enabling precision electroweak measurements. In this work, we measure the forward--backward asymmetries $A_{FB}$ in $Z$ decays using the AGORA detector simulation, and from these observables we extract the effective weak mixing angle $\\sin^2\\theta_W^{\\mathrm{eff}}$. To improve the efficiency and purity of bottom, charm, and strange quark tagging, we use the ParticleTransformer deep learning architecture. With the resulting tagging performance, we obtain the asymmetry observables and estimate their statistical uncertainties, as well as the c",
+    "interest": [
+      "Buttazzo",
+      "Barducci"
+    ]
+  },
+  {
+    "id": "2612.00367",
+    "title": "Searching for Dark Matter Lines in the Public XRISM Archive and Prospects",
+    "authors": "W. Yin et al.",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Searches all public XRISM data (211 Resolve pointings) for a keV dark matter X-ray line using the double narrow-line method, and sets limits.",
+    "abstract": "Dark matter particles with keV masses can produce an X-ray line whose energy and width are fixed by kinematics. We search for this line in all public XRISM data as of November 2026: 211 Resolve pointings (28.1 Ms), complemented by 204 Xtend pointings (25.0 Ms), by applying the double narrow-line method proposed by the same authors (arXiv:2503.04726). Using an exact Poisson likelihood with pointing-by-pointing background models, Galactic absorption and a look-elsewhere correction estimated with simulations, we find no evidence for a decay line for dark matter masses $m=3.8$-$23.6$ keV. The resulting 95% confidence-level limits, typically $g_{a\\gamma\\gamma}\\lesssim(1.1$-$3.5)\\times10^{-18}$ Ge",
+    "interest": [
+      "Panci",
+      "Gaggero"
+    ]
+  },
+  {
+    "id": "2612.00621",
+    "title": "Cosmic Rays from High-z Massive Halos",
+    "authors": "Z.-Q. Huang, Y. Ohira",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-02",
+    "digest": "2026-12-02",
+    "gist": "Estimates maximum energies of cosmic rays accelerated by accretion shocks in massive dark matter halos at z~10, with implications for early IGM heating.",
+    "abstract": "The impacts of cosmic rays (CRs) on cosmological evolution at the early universe are still an open question. These first-generation CRs are proposed to heat up and ionize intergalactic medium (IGM) and generate magnetic fields in large scales. In this work, we investigate CR acceleration by accretion shocks in massive dark matter halos at the redshift of $\\sim 10$, where the cooling of shocked thermal gas can be ignored. The maximum accelerated energies of both electrons and protons are discussed. A potential detectable X-ray emission is expected, which is produced by inverse-Compton scattering between CR electrons and cosmic microwave background photons. These X ray could heat the IGM. Only",
+    "interest": [
+      "Gaggero"
+    ]
   }
 ]
