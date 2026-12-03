@@ -1464,5 +1464,183 @@
     "interest": [
       "Gaggero"
     ]
+  },
+  {
+    "id": "2612.02907",
+    "title": "Hunting for quark flavour violating decay $H(125) \\to b \\, s$ at the FCC-ee",
+    "authors": "A. Desai, K. Hidaka",
+    "area": "hep-ph",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Estimates how well FCC-ee at 240 GeV could limit the flavour-violating Higgs decay H→bs, using BDT classifiers and jet-flavour tagging across four Z decay channels.",
+    "abstract": "We study the sensitivity of FCC-ee (240 GeV) to the branching ratio of quark flavour violating (QFV) Higgs boson decays $H(125) \\to bs$ (inclusive of $b\\bar{s}$ and $\\bar{b}s$). Signal events are $e^- e^+ \\to Z H(\\to b s)$ with four $Z$-boson decay channels $Z \\to e^+e^-, \\, \\mu^+\\mu^-, \\, \\nu\\bar\\nu, \\, q\\bar{q}$. The MC-generated signal events are selected using physics-motivated selections together with channel-dependent BDT classifiers, with jet-flavour identification by using the ParticleNet jet-tagging algorithm in order to enhance the signal to background ratio efficiently. For the expected total integrated luminosity of $10.8$ ab$^{-1}$, the expected $95\\%$ CL upper limit on the bran",
+    "interest": [
+      "Barducci",
+      "Buttazzo",
+      "Korajac",
+      "Chaudhary"
+    ]
+  },
+  {
+    "id": "2612.02682",
+    "title": "Soft unclustered energy patterns from Higgs boson decays at the FCC-ee",
+    "authors": "A. Senol, H. Denizli",
+    "area": "hep-ph",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Studies FCC-ee sensitivity to exotic Higgs decays into soft unclustered energy patterns from strongly coupled hidden sectors, using the clean ZH recoil.",
+    "abstract": "Strongly coupled hidden sectors with a large 't Hooft coupling can produce soft unclustered energy patterns (SUEPs), which consist of high-multiplicity, nearly isotropic sprays of soft particles. At hadron colliders such signatures are notoriously difficult to trigger on and to separate from pile-up and QCD backgrounds. We study the sensitivity of the FCC-ee to exotic Higgs boson decays to SUEPs in $e^+e^-\\to ZH$ with $Z\\to\\ell^+\\ell^-$ ($\\ell=e,\\mu$) at $\\sqrt{s}=240$ GeV and 10.8 ab$^{-1}$. The signal is simulated consistently with the official FCC-ee winter2023 samples, and the analysis is performed in the FCCAnalyses framework with the IDEA detector described by Delphes. Using the recoil",
+    "interest": [
+      "Barducci",
+      "Marino"
+    ]
+  },
+  {
+    "id": "2612.02563",
+    "title": "Thermalization after Runaway Phase Transitions: Implications for Gravitational Waves and Dark Matter",
+    "authors": "M. Yamada",
+    "area": "hep-ph",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Follows the energy of scalar quanta produced by runaway bubble collisions as they thermalize, and what this implies for gravitational waves and dark matter production.",
+    "abstract": "Collisions of runaway bubbles in a first-order phase transition produce highly energetic quanta of the scalar field. The subsequent transport and thermalization of these quanta govern the redistribution and dissipation of energy. In this paper, we derive the scalar particle spectrum at the completion of the phase transition from the statistical properties of bubble nucleation, growth, and collisions. We then follow the evolution of the particle spectrum and the temperature of the thermal bath, accounting for cosmic expansion and the Landau-Pomeranchuk-Migdal (LPM) effect on particle splittings. We compare sudden and smooth damping of the anisotropic stress and find that the source lifetime p",
+    "interest": [
+      "Ekhterachian",
+      "Strumia"
+    ]
+  },
+  {
+    "id": "2612.02502",
+    "title": "Post-inflationary enhancement of vector dark matter production",
+    "authors": "G. H. dos Santos, C. S. Fong, M. H. Rahat",
+    "area": "hep-ph",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Shows that a vector field produced tachyonically via a Chern-Simons coupling can account for dark matter, with production continuing after inflation in alpha-attractor models.",
+    "abstract": "In single field inflation, a pseudoscalar inflaton field can couple to a new vector gauge boson through the Chern-Simons coupling. This can lead to tachyonic production of one of the transverse modes of the vector field during inflation, and assuming that it is stable or long-lived enough, can make up the entirety of dark matter. We revisit the previous work by considering $\\alpha$-attractor inflationary potentials and show that the production of the vector field is sensitive to the evolution of Hubble scale as well as the evolution of the inflaton field velocity. We further show that the production continues after inflation, in particular, both transverse modes can experience tachyonic prod",
+    "interest": [
+      "Duch",
+      "Zantedeschi"
+    ]
+  },
+  {
+    "id": "2612.03382",
+    "title": "KSVZ Axion-Electron Coupling Revisited",
+    "authors": "K. Choi et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Recomputes the KSVZ axion-electron coupling, finding a three-loop gluon-top-Higgs contribution that can dominate over the known electroweak and pion-mixing terms.",
+    "abstract": "We revisit the axion-electron coupling in Kim-Shifman-Vainshtein-Zakharov (KSVZ) axion models. Heavy KSVZ quarks radiatively induce an axion-Higgs coupling at three-loop order through diagrams involving gluons or electroweak gauge bosons and the top quark, which in turn generates an axion-electron coupling. Among these contributions, the gluon-top-Higgs-mediated contribution can naturally dominate over, or be comparable to, other contributions, including the well-known two-loop electroweak contributions arising when KSVZ quarks carry nonzero electroweak charges, as well as contributions induced by axion-pion mixing. We systematically examine all potentially significant contributions to the a",
+    "interest": [
+      "Zantedeschi",
+      "Panci"
+    ]
+  },
+  {
+    "id": "2612.02565",
+    "title": "A KSW Bound on Quantum Field Theory in de Sitter",
+    "authors": "D.-G. Wang",
+    "area": "hep-th",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Derives the de Sitter QFT wavefunction from the gravitational path integral and re-examines Hartle-Hawking assumptions via an analytic no-boundary instanton.",
+    "abstract": "Quantum field theory in de Sitter spacetime plays a central role in modern studies of theoretical cosmology. It is normally formulated in terms of a field-theoretic wavefunctional in the fixed background, with dynamical gravity turned off. In this paper, we will investigate how this QFT wavefunction is deduced from the gravitational path integral, and reexamine the assumptions underlying the Hartle-Hawking prescription for Euclidean state preparation. Focusing on a simple case study, we will derive an analytic description of the corresponding no-boundary instanton. Counterintuitively, even in the spectator limit where the vacuum energy is much more dominant than the energy of quantum fields,",
+    "interest": [
+      "Vichi",
+      "Strumia"
+    ]
+  },
+  {
+    "id": "2612.02575",
+    "title": "Bubble nucleation at the horizon: CDL done doubly well",
+    "authors": "T. Coudarchet et al.",
+    "area": "hep-th",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Gives a Hamiltonian description of Coleman-De Luccia bubble nucleation in de Sitter, solving the Wheeler-DeWitt equation near the horizon with a non-zero probability current.",
+    "abstract": "For gravity-dominated vacuum decays of de Sitter (dS) space, a direct geometric interpretation of the Coleman-De Luccia transition fails to explain how bubbles of new vacuum can locally form at late times in an exponentially large dS universe. We develop a Hamiltonian description in which bubbles nucleate at points and grow off shell to the parent Hubble radius, where they go on shell and expand classically. Although infinitely many derivatives become important near the horizon, we succeed in solving the Wheeler-DeWitt equation also in that region, finding a non-zero probability current across the horizon.",
+    "interest": [
+      "Fadakar"
+    ]
+  },
+  {
+    "id": "2612.02615",
+    "title": "No horizon frequencies in linear Kerr ringdown",
+    "authors": "M. Della Rocca, A. Kuntz",
+    "area": "gr-qc",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Shows horizon and redshift modes cancel in the full Kerr ringdown waveform, giving a clean prescription for computing quasi-normal mode amplitudes.",
+    "abstract": "We investigate the role of redshift and horizon modes in the ringdown of Kerr black holes following the plunge of a small particle. Although these horizon-related contributions appear in the source term for perturbation equations, we show that they cancel in the complete waveform as a consequence of the causal structure of the Green function. Our results hold at arbitrary order in a near-horizon expansion and provide a well-defined prescription to regularize computations of quasi-normal mode amplitudes for Kerr black holes.",
+    "interest": [
+      "Juliano",
+      "Trincherini"
+    ]
+  },
+  {
+    "id": "2612.04242",
+    "title": "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk",
+    "authors": "A. Neronov et al.",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Argues that slow diffusion in the Galactic disk explains cosmic rays up to the knee, with the bulk coming from nearby Sco-Cen supernovae.",
+    "abstract": "Gamma-ray observations and studies of cosmic ray (CR) transport suggest that CRs may propagate with a strongly suppressed diffusion coefficient in the Galactic disk. We show that this model provides a self-consistent solution to the problem of the origin of CRs up to the knee. The measured CR flux in this model is composed of contributions from identifiable sources within several hundred parsec distance from the Sun: The bulk of CRs may originate from supernovae in the Sco-Cen association that gave rise to the Local Bubble $\\gtrsim$ 10 Myr ago, while the fluxes of nuclei up to the break at 15 TV rigidity are dominated by the contribution from the latest star formation episode in this associa",
+    "interest": [
+      "Gaggero"
+    ]
+  },
+  {
+    "id": "2612.03621",
+    "title": "Low-frequency stochastic gravitational-wave background searches with Gaia DR4: astrometric systematics and sensitivity",
+    "authors": "V. Akhmetov et al.",
+    "area": "astro-ph.CO",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Uses Gaia DR4 proper motions of 1.59 million quasars to search for a very-low-frequency stochastic gravitational-wave background, with careful treatment of systematics.",
+    "abstract": "Astrometric observations of distant quasars provide a complementary approach to searching for gravitational waves (GWs) at very low frequencies. Proper motions (PMs) measured by Gaia can reveal large-scale angular correlations induced by GWs, but their interpretation requires careful treatment of astrometric uncertainties, sky coverage, and residual systematics. We investigate the large-scale PM field of quasars in Gaia DR4 and assess its sensitivity to a stochastic gravitational-wave background (SGWB). We construct a sample of 1.59 million quasars and develop a pixelisation scheme that preserves the full covariance information of individual PM measurements. We apply two complementary method",
+    "interest": [
+      "Trincherini"
+    ]
+  },
+  {
+    "id": "2612.02514",
+    "title": "Search for fractionally charged particles with the IceCube Neutrino Observatory",
+    "authors": "A. Sandrock (IceCube)",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "IceCube searches 12 years of data for fractionally charged particles and sets world-leading flux limits around 1e-15 cm^-2 s^-1 sr^-1.",
+    "abstract": "Free particles with a charge smaller than the elementary charge (fractionally charged particles) are predicted by numerous Beyond the Standard Model theories of physics, in particular by supersymmetric theories. We present a search for a naturally occurring flux of particles with a charge between $e/3$ and $2e/3$ with 12 years of data from the IceCube Neutrino Observatory in its full detector configuration. For an isotropic flux of fractionally charged particles in the vicinity of the detector, we set world-leading limits of the order of $10^{-15}\\,\\mathrm{cm}^{-2}\\,\\mathrm{s}^{-1}\\,\\mathrm{sr}^{-1}$. In addition, limits are also determined for a flux of fractionally charged particles which ",
+    "interest": []
+  },
+  {
+    "id": "2612.04125",
+    "title": "Status of the Mu2e experiment at Fermilab",
+    "authors": "P. Girotti (Mu2e Collaboration)",
+    "area": "hep-ex",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Status report on Mu2e, which aims to improve limits on muon-to-electron conversion by four orders of magnitude, reaching a single event sensitivity of 3e-17.",
+    "abstract": "The Mu2e experiment at Fermilab will search for the charged lepton flavor violating (CLFV), neutrinoless conversion of a negative muon into an electron in the field of an aluminum nucleus. This process is forbidden within the Standard Model and remains extremely suppressed in its minimal extensions. Any observation would be a clear sign of new physics. The signal would appear as a monoenergetic electron with an energy of 104.97~MeV, just below the muon rest mass. The Mu2e experiment aims to improve the current upper limit on this process by four orders of magnitude, targeting a single event sensitivity (SES) of $3 \\times 10^{-17}$. The experiment employs three solenoids arranged in sequence ",
+    "interest": [
+      "Marino",
+      "Ekhterachian"
+    ]
+  },
+  {
+    "id": "2612.03442",
+    "title": "Constraints on Neutrino Magnetic Moments from a Low-Threshold Liquid-Argon Ionization Spectrum and Projections for Tonne-Scale Argon Detectors",
+    "authors": "Y. Chen, Y. Wang, Y. Zhang",
+    "area": "hep-ex",
+    "announced": "2026-12-03",
+    "digest": "2026-12-03",
+    "gist": "Reinterprets DarkSide-50 ionization-only data, with a ~60 eV threshold, to constrain neutrino magnetic moments for the first time with a liquid-argon S2-only analysis.",
+    "abstract": "Neutrino magnetic moments probe physics beyond the minimal extension of the Standard Model with Dirac neutrino masses, and the enhancement of magnetic scattering as $1/T$, where $T$ is the recoil energy, rewards detectors with the lowest possible thresholds. Ionization-only (S2-only) analyses of dual-phase liquid-argon time-projection chambers have demonstrated electron-equivalent analysis thresholds below $100~\\mathrm{eV}_{ee}$; however, to our knowledge, such analyses have not previously been used to constrain neutrino magnetic moments. We reinterpret the published DarkSide-50 S2-only spectrum ($12\\,306~\\mathrm{kg\\,d}$, $4\\leq N_e<170$ electrons, threshold about $0.06~\\mathrm{keV}_{ee}$) w",
+    "interest": [
+      "Panci",
+      "Di Lecce"
+    ]
   }
 ]
