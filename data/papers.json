@@ -1642,5 +1642,195 @@
       "Panci",
       "Di Lecce"
     ]
+  },
+  {
+    "id": "2612.04684",
+    "title": "Measurement of $\\sin 2\\phi_1$ in $B^0 \\to \\psi K^0$ decays at Belle II",
+    "authors": "Belle II Collaboration",
+    "area": "hep-ex",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Belle II measures the CP-violation parameter sin2φ1 = 0.735 ± 0.023 (stat) in B⁰→ψK⁰ decays, a precision test of the CKM picture of CP violation.",
+    "abstract": "We present a measurement of the time-dependent $CP$ asymmetries in $B^0 \\to \\psi K^0$ decays using a Belle II data sample collected at the $\\Upsilon(4S)$ resonance between 2020 and 2024, and corresponding to an integrated luminosity of $493\\text{ fb}^{-1}$. The analysis combines the $B^0 \\to J/\\psi K_S^0$, $B^0 \\to \\psi(2S)K_S^0$, and $B^0 \\to J/\\psi K_L^0$ decay modes in a simultaneous fit to the decay-time distributions. The measured values of the mixing-induced and direct $CP$-violation parameters are $\\sin 2\\phi_1 = 0.735 \\pm 0.023\\text{ (stat)} \\pm 0.011\\text{ (syst)}$, $C = 0.004 \\pm 0.016\\text{ (stat)} \\pm 0.012\\text{ (syst)}$. This measurement improves the combined Belle and Belle II",
+    "interest": [
+      "Buttazzo",
+      "Barducci"
+    ]
+  },
+  {
+    "id": "2612.04547",
+    "title": "The Discovery of the Gluon",
+    "authors": "J. Ellis",
+    "area": "hep-ex",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "A personal recollection of the discovery of the gluon in three-jet events at PETRA, with the background and later developments in QCD.",
+    "abstract": "One of the most important achievements at PETRA, the $e^+ e^-$ storage ring at DESY, was the discovery of the gluon via measurements of three-jet events. Here I present a personal recollection of this discovery, book-ended by a review of the background and a summary of subsequent developments.",
+    "interest": [
+      "Marino"
+    ]
+  },
+  {
+    "id": "2612.04846",
+    "title": "First Direct Search for Galactic $^{23}$Na Axions with the NEON NaI(Tl) Experiment",
+    "authors": "S. H. Lee, S. Cho, E. Jeon et al.",
+    "area": "hep-ex",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "NEON searches for 440 keV axions from 23Na in carbon-burning stars with NaI(Tl) crystals and finds no excess, setting the first lab limit on the axion-proton coupling at the 1e-6 level.",
+    "abstract": "Carbon-burning massive stars in the Milky Way are a continuous source of 440 keV axions emitted by thermally excited $^{23}$Na. We report the first direct search for these axions via resonant absorption in the NaI(Tl) crystals of NEON. With an exposure of 11494 kg$\\cdot$days, no excess is observed, and effective axion-nucleon couplings $2.26 \\times 10^{-6} < |g_{\\rm eff}| < 1.26 \\times 10^{-2}$ are excluded at 90% credible level. This is the first laboratory limit on the axion-proton coupling at the $10^{-6}$ level. KSVZ axions of 29 eV-1.3 keV are excluded, a lower mass bound nine times below previous laboratory bounds.",
+    "interest": [
+      "Panci",
+      "Zantedeschi"
+    ]
+  },
+  {
+    "id": "2612.04481",
+    "title": "New Physics in Disguise: Standard Model Parameters at a Tera-$Z$ Factory",
+    "authors": "A. Greljo, V. Maura, B. Stefanek et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "At a Tera-Z factory, uncertainties on SM parameters (m_t, α_s, α_em) limit electroweak fits. A global fit improves them, but new physics aligned with parameter shifts can hide.",
+    "abstract": "A Tera-$Z$ factory will measure electroweak precision observables so accurately that the precision of the Standard Model parameters entering their predictions, notably $m_t$, $\\alpha_s$ and $\\alpha_{\\rm em}$, becomes a limiting factor. Within the SM, this is an opportunity: a global fit to the projected FCC-ee $Z$- and $W$-pole data determines these parameters far better than projected independent determinations. Beyond the SM, it is a caveat: new physics aligned with a SM parameter variation can be absorbed into its fitted value, and the sensitivity is then limited by the independent determination. We identify these approximately flat directions and the models that populate them. Correlated",
+    "interest": [
+      "Buttazzo",
+      "Korajac"
+    ]
+  },
+  {
+    "id": "2612.04498",
+    "title": "Cosmological Implications of the LUX-ZEPLIN Event for Boosted Dark Matter",
+    "authors": "R. Rouzbehi, M. Lee, J. Kim et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Interprets the 248 keV nuclear recoil event seen by LZ with two-component boosted dark matter, checking that the model also gives the right relic abundance.",
+    "abstract": "The recent observation of a nuclear recoil event at $248\\pm23_{\\rm stat}\\pm23_{\\rm sys}\\,\\mathrm{keV}$ by the LUX-ZEPLIN (LZ) experiment, with a global background-only significance of $2.6\\sigma$, has motivated renewed interest in alternative dark matter (DM) interpretations. We investigate a two-component boosted DM (BDM) interpretation of this high-energy recoil and study the cosmological evolution of LZ-motivated parameter sets satisfying the relic abundance requirements of the two-component system. We consider the conversion process $\\chi_2\\bar{\\chi}_2\\rightarrow\\chi_1\\bar{\\chi}_1$, which produces relativistic particles of the lighter component capable of scattering off xenon nuclei. In ",
+    "interest": [
+      "Panci",
+      "Di Lecce"
+    ]
+  },
+  {
+    "id": "2612.05035",
+    "title": "Slow modulation of pulsar timing signals from interacting ultralight dark matter fields",
+    "authors": "D. Kim, Y. Kim, H. Lee",
+    "area": "hep-ph",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Two ultralight scalar fields with quartic mixing exchange amplitude slowly, producing a long-period envelope that could appear in pulsar timing signals.",
+    "abstract": "Interactions among multiple ultralight wave dark matter fields can leave distinctive imprints on their gravitational signals. We investigate a system of two ultralight scalar fields coupled through a quartic mixing interaction and its implications for pulsar timing signals, based on their local dynamics at the present epoch. The mixing induces a slow exchange of amplitudes between the fields, generating a wave envelope with a slow timescale well separated from the field oscillation period. Unlike beating between independent oscillations, this envelope arises from the interaction itself and persists even for degenerate masses when the initial amplitudes differ, with a period set by the mixing",
+    "interest": [
+      "Marino",
+      "Zantedeschi"
+    ]
+  },
+  {
+    "id": "2612.05846",
+    "title": "Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching",
+    "authors": "W. Xing, S. Cao, G. Qin",
+    "area": "hep-ph",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "A refined linear Boltzmann transport model matches vacuum showers to in-medium transport to describe the nuclear modification of jet energy correlators in heavy-ion collisions.",
+    "abstract": "Significant nuclear modification of jet energy-energy correlator (EEC) has been observed in heavy-ion collisions relative to proton-proton collisions at the LHC, offering great potential to unveil interactions between jets and quark-gluon plasma (QGP) across different scales. However, challenges remain in a quantitative description of the jet EEC data in heavy-ion collisions. We refine the linear Boltzmann transport (LBT) model for jet-QGP interactions by matching vacuum parton shower to in-medium parton transport at a medium scale of $Q_{\\mathrm{M}} = 2$~GeV. Within this framework, we present numerical results for the nuclear modification of the jet EEC for various jet cone sizes and transv",
+    "interest": [
+      "Marino"
+    ]
+  },
+  {
+    "id": "2612.05979",
+    "title": "Coupling identifiability in cosmological collider physics: Tree protection and loop lifting",
+    "authors": "D. Zhang",
+    "area": "hep-ph",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Shows that in cosmological collider signals, coupling changes can hide behind heavy-particle mass shifts, limiting how well interactions can be reconstructed from the bispectrum.",
+    "abstract": "Primordial correlations can reveal heavy-particle masses during inflation, but reconstructing their interactions also requires separating coupling changes from mass shifts. We identify a structural limitation of this reconstruction in a model with two heavy scalar fields. When the light-heavy mixing vector is an eigenvector of the heavy coupling matrix, mass refitting hides a particular coupling displacement through second order in the frequency separation. With both masses and two local contact backgrounds free, the weakest bispectrum response is cubic, compared with quadratic at generic couplings. Eliminating the heavy fields shows that the same compensation persists in every fixed pure-li",
+    "interest": [
+      "Strumia",
+      "Ferraz"
+    ]
+  },
+  {
+    "id": "2612.04487",
+    "title": "Fermion-Monopole Scattering: From Instantons to Rotor and Back",
+    "authors": "H. Geng, Z. Wang",
+    "area": "hep-th",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Extends the instanton description of fermion-monopole scattering to a smooth 't Hooft-Polyakov monopole, connecting it with the fermion-rotor model and the monopole unitarity puzzle.",
+    "abstract": "It has recently been confirmed that Abelian instantons and the fermion-rotor model produce the same anomalous Callan-Rubakov correlators in the weak-coupling and low-energy limit. Their relation is less clear for single-fermion scattering, where the monopole unitarity puzzle concerns the identity of the outgoing state. We extend the Abelian instanton analysis from a Dirac monopole to a smooth 't Hooft-Polyakov monopole. The resulting gauge-invariant low-energy theory retains both the photon and the dynamical phase of the W-boson condensate inside the monopole core. In the weak-coupling and point-core limit, we exhibit SU(2) instantons that reduce to winding configurations of the compact roto",
+    "interest": [
+      "Marino"
+    ]
+  },
+  {
+    "id": "2612.06116",
+    "title": "From Scattering Amplitudes to Geometry: Periods and Feynman Integrals in Classical Gravity",
+    "authors": "P. Vanhove",
+    "area": "hep-th",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Reviews how post-Minkowskian gravitational observables come from amplitudes and shows that the underlying Feynman integrals are governed by a few period geometries, including K3 surfaces and Calabi-Yau threefolds.",
+    "abstract": "The post-Minkowskian expansion of classical gravity observables has become a natural meeting point for scattering amplitudes, effective field theory and gravitational-wave physics. After reviewing how classical observables are extracted from amplitudes in Einstein gravity, we develop a geometric perspective on the Feynman integrals underlying post-Minkowskian observables. The impulse through fifth post-Minkowskian order provides the central example: although many graph topologies contribute, their integral sectors are governed by only a handful of inequivalent period geometries, among them K3 surfaces and Calabi--Yau threefolds beyond the polylogarithmic sectors. We review these structures a",
+    "interest": [
+      "Brunello"
+    ]
+  },
+  {
+    "id": "2612.05362",
+    "title": "Universal Master Equations for Schwarzschild Perturbations in Higher-Curvature EFTs",
+    "authors": "J. Peng, X. Feng",
+    "area": "gr-qc",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Derives Regge-Wheeler and Zerilli equations for Schwarzschild black holes with generic higher-curvature EFT corrections, giving explicit potentials for ringdown studies.",
+    "abstract": "We derive the Regge--Wheeler and Zerilli equations at first EFT order on the Schwarzschild branch of four-dimensional vacuum gravity with arbitrary algebraic curvature polynomials invariant under spatial parity. Three curvature response functions determine the background and linear dynamics in a common Weyl representative: the background response enters both the metric and perturbation equations, while the magnetic and radiative responses enter only the perturbation equations. Treating curvature corrections as sources of the linearized Einstein equations gives explicit frequency-independent potentials and local master-field transformations that preserve the boundary conditions of ordinary is",
+    "interest": [
+      "Trincherini",
+      "Juliano"
+    ]
+  },
+  {
+    "id": "2612.04478",
+    "title": "Gravitational Waves from an Early Matter Era: Into the Nonlinear Regime",
+    "authors": "G. Domènech, N. Leister",
+    "area": "gr-qc",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Shows that existing estimates of gravitational waves from an early matter era are one source in different regimes, giving a universal spectrum and a benchmark for predictions.",
+    "abstract": "An early matter-dominated era can produce abundant gravitational waves, especially once perturbations turn nonlinear. Existing estimates, from scalar-induced waves, the Zel'dovich approximation, and N-body simulations, are treated separately. We show they are the same source in different regimes: the spectrum is continuous and scales universally with amplitude at the nonlinear scale. Depending on the primordial spectrum, the first free-fall plunge or infall onto new halos dominates the nonlinear signal, explaining the slopes from simulations. Our work sets a benchmark for robust predictions.",
+    "interest": [
+      "Zantedeschi",
+      "Ferraz"
+    ]
+  },
+  {
+    "id": "2612.05895",
+    "title": "A Pulsar Halo Candidate around PSR J2006+3102 Observed with LHAASO",
+    "authors": "LHAASO Collaboration",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "LHAASO detects the extended TeV source 1LHAASO J2005+3050 above 10σ and interprets it as a pulsar halo with energy-dependent size.",
+    "abstract": "We present observations of the extended gamma-ray source 1LHAASO J2005+3050 based on more than three years of data from the Large High Altitude Air Shower Observatory (LHAASO). The source is detected at TS $> 130$, corresponding to a statistical significance greater than $10\\sigma$. Morphological fits with a Gaussian model yield extensions of $0.307^\\circ \\pm 0.032^\\circ$ in the approximately 1--20~TeV band and $0.171^\\circ \\pm 0.066^\\circ$ above 20~TeV, suggesting an energy-dependent morphology. These observations support the interpretation of 1LHAASO J2005+3050 as a pulsar halo candidate powered by the middle-aged gamma-ray pulsar PSR J2006+3102. No extended GeV counterpart or X-ray counte",
+    "interest": [
+      "Gaggero"
+    ]
+  },
+  {
+    "id": "2612.04417",
+    "title": "Little Red Dots are merger-compacted galaxies with enveloped black holes",
+    "authors": "J. Urrutia, M. Fairbairn, V. Vaskonen, J. Ellis",
+    "area": "astro-ph.CO",
+    "announced": "2026-12-04",
+    "digest": "2026-12-04",
+    "gist": "Proposes that JWST's Little Red Dots form when mergers strip gas angular momentum, producing compact cores with enveloped, rapidly accreting black holes.",
+    "abstract": "The Little Red Dots (LRDs) discovered by JWST are about ten times smaller than galaxies of comparable stellar mass and redshift, and as we show, are too abundant to arise from the low-spin tail of the galaxy population. We propose that LRDs occur when major mergers remove angular momentum from the gas, allowing it to fall into a compact core where it forms stars and feeds the central black hole. We present a semi-analytic population model where rapid accretion produces an optically thick envelope. Our joint fit to LRD sizes, redshift-dependent abundance, and rest-frame optical and UV luminosity functions places the threshold for envelope formation at $1.2$-$2.9$ times the Eddington accretion",
+    "interest": [
+      "Gaggero"
+    ]
   }
 ]
