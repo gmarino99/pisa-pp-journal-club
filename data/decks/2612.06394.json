@@ -1,0 +1,431 @@
+{
+ "paper": "2612.06394",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Dark matter in compact stars",
+   "text": [
+    "White dwarfs and neutron stars capture dark matter (DM) through scattering. The usual assumptions: either steady annihilation, or collapse into a black hole. Number of captured particles:"
+   ],
+   "math": [
+    "\\frac{dN}{dt}=C_c-C_a N^2\\;\\Rightarrow\\;\\tau_{\\rm eq}=\\frac{1}{\\sqrt{C_c C_a}}",
+    "\\text{self-gravitating when }\\rho_\\chi\\gtrsim\\rho_\\star"
+   ],
+   "figure": {
+    "type": "hierarchy",
+    "caption": "The regimes: the paper studies the one in between.",
+    "sets": [
+     {
+      "label": "Black hole formation"
+     },
+     {
+      "label": "Self-gravitating collapse then burst"
+     },
+     {
+      "label": "Steady annihilation"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The intermediate regime",
+   "text": [
+    "The paper studies the regime in which DM accumulates until it becomes self-gravitating, then collapses and annihilates in a burst before a black hole forms."
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: number of captured particles grows, then collapses in a burst. Not the paper's numbers.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     0,
+     1.2
+    ],
+    "xlabel": "time (arbitrary)",
+    "ylabel": "captured DM  N",
+    "curves": [
+     {
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        7,
+        0.9
+       ],
+       [
+        7.05,
+        0.05
+       ],
+       [
+        10,
+        0.35
+       ]
+      ],
+      "label": "burst regime",
+      "labelAt": 3,
+      "labelY": 0.5
+     },
+     {
+      "points": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.2,
+        0.0761
+       ],
+       [
+        0.4,
+        0.145
+       ],
+       [
+        0.6,
+        0.2073
+       ],
+       [
+        0.8,
+        0.2637
+       ],
+       [
+        1.0,
+        0.3148
+       ],
+       [
+        1.2,
+        0.361
+       ],
+       [
+        1.4,
+        0.4027
+       ],
+       [
+        1.6,
+        0.4405
+       ],
+       [
+        1.8,
+        0.4747
+       ],
+       [
+        2.0,
+        0.5057
+       ],
+       [
+        2.2,
+        0.5337
+       ],
+       [
+        2.4,
+        0.559
+       ],
+       [
+        2.6,
+        0.582
+       ],
+       [
+        2.8,
+        0.6027
+       ],
+       [
+        3.0,
+        0.6215
+       ],
+       [
+        3.2,
+        0.6385
+       ],
+       [
+        3.4,
+        0.6539
+       ],
+       [
+        3.6,
+        0.6678
+       ],
+       [
+        3.8,
+        0.6803
+       ],
+       [
+        4.0,
+        0.6917
+       ],
+       [
+        4.2,
+        0.702
+       ],
+       [
+        4.4,
+        0.7114
+       ],
+       [
+        4.6,
+        0.7198
+       ],
+       [
+        4.8,
+        0.7274
+       ],
+       [
+        5.0,
+        0.7343
+       ],
+       [
+        5.2,
+        0.7406
+       ],
+       [
+        5.4,
+        0.7462
+       ],
+       [
+        5.6,
+        0.7514
+       ],
+       [
+        5.8,
+        0.756
+       ],
+       [
+        6.0,
+        0.7602
+       ],
+       [
+        6.2,
+        0.764
+       ],
+       [
+        6.4,
+        0.7674
+       ],
+       [
+        6.6,
+        0.7705
+       ],
+       [
+        6.8,
+        0.7733
+       ],
+       [
+        7.0,
+        0.7758
+       ],
+       [
+        7.2,
+        0.7781
+       ],
+       [
+        7.4,
+        0.7802
+       ],
+       [
+        7.6,
+        0.7821
+       ],
+       [
+        7.8,
+        0.7838
+       ],
+       [
+        8.0,
+        0.7853
+       ],
+       [
+        8.2,
+        0.7867
+       ],
+       [
+        8.4,
+        0.788
+       ],
+       [
+        8.6,
+        0.7891
+       ],
+       [
+        8.8,
+        0.7902
+       ],
+       [
+        9.0,
+        0.7911
+       ],
+       [
+        9.2,
+        0.792
+       ],
+       [
+        9.4,
+        0.7927
+       ],
+       [
+        9.6,
+        0.7934
+       ],
+       [
+        9.8,
+        0.794
+       ],
+       [
+        10.0,
+        0.7946
+       ]
+      ],
+      "label": "steady annihilation",
+      "labelAt": 8,
+      "labelY": 0.9,
+      "dashed": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "From collapse to a signal",
+   "text": [
+    "If the annihilation produces long-lived mediators that decay into photons or neutrinos, the burst can reach us: a mediator of lifetime $\\tau$ and boost $\\gamma$ decays at a distance $\\gamma\\beta c\\tau$ from the star, outside the dense stellar material."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Chain from capture to a time-domain signal.",
+    "nodes": [
+     {
+      "id": "c",
+      "label": "capture",
+      "x": 8,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "a",
+      "label": "self-gravitating\ncollapse",
+      "x": 32,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "n",
+      "label": "annihilation\nburst",
+      "x": 56,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     },
+     {
+      "id": "m",
+      "label": "long-lived\nmediators",
+      "x": 78,
+      "y": 22,
+      "step": 3
+     },
+     {
+      "id": "s",
+      "label": "γ / ν burst",
+      "x": 92,
+      "y": 78,
+      "step": 4
+     }
+    ],
+    "edges": [
+     {
+      "from": "c",
+      "to": "a"
+     },
+     {
+      "from": "a",
+      "to": "n"
+     },
+     {
+      "from": "n",
+      "to": "m"
+     },
+     {
+      "from": "m",
+      "to": "s",
+      "label": "decay"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Observable consequences",
+   "bullets": [
+    "White dwarfs: rare, bright bursts with durations and energies that existing transient searches do not cover",
+    "Motivates broad, model-agnostic searches in the time domain, especially toward the Galactic Center",
+    "Neutron stars: frequent, w… (abstract truncated in our copy; see the paper)"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic light curves: a rare bright burst versus a steady source. Not the paper's numbers.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     0,
+     1.2
+    ],
+    "xlabel": "time (arbitrary)",
+    "ylabel": "flux",
+    "curves": [
+     {
+      "points": [
+       [
+        0,
+        0.1
+       ],
+       [
+        4,
+        0.1
+       ],
+       [
+        4.05,
+        1
+       ],
+       [
+        4.6,
+        0.1
+       ],
+       [
+        10,
+        0.1
+       ]
+      ],
+      "label": "burst",
+      "labelAt": 6.5,
+      "labelY": 0.5
+     },
+     {
+      "points": [
+       [
+        0,
+        0.1
+       ],
+       [
+        10,
+        0.1
+       ]
+      ],
+      "label": "steady",
+      "labelAt": 1.5,
+      "labelY": 0.2,
+      "dashed": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Which transient surveys could test the white-dwarf bursts?",
+    "Which mediator lifetimes make the bursts escape and be visible?",
+    "How are the burst rates affected by DM density near the Galactic Center?",
+    "Are neutrino telescopes or gamma-ray monitors more promising?"
+   ]
+  }
+ ]
+}

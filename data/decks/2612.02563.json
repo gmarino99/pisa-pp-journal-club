@@ -1,0 +1,409 @@
+{
+ "paper": "2612.02563",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "First-order transitions and runaway bubbles",
+   "text": [
+    "In a first-order phase transition, bubbles of the true vacuum nucleate by tunnelling and expand. If friction is too small the walls run away, accelerating with a growing Lorentz factor."
+   ],
+   "math": [
+    "P(t)=e^{-I(t)},\\qquad I(t)=\\frac{4\\pi}{3}\\int^t dt'\\,\\Gamma(t')\\,r(t,t')^3",
+    "\\Gamma(t)\\simeq\\Gamma_0\\,e^{\\beta t}"
+   ],
+   "figure": {
+    "type": "potential",
+    "caption": "Tunnelling through the barrier nucleates bubbles of the true vacuum.",
+    "barrierLabel": "barrier",
+    "tunnelLabel": "bubble nucleation"
+   }
+  },
+  {
+   "title": "Collisions produce energetic scalar quanta",
+   "text": [
+    "Collisions of runaway bubbles produce highly energetic quanta of the scalar field. The paper derives the particle spectrum at completion of the transition from the statistics of nucleation, growth and collisions."
+   ],
+   "figure": {
+    "type": "events",
+    "caption": "Illustration: collimated runaway walls versus the quasi-isotropic bath of quanta afterwards.",
+    "panels": [
+     {
+      "label": "before: walls",
+      "mode": "jets"
+     },
+     {
+      "label": "after: quanta",
+      "mode": "isotropic"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Transport and thermalization",
+   "text": [
+    "The quanta transport energy and thermalize through particle splittings. The Landau–Pomeranchuk–Migdal (LPM) effect suppresses splittings: the formation time grows with energy, so energetic quanta take longer. The paper follows the spectrum and the bath temperature including cosmic expansion."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "From the collision to the thermal bath.",
+    "nodes": [
+     {
+      "id": "b",
+      "label": "bubble\ncollisions",
+      "x": 10,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "q",
+      "label": "energetic\nscalar quanta",
+      "x": 35,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "s",
+      "label": "splittings\n(LPM-suppressed)",
+      "x": 62,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     },
+     {
+      "id": "t",
+      "label": "thermal bath",
+      "x": 90,
+      "y": 50,
+      "step": 3
+     }
+    ],
+    "edges": [
+     {
+      "from": "b",
+      "to": "q"
+     },
+     {
+      "from": "q",
+      "to": "s"
+     },
+     {
+      "from": "s",
+      "to": "t"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Gravitational waves from the source lifetime",
+   "text": [
+    "Gravitational waves are sourced by the anisotropic stress of the quanta, which is damped as they thermalize. The paper compares sudden and smooth damping and relates the result to the source lifetime."
+   ],
+   "math": [
+    "\\ddot h_{ij}+3H\\dot h_{ij}-\\frac{\\nabla^2}{a^2}h_{ij}=16\\pi G\\,\\Pi^{TT}_{ij}"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: sudden versus smooth damping of the anisotropic stress. Not the paper's result.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     0,
+     1.2
+    ],
+    "xlabel": "time after transition (arbitrary)",
+    "ylabel": "anisotropic stress",
+    "curves": [
+     {
+      "points": [
+       [
+        0,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3.01,
+        0
+       ],
+       [
+        10,
+        0
+       ]
+      ],
+      "label": "sudden",
+      "labelAt": 6,
+      "labelY": 0.1,
+      "dashed": true
+     },
+     {
+      "points": [
+       [
+        0.0,
+        1.0
+       ],
+       [
+        0.1667,
+        0.946
+       ],
+       [
+        0.3333,
+        0.8948
+       ],
+       [
+        0.5,
+        0.8465
+       ],
+       [
+        0.6667,
+        0.8007
+       ],
+       [
+        0.8333,
+        0.7575
+       ],
+       [
+        1.0,
+        0.7165
+       ],
+       [
+        1.1667,
+        0.6778
+       ],
+       [
+        1.3333,
+        0.6412
+       ],
+       [
+        1.5,
+        0.6065
+       ],
+       [
+        1.6667,
+        0.5738
+       ],
+       [
+        1.8333,
+        0.5427
+       ],
+       [
+        2.0,
+        0.5134
+       ],
+       [
+        2.1667,
+        0.4857
+       ],
+       [
+        2.3333,
+        0.4594
+       ],
+       [
+        2.5,
+        0.4346
+       ],
+       [
+        2.6667,
+        0.4111
+       ],
+       [
+        2.8333,
+        0.3889
+       ],
+       [
+        3.0,
+        0.3679
+       ],
+       [
+        3.1667,
+        0.348
+       ],
+       [
+        3.3333,
+        0.3292
+       ],
+       [
+        3.5,
+        0.3114
+       ],
+       [
+        3.6667,
+        0.2946
+       ],
+       [
+        3.8333,
+        0.2787
+       ],
+       [
+        4.0,
+        0.2636
+       ],
+       [
+        4.1667,
+        0.2494
+       ],
+       [
+        4.3333,
+        0.2359
+       ],
+       [
+        4.5,
+        0.2231
+       ],
+       [
+        4.6667,
+        0.2111
+       ],
+       [
+        4.8333,
+        0.1997
+       ],
+       [
+        5.0,
+        0.1889
+       ],
+       [
+        5.1667,
+        0.1787
+       ],
+       [
+        5.3333,
+        0.169
+       ],
+       [
+        5.5,
+        0.1599
+       ],
+       [
+        5.6667,
+        0.1512
+       ],
+       [
+        5.8333,
+        0.1431
+       ],
+       [
+        6.0,
+        0.1353
+       ],
+       [
+        6.1667,
+        0.128
+       ],
+       [
+        6.3333,
+        0.1211
+       ],
+       [
+        6.5,
+        0.1146
+       ],
+       [
+        6.6667,
+        0.1084
+       ],
+       [
+        6.8333,
+        0.1025
+       ],
+       [
+        7.0,
+        0.097
+       ],
+       [
+        7.1667,
+        0.0917
+       ],
+       [
+        7.3333,
+        0.0868
+       ],
+       [
+        7.5,
+        0.0821
+       ],
+       [
+        7.6667,
+        0.0776
+       ],
+       [
+        7.8333,
+        0.0735
+       ],
+       [
+        8.0,
+        0.0695
+       ],
+       [
+        8.1667,
+        0.0657
+       ],
+       [
+        8.3333,
+        0.0622
+       ],
+       [
+        8.5,
+        0.0588
+       ],
+       [
+        8.6667,
+        0.0556
+       ],
+       [
+        8.8333,
+        0.0526
+       ],
+       [
+        9.0,
+        0.0498
+       ],
+       [
+        9.1667,
+        0.0471
+       ],
+       [
+        9.3333,
+        0.0446
+       ],
+       [
+        9.5,
+        0.0421
+       ],
+       [
+        9.6667,
+        0.0399
+       ],
+       [
+        9.8333,
+        0.0377
+       ],
+       [
+        10.0,
+        0.0357
+       ]
+      ],
+      "label": "smooth",
+      "labelAt": 6,
+      "labelY": 0.4
+     }
+    ]
+   },
+   "bullets": [
+    "The abstract is cut in our copy here; see the paper for the stated consequences for gravitational waves and dark matter"
+   ]
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How robust is the thermalization time to the treatment of LPM splitting?",
+    "Which gravitational-wave frequencies are affected by a finite source lifetime?",
+    "What does the energetic spectrum imply for non-thermal dark matter production?",
+    "Does the result change for walls with partial friction?"
+   ]
+  }
+ ]
+}

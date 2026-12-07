@@ -1507,6 +1507,12 @@
   "interest": [
    "Ekhterachian",
    "Strumia"
+  ],
+  "explain": [
+   "Question: what happens to the energetic scalar quanta produced by runaway bubble collisions as they thermalize?",
+   "Method: derive the particle spectrum at completion from nucleation, growth and collisions, then follow transport with expansion and LPM-suppressed splittings.",
+   "Result: sudden and smooth damping of the anisotropic stress are compared, linking the source lifetime to the signal (abstract truncated).",
+   "Why it matters: thermalization controls the gravitational-wave source and non-thermal dark matter production."
   ]
  },
  {
@@ -1549,6 +1555,12 @@
   "interest": [
    "Vichi",
    "Strumia"
+  ],
+  "explain": [
+   "Question: how is the QFT wavefunction in de Sitter deduced from the gravitational path integral, and are Hartle-Hawking assumptions justified?",
+   "Method: a simple case study with an analytic no-boundary instanton, in the spectator limit where vacuum energy dominates the fields.",
+   "Result: the abstract reports a counterintuitive outcome in this limit (our copy is truncated); the title points to a KSW-type bound.",
+   "Why it matters: it tests the foundations of fixed-background QFT used for inflationary correlators."
   ]
  },
  {
@@ -1696,6 +1708,12 @@
   "interest": [
    "Buttazzo",
    "Korajac"
+  ],
+  "explain": [
+   "Question: at a Tera-Z factory, do uncertainties on SM inputs (m_t, α_s, α_em) limit electroweak precision tests?",
+   "Method: a global fit to projected FCC-ee Z- and W-pole data, and a search for approximately flat directions where new physics mimics parameter shifts.",
+   "Result: within the SM the global fit determines the parameters far better than independent determinations; new physics along flat directions is absorbed into them.",
+   "Why it matters: the reach of a Tera-Z programme depends on the direction of new physics in parameter space."
   ]
  },
  {
@@ -1913,6 +1931,12 @@
   "interest": [
    "Juliano",
    "Trincherini"
+  ],
+  "explain": [
+   "Question: can nonlinear products of black-hole quasinormal modes hide inside the linear overtones of ringdown?",
+   "Method: odd-order mode products align with Kerr overtones because damping rates are nearly half-integer multiples; a complete third-order Kerr calculation.",
+   "Result: the cubic product sits 0.05 linewidths from the first overtone at spin 0.7 and is absorbed as a 0.2% frequency shift in fits.",
+   "Why it matters: overtone-based tests of gravity must account for nonlinear contamination."
   ]
  },
  {
@@ -1965,6 +1989,12 @@
   "interest": [
    "Gaggero",
    "Panci"
+  ],
+  "explain": [
+   "Idea: dark matter captured in compact stars can become self-gravitating and annihilate in a burst before forming a black hole.",
+   "Method: long-lived mediators from the annihilation decay into photons or neutrinos, making the bursts potentially observable.",
+   "Result: white dwarfs give rare, bright bursts not covered by existing transient searches; neutron stars give more frequent ones.",
+   "Why it matters: motivates broad, model-agnostic time-domain searches, especially toward the Galactic Center."
   ]
  },
  {
