@@ -1,45 +1,45 @@
 {
-  "title": "Pisa Particle Physics Journal Club",
-  "tagline": "A weekly informal meeting to discuss new papers in particle physics, cosmology and related fields.",
-  "defaults": {
-    "weekday": "Tuesday",
-    "time": "14:30",
-    "durationMinutes": 60,
-    "room": "Room 163",
-    "timezone": "Europe/Rome"
+ "title": "Pisa Particle Physics Journal Club",
+ "tagline": "A weekly informal meeting to discuss new papers in particle physics, cosmology and related fields.",
+ "defaults": {
+  "weekday": "Tuesday",
+  "time": "14:30",
+  "durationMinutes": 60,
+  "room": "Room 163",
+  "timezone": "Europe/Rome"
+ },
+ "agenda": [
+  {
+   "title": "Talks",
+   "minutes": 35,
+   "detail": "One or two participants present a result, a paper or a work in progress (about 15 minutes each, plus questions)."
   },
-  "agenda": [
-    {
-      "title": "Talks",
-      "minutes": 35,
-      "detail": "One or two participants present a result, a paper or a work in progress (about 15 minutes each, plus questions)."
-    },
-    {
-      "title": "Papers of the week",
-      "minutes": 15,
-      "detail": "A quick run through the selected papers, with their slides."
-    },
-    {
-      "title": "Draw and announcements",
-      "minutes": 10,
-      "detail": "Draw next week's speaker for a short presentation; ideas and announcements."
-    }
-  ],
-  "about": [
-    "The journal club is open to students, postdocs and staff interested in high-energy physics, astroparticle physics and cosmology.",
-    "Each weekday a short digest of new arXiv papers is posted here; vote on the ones worth discussing. Every Monday a balanced selection, favouring the most voted, becomes the programme for Tuesday. At the end of each session a name is drawn among the participants who have presented least: that person gives a short presentation the following week. The Speakers page keeps count."
-  ],
-  "proposeUrl": "",
-  "repoUrl": "https://github.com/gmarino99/pisa-pp-journal-club",
-  "updated": "2026-12-04",
-  "giscus": {
-    "repo": "gmarino99/pisa-pp-journal-club",
-    "repoId": "R_kgDOV1s_1g",
-    "papersCategory": "Announcements",
-    "papersCategoryId": "DIC_kwDOV1s_1s4DLl2b",
-    "ideasCategory": "Ideas",
-    "ideasCategoryId": "DIC_kwDOV1s_1s4DLl2e",
-    "ideasTerm": "Ideas board",
-    "interestsTerm": "Research interests"
+  {
+   "title": "Papers of the week",
+   "minutes": 15,
+   "detail": "A quick run through the selected papers, with their slides."
+  },
+  {
+   "title": "Draw and announcements",
+   "minutes": 10,
+   "detail": "Draw next week's speaker for a short presentation; ideas and announcements."
   }
+ ],
+ "about": [
+  "The journal club is open to students, postdocs and staff interested in high-energy physics, astroparticle physics and cosmology.",
+  "Each weekday a short digest of new arXiv papers is posted here; vote on the ones worth discussing. Every Monday a balanced selection, favouring the most voted, becomes the programme for Tuesday. At the end of each session a name is drawn among the participants who have presented least: that person gives a short presentation the following week. The Speakers page keeps count."
+ ],
+ "proposeUrl": "",
+ "repoUrl": "https://github.com/gmarino99/pisa-pp-journal-club",
+ "updated": "2026-12-07",
+ "giscus": {
+  "repo": "gmarino99/pisa-pp-journal-club",
+  "repoId": "R_kgDOV1s_1g",
+  "papersCategory": "Announcements",
+  "papersCategoryId": "DIC_kwDOV1s_1s4DLl2b",
+  "ideasCategory": "Ideas",
+  "ideasCategoryId": "DIC_kwDOV1s_1s4DLl2e",
+  "ideasTerm": "Ideas board",
+  "interestsTerm": "Research interests"
+ }
 }
