@@ -2035,5 +2035,196 @@
   "gist": "Tests whether a larger CMB optical depth, which could ease DESI-related tensions, is consistent with kSZ limits from ACT and SPT and the Lyman-alpha forest.",
   "abstract": "The latest results from DESI, when combined with CMB data, provide a preference for evolving dark energy or a neutrino mass posterior that lies low relative to the expected minimum. These tensions within $\\Lambda$CDM could be eased if the optical depth to the CMB, $\\tau_{\\rm CMB}$, is $\\sim 0.09$, several sigma above the latest low-$\\ell$ EE measurement from Planck. We investigate this solution's consistency with constraints on the endpoint of reionization from the Ly$\\alpha$ forest, upper limits on the patchy kSZ power spectrum signal from ACT DR6, and limits on the trispectrum signal from SPT-3G. We aim to address three challenges to any kSZ power spectrum analysis by conservatively accoun",
   "interest": []
+ },
+ {
+  "id": "2612.11520",
+  "title": "The $C$-parameter at high precision in QCD: from the two-jet region to the Sudakov shoulder",
+  "authors": "U. Aglietti, G. Ferrera, W. Ju, et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Three-loop soft constant and N3LL resummation of the C-parameter in e+e- annihilation, matched to NNLO and compared with LEP and SLD data. Gives a precise handle on event shapes and hadronisation.",
+  "abstract": "We present a high-precision QCD calculation of the $C$-parameter distribution in electron-positron annihilation. We compute the previously unknown three-loop soft constant, which allows us to perform full N$^3$LL resummation in Laplace space for the two-jet region. We also introduce a novel resummation formula for the Sudakov shoulder, which ensures continuity of the distribution, and apply it at NNLL accuracy. Both resummations are matched to the NNLO fixed-order calculation. Including a two-parameter model of hadronisation effects, we obtain excellent agreement with LEP and SLD data over the full kinematic range using a value of the strong coupling $\\alpha_S(m_Z)$ consistent with the world",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.10773",
+  "title": "High-energy cLFV scattering at $\\mu$TRISTAN: impact of heavy neutral leptons",
+  "authors": "E. Pinsard, J. Kriewald, A. Teixeira",
+  "area": "hep-ph",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Shows that lepton-flavour-violating scattering at the muTRISTAN collider can probe the Inverse Seesaw beyond future low-energy experiments and FCC-ee Tera-Z, especially for tau flavour.",
+  "abstract": "We investigate the prospects of the proposed asymmetric collider $\\mu$TRISTAN to probe charged lepton flavour violating (cLFV) scatterings induced by heavy neutral leptons. Within the Inverse Seesaw (3,3), we compare the projected sensitivity of $\\mu$TRISTAN with low-energy cLFV searches, and with flavour violating $Z$ decays at FCC-ee. Our results show that $\\tau$-flavour violating scatterings can surpass the sensitivity of future high-intensity experiments and Tera-$Z$ facilities over significant regions of the Inverse Seesaw parameter space, highlighting the discovery potential of $\\mu$TRISTAN for New Physics.",
+  "interest": [
+   "Barducci",
+   "Buttazzo",
+   "Chaudhary"
+  ]
+ },
+ {
+  "id": "2612.11475",
+  "title": "Dark matter as an isopartner of normal matter",
+  "authors": "C. Merabet, N. Baouche, A. Ahriche, et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Proposes a new SU(2)_H isospin symmetry pairing each right-handed fermion with a dark-sector isopartner, unifying dark and ordinary matter in common multiplets.",
+  "abstract": "According to weak isospin symmetry, each fermion belongs to a left-handed doublet, whereas the corresponding right-handed fermions are singlets. We propose a new isospin symmetry, denoted by $SU(2)_{H}$, under which each right-handed fermion is paired with a new isopartner that may belong to the dark sector. We demonstrate that $SU(2)_H$ unifies dark matter and ordinary matter within common multiplets, thereby extending the ordinary matter sector to include a dark sector. We assume that each new dark-sector particle carries a dark charge $D=\\pm 1$, while ordinary standard model fields carry $D=0$. Since $D$ neither commutes nor closes algebraically with the $SU(2)_{H}$ generators, the gauge ",
+  "interest": []
+ },
+ {
+  "id": "2612.10554",
+  "title": "The Trispectrum at the Cosmological Collider: Analytic Shapes and Planck Bounds",
+  "authors": "T. Ahmed, S. Banik, S. Hasan",
+  "area": "hep-ph",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Computes exact trispectra of quasi-single-field inflation as polylogarithms and fits them to Planck, tightening the bound on the quartic self-coupling by about a factor of sixteen.",
+  "abstract": "The primordial trispectrum probes particle self-interactions during inflation. Using Feynman integration techniques, we compute the contact and exchange trispectra of quasi-single-field inflation, exact in the momenta, at the conformally coupled mass in the weak-mixing limit. We express both as multiple polylogarithms, with uniform transcendental weights set by the number of interactions that break conformal symmetry. Fitting the exact finite-mixing contact template to Planck data, we constrain the quartic self-coupling to $|\\lambda|<0.13$ at $95\\%$ CL for $m=\\rho=H$, about sixteen times tighter than the current bound. We estimate that cubic exchange relaxes this limit to $0.14$. Finally, we",
+  "interest": [
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.11206",
+  "title": "Higgs boson pair production in HEFT and SMEFT: NLO QCD cross sections as functions of Wilson coefficients",
+  "authors": "M. Bär, B. Chargeishvili, G. Heinrich",
+  "area": "hep-ph",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Provides fast, flexible parametrisations of Higgs-pair cross sections as functions of HEFT and SMEFT Wilson coefficients at NLO QCD, with uncertainty estimates.",
+  "abstract": "We present a new and efficient way to produce flexible parametrisations of total and differential cross sections for Higgs boson pair production as a function of Wilson coefficients in HEFT and SMEFT with both linear and quadratic truncation, and we provide updated coefficients with reliable uncertainty estimates.",
+  "interest": [
+   "Barducci"
+  ]
+ },
+ {
+  "id": "2612.08383",
+  "title": "Exploring the structure of isotropic events in pp collisions using the flattenicity event shape variable",
+  "authors": "L. Serkin, G. Paić, A. Sánchez Rodríguez",
+  "area": "hep-ph",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Uses the flattenicity event shape to select quasi-isotropic, hedgehog-like events in 13 TeV pp collisions and compares Pythia, Herwig and EPOS predictions.",
+  "abstract": "In this paper we apply the recently introduced flattenicity event shape variable to study inelastic proton-proton collisions at $\\sqrt{s} = 13$ TeV. We use this observable to identify events characterized by an extended structure of low momentum tracks filling in a quasi-isotropic way the pseudorapidity-azimuth phase space, the so-called hedgehog-like events. We study flattenicity using several state-of-the-art Monte Carlo event generators, such as Pythia 8, Herwig 7 and EPOS 4. We compare the flattenicity event shape with other event shape variables commonly used to study the structure of events, such as aplanarity, centrality, sphericity, transverse thrust and transverse spherocity. We fin",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.11444",
+  "title": "Measurement of the $H \\rightarrow \\mu^{+} \\mu^{-}$ decay in $pp$ collisions with the ATLAS detector",
+  "authors": "ATLAS Collaboration",
+  "area": "hep-ex",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Run 3 plus Run 2 measurement of H to mu mu: a 4.3 sigma excess over background (3.0 expected), the clearest sign yet of Higgs coupling to second-generation fermions.",
+  "abstract": "A measurement of the decay of the Higgs boson into the dimuon final state is presented using the full $pp$ collision dataset recorded by the ATLAS experiment during Run 3 of the Large Hadron Collider, corresponding to an integrated luminosity of 307 fb$^{-1}$ at $\\sqrt{s} = 13.6$ GeV. To enhance the sensitivity, the results are combined with those from Run 2, which correspond to an integrated luminosity of 140 fb$^{-1}$ at $\\sqrt{s} = 13$ GeV. Combining the two data-sets, an excess of events over the background is observed with a significance of $4.3 \\sigma$ ($3.0 \\sigma$ expected in the Standard Model). The best-fit signal strength, defined as the ratio of the measured cross-section $\\sigma",
+  "interest": [
+   "Barducci",
+   "Buttazzo",
+   "Chaudhary",
+   "Korajac"
+  ]
+ },
+ {
+  "id": "2612.11394",
+  "title": "Search for long-lived charged particles based on ATLAS muon spectrometer time-of-flight information from 13 TeV $pp$ collisions",
+  "authors": "ATLAS Collaboration",
+  "area": "hep-ex",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Search for slow, charged long-lived massive particles using muon-spectrometer time-of-flight on the full 140/fb dataset. No excess; sets limits on several supersymmetric scenarios.",
+  "abstract": "A search for charged long-lived massive particles is presented, performed on the full 140 $\\mathrm{fb}^{-1}$ dataset from $\\sqrt{s}=13$ TeV proton-proton collisions recorded by the ATLAS detector at the CERN LHC between 2015 and 2018. It is based on the mass of candidates reconstructed from measurements of time-of-flight observables in the resistive-plate chambers of the muon spectrometer, sensitive to the relatively low velocity of heavy charged particles. No significant deviations from the expected Standard Model background are observed and constraints are set on several supersymmetric scenarios. Pair production of detector-stable $\\tilde{\\tau}_{1}$ and $\\tilde{\\tau}_{2}$ particles is excl",
+  "interest": [
+   "Barducci"
+  ]
+ },
+ {
+  "id": "2612.08191",
+  "title": "Holographic Warm Inflation",
+  "authors": "R. Sundrum, Z. Xu",
+  "area": "hep-th",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Builds a controlled warm-inflation model from a strongly coupled thermal bath with a 5D holographic dual, giving well-defined cosmological correlators.",
+  "abstract": "Warm inflation with thermally induced primordial density fluctuations offers an intriguing alternative to standard inflation, yet robust predictions remain theoretically challenging. We show a controlled theory of warm inflation can arise from a strongly interacting thermal bath with a holographic description in 5D. We find a 5D geometry dual to a steady thermal state supported by slow-roll inflation with approximate 4D scale-invariance. We formulate the interacting quantum state without sensitivity to the pre-inflationary past, leading to well-defined cosmological correlators.",
+  "interest": [
+   "Strumia",
+   "Ferraz"
+  ]
+ },
+ {
+  "id": "2612.09858",
+  "title": "Cusp Sum Rules in CFTs with Line Defects",
+  "authors": "Y. Erhan, S. Giombi, A. Pendse",
+  "area": "hep-th",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Derives exact sum rules relating the cusp anomalous dimension at fourth order in the angle to integrals of displacement and tilt four-point functions on conformal line defects.",
+  "abstract": "The cusp anomalous dimension is an interesting observable which encodes non-trivial dynamical information about a line defect. The coefficients of its expansion at small cusp angles can be related to the correlation functions of displacement and tilt operators on a straight conformal line. In this paper we derive three integral identities relating the fourth-order terms in the small-angle expansion of the cusp anomalous dimension to cross-ratio integrals of displacement and tilt four-point functions. These identities provide exact sum rules which constrain the defect conformal data in terms of the cusp anomalous dimension. In perturbation theory, due to a characteristic weak-coupling enhance",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.11693",
+  "title": "Nonlinear gravitational tails of Minkowski spacetime: mimickers, spacetime formulae, and the curvature origin of second-order black hole tails",
+  "authors": "A. Rostworowski",
+  "area": "gr-qc",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Analyses nonlinear gravitational tails on Minkowski spacetime: shows exact tail mimickers, that second-order tails cancel, and that black-hole tails at this order are curvature effects.",
+  "abstract": "Minkowski spacetime, the simplest solution of Einstein's equations, is the end state of gravitational dynamics without collapse and the far zone of any asymptotically flat black hole. For gravitational waves relaxing to it, we show that noncompact initial data produce exact tail mimickers; that tails obey spacetime formulae, whereas asymptotic rates, valid only for $t\\gg r$ or retarded times much shorter than advanced ones, can mislead; and that the second-order source is the wave operator acting on a local function, so second-order tails cancel. Second-order black hole tails are thus curvature effects.",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.10236",
+  "title": "Polar quasinormal modes and quasibound states of black holes in quadratic gravity",
+  "authors": "Q. Lai, Y. Piao, J. Zhang",
+  "area": "gr-qc",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Computes polar quasinormal modes and quasibound states of Schwarzschild and non-Schwarzschild black holes in quadratic gravity, finding an avoided crossing on the non-Schwarzschild branch.",
+  "abstract": "We derive coupled second-order master equations for polar spin-2 perturbations of Schwarzschild and non-Schwarzschild black holes in quadratic gravity and compute their quasinormal modes (QNMs) and quasibound states (QBSs) for $\\ell=1$ and $\\ell=2$. On the non-Schwarzschild branch, the Tensor and massless-led QNMs exhibit an avoided crossing near the bifurcation. On this branch, the ADM mass and the complex frequencies of both QNMs and QBSs approach finite, nonzero values as the horizon radius tends to zero at fixed spin-2 mass. Although the six fundamental QNM families considered remain damped for $0.005\\leq p\\lesssim1.127$, where $p=\\mu r_h$ is the dimensionless horizon radius, we find gro",
+  "interest": [
+   "Trincherini",
+   "Juliano",
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.11403",
+  "title": "The Threshold for Primordial Black Hole Formation: Acoustic Response and Shape Parameters",
+  "authors": "I. Musco, A. Riotto",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "Describes the linear acoustic response of primordial-black-hole-forming overdensities in real space and links the formation threshold to the shape of the compaction profile.",
+  "abstract": "In a radiation dominated universe the linear gravitational potential is the uniform volume average of its primordial value within a sphere whose radius is the sound horizon. This simple real-space picture retains the full wavelength dependence and allows us to follow the linear acoustic response of the overdensities that give rise to primordial black holes, relating this response to the geometry of their initial compaction profiles. Using numerical threshold sequences, we show that, although the critical peak compaction depends mainly on the peak-curvature parameter $\\alpha$, the critical interior mean can depart substantially from the commonly adopted value $\\simeq0.4$, the so-called \"unive",
+  "interest": [
+   "Zantedeschi",
+   "Ferraz",
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2611.38288",
+  "title": "Differential probes of jet evolution with charged energy-energy correlators at ALICE",
+  "authors": "M. Hwang (ALICE Collaboration)",
+  "area": "nucl-ex",
+  "announced": "2026-12-08",
+  "digest": "2026-12-08",
+  "gist": "ALICE measures charged energy-energy correlators in jets in pp collisions, giving new constraints on hadronization through energy flow and charge conservation.",
+  "abstract": "Energy-energy correlators (EECs) are energy-weighted cross-sections of particle pairs. They reflect QCD dynamics across the full scales of jet evolution by separating energy scales in the jet fragmentation through the angular distance of the particle pairs in the jet. Charged EECs probe the energy flux carried by pairs with the same or opposite electric charges. The interplay between energy distribution and charge conservation enables charged EECs to provide novel constraints on hadronization mechanisms. We present measurements of two-point charged EECs for charged-particle jets in pp collisions at $\\sqrt{s} =$ 5.02 TeV using the ALICE detector, and compare them to models employing different",
+  "interest": [
+   "Marino"
+  ]
  }
 ]
