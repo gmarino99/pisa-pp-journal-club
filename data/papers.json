@@ -2226,5 +2226,185 @@
   "interest": [
    "Marino"
   ]
+ },
+ {
+  "id": "2612.12024",
+  "title": "Probing Jet Quenching Dynamics with Higher- and Lower-Point Energy Correlators",
+  "authors": "S. Alipour-fard, A. Budhraja, A. Kudinoor et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Higher- and lower-point energy correlators are shown to probe jet quenching dynamics, offering new handles on how jets interact with the medium.",
+  "abstract": "Energy correlators are a class of jet substructure observables that have recently attracted considerable interest due to their ability to separate physics at different scales, suppress soft radiation, and simplify the connection to the underlying theory. We show the potential of higher- and lower-point energy correlators to distinguish different aspects of jet quenching, using simulated data from the Hybrid Model and JEWEL to probe various mechanisms of jet--medium interactions. We consider both projected and resolved energy correlators and define an analytic continuation of the resolved 3-point correlator in the angular weights $\\nu_1$ and $\\nu_2$, corresponding effectively to an $N$-point ",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.12731",
+  "title": "Axions and ALPs beyond the QCD axion",
+  "authors": "S. Gori",
+  "area": "hep-ph",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "A review of axions and axion-like particles that depart from the QCD axion mass-coupling relation, and of the accelerator and other searches targeting them.",
+  "abstract": "The QCD axion provides an elegant solution to the strong CP problem while simultaneously offering a well-motivated dark matter candidate. While the canonical QCD axion is a compelling experimental target, its strict mass-coupling relation heavily restricts its visible signatures at accelerator experiments. This review provides a survey of heavier axions and generic axion-like-particles (ALPs), exploring scenarios in which the axion mass is decoupled from its decay constant through additional confining dynamics, thereby opening new viable parameter space in the MeV-GeV range. Grounded in the Effective Field Theory (EFT) framework, we review the matching of ultraviolet flavor-changing and flav",
+  "interest": [
+   "Strumia",
+   "Ferraz",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.13677",
+  "title": "One Event, Many Interpretations: Dark Matter Scenarios for the LZ High Energy Nuclear Recoil",
+  "authors": "A. Chattaraj, A. Majumdar, D. Papoulias et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Interprets the single high-energy nuclear recoil event seen by LZ as spin-1/2 dark matter scattering, and tests which scenarios fit without lower-energy excess.",
+  "abstract": "The LUX-ZEPLIN (LZ) Collaboration has recently reported a single high-energy nuclear recoil event, LZ230616, at $T_\\mathcal{N}= 248 \\pm 23 \\rm{(stat)} \\pm 23 \\rm{(sys)}$ keV, with no accompanying excess at lower recoil energies. We interpret this event in terms of spin-1/2 dark matter (DM) scattering off xenon nuclei. We perform a comprehensive analysis considering the possibility of: 1) elastic, 2) endothermic inelastic and 3) exothermic inelastic scattering. In each case we further consider the possibility of scattering happening through a heavy mediator such as: a) scalar, b) vector, c) pseudoscalar and d) axial-vector. Using a binned likelihood constructed from the public LZ data and the",
+  "interest": [
+   "Panci",
+   "Di Lecce"
+  ]
+ },
+ {
+  "id": "2612.13695",
+  "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
+  "authors": "Y. Gouttenoire, M. Lewicki, P. Toczek et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Argues that strongly supercooled first-order phase transitions do form primordial black holes, because bubble walls carry vacuum energy into false-vacuum regions.",
+  "abstract": "We show that strongly supercooled first-order phase transitions efficiently form primordial black holes (PBHs), contrary to recent results. The difference comes from the bubble walls, which carry the released vacuum energy into the regions that are still in the false vacuum and source the metric perturbations. Bracketing the fate of the walls after they collide between free streaming and instant thermalisation, we find that PBHs exceed the dark matter abundance for $\\beta/H_\\star\\lesssim5$--$8$ around the electroweak scale.",
+  "interest": [
+   "Strumia",
+   "Zantedeschi",
+   "Ferraz",
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.11890",
+  "title": "3d CFT Bootstrap with Parity Violation",
+  "authors": "N. Umasankar, M. Mitchell, D. Poland",
+  "area": "hep-th",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Conformal bootstrap of conserved currents in 3d CFTs without parity, giving numerical bounds on stress-tensor and current data.",
+  "abstract": "We study the conformal bootstrap of four conserved currents in three-dimensional CFTs without parity symmetry. After classifying the three-point structures, we derive the independent correlator data and crossing equations allowed by conservation. The resulting numerical bounds constrain the stress-tensor central charge and operator gaps throughout the conformal-collider disk. To compare with Chern-Simons-matter theories, we compute the large-level collider coordinates and stress-tensor central charge for a single Dirac fermion coupled to an Abelian gauge field, and determine its singlet dimension through four loops. Matching these expansions to the dual Wilson-Fisher endpoint gives Pad\\'e es",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.13596",
+  "title": "Thermal Current Correlators: From OPE to Conductivity",
+  "authors": "D. Bozkurt, W. Knop, E. Pomoni",
+  "area": "hep-th",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Extends the analytic thermal bootstrap to current two-point functions and derives conductivity from the thermal OPE using closed-form Polyakov blocks.",
+  "abstract": "We extend the analytic thermal bootstrap to two-point functions of conserved currents and use it to derive the conductivity from the thermal OPE. We construct the corresponding thermal Polyakov blocks in closed form, at arbitrary separation and momentum, and obtain inversion formulas relating thermal OPE data to quasinormal modes. Through the Kubo formula, the conductivity becomes a sum over these blocks plus a remainder. In the free scalar and the large-$N$ $O(N)$ model, the resummed operator towers reproduce the exact conductivity, including the Drude weight. For the $R$-current of $\\mathcal N=4$ SYM, the remainder is exponentially small at large frequency yet supplies the entire dissipati",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.13626",
+  "title": "Nonlinear Quasinormal Modes of Kerr Black Holes",
+  "authors": "N. Khera, H. Yang",
+  "area": "gr-qc",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Builds a perturbative framework to compute nonlinear quasinormal-mode amplitudes of Kerr black holes, useful for modelling ringdown close to merger.",
+  "abstract": "Nonlinear effects of a black hole ringdown become important as ringdown models are extended towards the merger. We develop a perturbative framework for computing nonlinear quasinormal-mode amplitudes of Kerr black holes. The framework predicts each driven nonlinear quasinormal mode amplitude from first principles as a product of the parent linear mode amplitudes and coupling coefficients determined by the mass and spin of the remnant black hole. We apply this framework to third order to compute modes that include the backreaction of the changing mass and spin of the remnant black hole onto the gravitational radiation.",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.13329",
+  "title": "Scalar-Induced Gravitational Waves in Full General Relativity",
+  "authors": "Z. Ning, X. Zeng, R. Cai et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "First numerical-relativity computation of scalar-induced gravitational wave spectra at large curvature amplitudes, beyond perturbation theory.",
+  "abstract": "Scalar-induced gravitational waves (SIGWs) arise from nonlinear interactions of primordial curvature perturbations, calling for a fully nonperturbative treatment at large amplitudes. For the first time, we use numerical-relativity simulations to calculate their spectra in full general relativity. For Gaussian curvature perturbations with a narrow lognormal power spectrum peaked at $k_\\star$ and with integrated amplitude $A_\\zeta$, the extracted spectra recover the standard second-order prediction at small amplitudes. At intermediate amplitudes ($A_\\zeta \\sim 10^{-3}$), the results reveal a multipeaked structure with higher acoustic resonances near $k_n/k_\\star \\simeq n/\\sqrt{3}$. This struct",
+  "interest": [
+   "Ferraz",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.13556",
+  "title": "Alone in the dark? A pulsar-timing limit on the nearest objects to the Solar System",
+  "authors": "D. Williams, G. Woan, N. Gray",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Uses pulsar timing to limit how close a dark compact object, such as a black hole, could be to the Solar System without detection.",
+  "abstract": "How close could a dark compact object, such as a black hole or neutron star with no detectable emission, be to the Solar System without it being detected? Directly detecting a black hole is unlikely, while luminous neutron stars constitute only a fraction of the overall population. Indirect methods exist, but microlensing and astrometry are sensitive only along particular lines of sight, while limits from planetary ephemerides and pulsar accelerations cover the surrounding volume but are not sensitive to the motion of a distant object. As an object passes close to the Solar System it will cause the Solar System barycentre to accelerate; the rate of change of this acceleration will imprint a ",
+  "interest": [
+   "Marino",
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.13571",
+  "title": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+  "authors": "S. Adduci Faria, R. Alves Batista, E. de Gouveia Dal Pino",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Predicts high-energy neutrino signals from cosmic-ray acceleration and transport in galaxy clusters.",
+  "abstract": "Galaxy clusters stand out as natural laboratories for studying the acceleration and propagation of high-energy cosmic rays. These environments host large-scale shocks and turbulence capable of accelerating cosmic rays to very high energies, while their size and magnetic fields can confine these particles for long periods. This confinement allows cosmic rays to interact with the intracluster gas and produce high-energy neutrinos and gamma rays. In this work, we numerically investigate the diffusive transport of cosmic rays in galaxy clusters with different dynamical states and compare two spatial distributions of sources: a central source and sources distributed in proportion to the baryon de",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.11917",
+  "title": "Primordial Non-Gaussianity with the 21-cm Power Spectrum: Forecasts for HERA",
+  "authors": "K. Gutman, S. Libanore, J. Bernal et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Forecasts how well HERA's 21-cm power spectrum can constrain primordial non-Gaussianity and thus inflationary physics.",
+  "abstract": "The statistics of primordial density fluctuations encode information about the physics of inflation. While single-field slow-roll models predict nearly Gaussian initial conditions, a broad class of alternatives generates primordial non-Gaussianity (PNG). One observable that can constrain PNG is the redshifted 21-cm signal from cosmic dawn and the epoch of reionization. This signal probes star formation across the galaxy population, including galaxies hosted by rare halos whose abundance is highly sensitive to the tail of the density distribution, hence to PNG. We implement local-type PNG, parametrized by an amplitude $f_{\\rm NL}$, in both the initial conditions and the halo statistics of the",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.13105",
+  "title": "The OCTOPUS Project for Lepton-Collider Vertex-Detector R&D",
+  "authors": "D. Dannheim, F. Agnese, J. Andrea et al.",
+  "area": "physics.ins-det",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Presents the OCTOPUS R&D programme on fine-pitch monolithic pixel sensors in 65 nm CMOS for future lepton-collider vertex detectors.",
+  "abstract": "The OCTOPUS project focuses on the simulation, development, and evaluation of fine-pitch monolithic pixel sensors produced in the TPSCo 65 nm CMOS imaging process. All activities are pursued within the DRD3 collaboration on solid-state detectors. The key final development goals target the requirements of vertex detectors for future lepton-collider experiments. They include a single-point resolution of 3$~\\mu$m, a time resolution below 10$~$ns, a pixel hit-rate capability of up to 100$~$MHz/cm$^2$, thinning to below 50$~\\mu$m, an average power consumption below 50$~$mW/cm$^2$, a minimal inactive periphery area, and a sensor architecture scalable to a large-area detector system and withstandin",
+  "interest": [
+   "Barducci",
+   "Buttazzo",
+   "Chaudhary"
+  ]
+ },
+ {
+  "id": "2612.11900",
+  "title": "Exact Gravitational Bremsstrahlung of a High-Energy Massless--Massive Particle Collision",
+  "authors": "L. Bohnenblust, C. Eriksen, J. Hoogeveen et al.",
+  "area": "hep-th",
+  "announced": "2026-12-09",
+  "digest": "2026-12-09",
+  "gist": "Computes exactly in G the gravitational waveform from a high-energy massless particle scattering off a heavy compact body, using worldline QFT.",
+  "abstract": "Using resummed worldline quantum field theory, we compute the classical gravitational waveform emitted by the scattering of a high-energy $E$ massless particle off a compact body of mass $m\\ll E$ exactly in Newton's constant $G$ and at leading order in $m/E$ -- the analogue of the first-order self-force waveform. It takes the form of a two-dimensional integral that is readily evaluated numerically after absorbing the infrared divergence into the retarded time. Its post-Minkowskian expansion, which we control at any order, is asymptotic with factorially growing coefficients. Yet, it is Borel summable to the exact waveform. Finally, we compute the total radiated four-momentum of the encounter,",
+  "interest": [
+   "Brunello"
+  ]
  }
 ]
