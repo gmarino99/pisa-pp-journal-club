@@ -2406,5 +2406,199 @@
   "interest": [
    "Brunello"
   ]
+ },
+ {
+  "id": "2612.15216",
+  "title": "First observation of the $K^{+}\\!\\rightarrow\\!\\mu^{+}\\nu\\mu^{+}\\mu^{-}$ decay",
+  "authors": "NA62 Collaboration",
+  "area": "hep-ex",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "First observation of K+→μ+νμ+μ− by NA62, with a branching ratio of 1.3e-8 and limits on muonphilic force carriers.",
+  "abstract": "The NA62 experiment has observed the $K^{+}\\!\\rightarrow\\!\\mu^{+}\\nu\\mu^{+}\\mu^{-}$ decay for the first time, using data collected at the CERN SPS in 2017-2025. From 12338 decay candidates with an estimated background of $1331 \\pm 82$ events, the inclusive $K^{+}\\!\\rightarrow\\!\\mu^{+}\\nu\\mu^{+}\\mu^{-}(\\gamma)$ branching ratio is measured to be $(1.295 \\pm 0.021)\\times 10^{-8}$. A search for a particle $X$ in the $K^{+}\\!\\rightarrow\\!\\mu^{+}\\nu X$, $X\\!\\rightarrow\\!\\mu^{+}\\mu^{-}$ decay chain has also been performed. Upper limits on the decay rate and coupling parameter are established within two specific muonphilic force carrier models.",
+  "interest": [
+   "Buttazzo"
+  ]
+ },
+ {
+  "id": "2612.15376",
+  "title": "The C-parameter in $e^+e^-$ at N$^4$LL+$O(\\alpha_s^3)$",
+  "authors": "S. Abreu, L. Buonocore, E. P. Byrne et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Three-loop soft function for the C-parameter gives the first N4LL+O(αs^3) event-shape predictions, a key ingredient for precision QCD at future lepton colliders.",
+  "abstract": "Precision event shapes are a cornerstone of the QCD programme at future lepton colliders. In this work, we take a key step in this direction by computing the three-loop soft function for the C-parameter. The calculation is performed with a recently developed semi-numerical method for dipole soft functions and provides one of the final ingredients for N$^4$LL resummation in soft-collinear effective theory, up to the still-unknown five-loop cusp anomalous dimension for which a numerical estimate is available. We then present the first C-parameter predictions at this perturbative order matched to an $O(\\alpha_s^3)$ fixed-order calculation. We assess the numerical impact of the N$^4$LL correctio",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.14269",
+  "title": "Three-point energy correlator at next-to-leading order in the collinear limit of $\\mathcal N=4$ super Yang-Mills theory",
+  "authors": "K. Yan, X. Zhang",
+  "area": "hep-th",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "First analytic result for the full shape dependence of the three-point energy correlator at NLO in the collinear limit of N=4 SYM, involving elliptic polylogarithms.",
+  "abstract": "We present the first analytic result for the full shape dependence of the three-point energy correlator at next-to-leading order in the collinear limit of $\\mathcal{N}=4$ super Yang-Mills theory. The real and virtual contributions are constructed from different lightlike limits of a common correlation-function integrand. The analytic result is expressed in terms of single-valued polylogarithms of up to weight four, characterized by an eight-letter symbol alphabet, and elliptic multiple polylogarithms. The underlying elliptic geometry emerges from the integration over real radiation in overlapping splitting channels and is associated with a $\\Gamma_0(4)$ family of elliptic curves. In the sque",
+  "interest": [
+   "Marino",
+   "Brunello"
+  ]
+ },
+ {
+  "id": "2612.14311",
+  "title": "Probing Charged Lepton Flavor Violating Interactions via $\\mu^+\\to e^+\\gamma\\gamma$ and $\\mathrm{M}\\to\\gamma\\gamma$",
+  "authors": "S. Chen, S. Zhao, Y. Huang et al.",
+  "area": "hep-ex",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Proposes an experiment to search for μ+→e+γγ and muonium decay to two photons, expecting a limit near 1e-13 in one year.",
+  "abstract": "The neutrinoless diphoton decay $\\mu^+\\to e^+\\gamma\\gamma$ and muonium annihilation $\\mathrm{M}\\to\\gamma\\gamma$ probe charged lepton flavor violation involving two photons. We present the detector concept and expected sensitivity of the proposed experiment. Based on Geant4 simulations, McMule background calculations, and profile likelihood analyses, one year of data taking at a muon rate of $10^7\\,\\mu^+/\\mathrm{s}$ would reach expected upper limits of $9.4\\times10^{-14}$ on $\\mathcal{B}(\\mu^+\\to e^+\\gamma\\gamma)$ and $7.3\\times10^{-13}$ on $\\mathcal{B}(\\mathrm{M}\\to\\gamma\\gamma)$ at $90\\%$ confidence level. This experiment would improve the Crystal Box limit on $\\mathcal{B}(\\mu^+\\to e^+\\gamm",
+  "interest": [
+   "Marino",
+   "Di Lecce"
+  ]
+ },
+ {
+  "id": "2612.14868",
+  "title": "First evidence for a light axion-like particle in the CMB",
+  "authors": "A. Srivastav, R. Khatri, S. Majumdar",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Claims evidence that resonant CMB photon–ALP conversion explains the reported temperature decrement along cosmic filaments. A striking claim worth scrutinising.",
+  "abstract": "We report the first-ever evidence for a light axion-like particle (ALP) in the cosmic microwave background (CMB) data. The spectral shape of the resonant conversion of CMB photons to ALPs is almost indistinguishable from the CMB temperature anisotropies in Planck data. Standard component separation algorithms cannot remove the ALP distortion, which manifests as an anomalous decrement in CMB temperature maps. Resonant conversion of the CMB photons to ALPs explains all qualitative features of the recently reported $3-4\\sigma$ temperature decrement signal, including its profile as a function of the impact parameter and its behaviour as a function of the filament density. The ALP mass determines",
+  "interest": [
+   "Marino",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.15173",
+  "title": "Convergence of nucleation rate calculations for first-order phase transitions",
+  "authors": "O. Gould, A. Kormu, D. J. Weir",
+  "area": "hep-ph",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Lattice simulations of bubble nucleation in a real singlet scalar theory compared with one-loop perturbation theory, testing nucleation-rate calculations for phase transitions.",
+  "abstract": "We study bubble nucleation in the real singlet scalar theory - a $\\phi^3+\\phi^4$ theory with a tree-level potential barrier. We perform lattice simulations to determine the bubble nucleation rate and present the full calculation of the thermodynamic phase transition parameters from lattice simulations at the time of phase transition completion. Comparing our lattice results to perturbation theory, we find extremely good agreement on homogeneous thermodynamic observables already at one-loop order. At fixed temperature, the bubble nucleation rate shows a significantly larger disagreement between methods, though this is reduced at one-loop compared to tree-level. Further, investigating differen",
+  "interest": [
+   "Ekhterachian",
+   "Fadakar",
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.13828",
+  "title": "Thermal axion production at strong coupling",
+  "authors": "J. Kuss, B. Scheihing-Hitschfeld, E. Weitz",
+  "area": "hep-ph",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Uses holography to estimate the thermal axion production rate around the QCD crossover, where perturbation theory is unreliable.",
+  "abstract": "If hot axions were in equilibrium with the primordial plasma, measurements of their frozen-out abundance should allow for a further constraining of the axion model parameters. To this end, for what concerns the QCD axion, it is imperative to accurately model thermal production around and above the QCD crossover, where the application of perturbative methods is questionable. In this study, we initiate a program that uses holography to compute the axion interaction rate in this temperature regime. First performing a computation in $\\mathcal{N}=4$ SYM, which we compare to recent pure-glue lattice results, we subsequently discuss a prescription to extrapolate our result to QCD, before computing ",
+  "interest": [
+   "Ferraz",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.15296",
+  "title": "Thermal Conformal Blocks on $S^1_\\beta \\times S^{d-1}$: Diagonal Kinematics and Analytic Continuation",
+  "authors": "S. Mandrygin",
+  "area": "hep-th",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Closed-form thermal one-point conformal blocks on S^1×S^{d-1} from diagonal four-point blocks, with Casimir equations and recursion relations.",
+  "abstract": "We compute thermal one-point conformal blocks on $S^1_\\beta \\times S^{d-1}$ by relating them to four-point conformal blocks in $\\mathbb{R}^d$ restricted to the diagonal kinematics $z = \\bar{z}$. For scalar exchange and an external symmetric traceless tensor of arbitrary even spin, analytic continuation of the diagonal conformal block yields a closed-form expression in terms of a finite sum of generalized hypergeometric functions ${}_3F_2$. Moreover, we derive the thermal Casimir equations and recursion relations in the spin of the external operator at fixed exchanged dimension, which follow directly from their diagonal counterparts through a simple change of variables.",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.15361",
+  "title": "Automatic Differentiation for Black Hole Spectroscopy",
+  "authors": "D. N. Garzon, D. Tallana",
+  "area": "gr-qc",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Combines Leaver's continued-fraction method with automatic differentiation to compute quasinormal modes, including difficult regimes near extremality.",
+  "abstract": "Advances in black-hole observations call for reliable quasinormal-mode calculations in increasingly complex models and difficult parameter regimes, including near extremality. To tackle this challenge, we propose a pipeline that combines automatic differentiation with black-hole spectroscopy. We combine Leaver's continued-fraction method with automatic differentiation in PyTorch, formulating the frequency search as a minimization problem. We test the approach by calculating the quasinormal modes of Schwarzschild and Reissner-Nordstr\\\"om black holes. We compare gradients calculated with automatic differentiation against those calculated with finite differences and examine truncation-depth con",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.15478",
+  "title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
+  "authors": "P. Figueroa, C. Garc\\'ia-Cely, G. Landini",
+  "area": "hep-ph",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Proposes using dark matter direct-detection experiments as X-ray-frequency gravitational-wave detectors via conversion in atoms, with constraints from liquid-xenon data.",
+  "abstract": "We propose a new strategy for probing high-frequency gravitational waves (GWs) through their conversion into electromagnetic radiation in the microscopic electric fields of atoms, opening the possibility of using dark matter direct-detection experiments as GW telescopes. We derive the conversion cross section in atomic targets and show that the conversion in crystals is coherent when the Bragg condition is satisfied. Using data from liquid-xenon experiments, we obtain world-leading laboratory constraints on GWs at X-ray frequencies, reaching a $(S_h^{\\rm noise})^{1/2} \\sim 10^{-36}\\,\\mathrm{Hz}^{-1/2}$ at $f\\sim 10^{19}\\,\\mathrm{Hz}$. These results significantly extend those of CAST, previou",
+  "interest": [
+   "Panci",
+   "Di Lecce"
+  ]
+ },
+ {
+  "id": "2612.15056",
+  "title": "Pulsars associated with LHAASO sources",
+  "authors": "B. Olmi, R. Bandiera, E. Amato et al.",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Statistical test of whether pulsars can power most of the LHAASO ultra-high-energy gamma-ray sources.",
+  "abstract": "The first LHAASO catalog revealed 90 $\\gamma$-ray sources emitting in the multi-TeV domain, with more than half detected above 100 TeV. The origin of these ultra-high-energy emitters remains largely unknown. However, a simple spatial inspection of their surroundings often reveals the presence of one or more pulsars. From a theoretical standpoint, highly energetic pulsars are capable of powering most of the sources detected at PeV energies to date, raising the possibility that pulsars may account for a large fraction (if not all) of the Galactic ultra-high-energy $\\gamma$-ray population. In this work, we test this scenario through a comprehensive statistical investigation of the counterparts ",
+  "interest": [
+   "Gaggero",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.14067",
+  "title": "Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS",
+  "authors": "I. DSouza, K. Christy, E. J. Baxter et al.",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Simulation-based inference with neural posterior estimation to separate dark matter subhalo sources from Poisson emission in the diffuse gamma-ray background.",
+  "abstract": "We present a mock analysis of the diffuse gamma-ray background (DGRB) using neural posterior estimation (NPE), a form of simulation-based inference. The aim is to separate the contribution of unresolved point sources, here dark matter annihilation in Milky Way subhalos, from Poisson-distributed emission, including when the two have similar spectra. To generate the simulated data used to train and test the networks, we introduce AEGIS, the Astrophysical Event Generator for Integration with Simulation-based inference. Using histograms of the photon counts in pixels, binned in energy, NPE recovers the input parameters, and its credible regions have coverage consistent with the expected levels. ",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.15398",
+  "title": "The Scalar Spectral Index of Standard Model Higgs Inflation",
+  "authors": "J. McDonald",
+  "area": "hep-ph",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Studies how quantum corrections to the Higgs potential affect the scalar spectral index in Standard Model Higgs inflation.",
+  "abstract": "We consider whether Higgs Inflation based on the unmodified Standard Model (SM) can be consistent with a significant increase of the observed value of scalar spectral index $n_{s}$. The Higgs scalar potential is known to be sufficiently stable to support inflation when the t-quark mass is at least 2$\\sigma$ below its central value based on the t-quark pole mass from cross-section measurements or when the strong coupling constant is at least 3$\\sigma$ above its central value. Here we consider how the quantum corrections to the Higgs potential affect the value of $n_{s}$. We show that, for renormalisation in the Jordan frame, the value of $n_{s}$ is significantly below the classical Higgs Infl",
+  "interest": [
+   "Ferraz",
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.13826",
+  "title": "Bootstrapping the leading scalar bispectrum from flat-space amplitudes in Horndeski power-law inflation",
+  "authors": "Y. A. Ageeva, M. A. Stepanov",
+  "area": "hep-th",
+  "announced": "2026-12-10",
+  "digest": "2026-12-10",
+  "gist": "Studies how much primordial non-Gaussianity can be reconstructed from flat-space amplitudes in boostless cosmological bootstrap for Horndeski power-law inflation.",
+  "abstract": "To what extent can primordial non-Gaussianity be reconstructed from flat-space scattering amplitudes? We address this question within the boostless cosmological bootstrap for power-law inflation in cubic Horndeski gravity. Although the leading total-energy singularity and soft consistency relations do not generally determine the bispectrum uniquely, we show that the background dynamics isolate a single cubic interaction enhanced in the small-sound-speed regime. Its derivative structure fixes the momentum dependence, while a single flat-space amplitude determines the overall normalization. The EFT analysis singles out a unique enhanced momentum structure, whose coefficient is subsequently fix",
+  "interest": [
+   "Strumia",
+   "Vichi",
+   "Trincherini"
+  ]
  }
 ]
