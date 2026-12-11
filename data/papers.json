@@ -2600,5 +2600,188 @@
    "Vichi",
    "Trincherini"
   ]
+ },
+ {
+  "id": "2612.17320",
+  "title": "Search for pair production of leptoquarks decaying to electrons and quarks in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+  "authors": "CMS Collaboration",
+  "area": "hep-ex",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "Leptoquark search in the dielectron plus dijet channel with 138 fb^-1 at 13 TeV finds no excess; scalar leptoquarks with β=1 are excluded below about 1.7 TeV.",
+  "abstract": "A search for the pair production of leptoquarks (LQs) decaying to electrons and jets is performed using proton-proton collision data recorded at a center-of-mass energy of 13 TeV with the CMS detector at the LHC. The data correspond to an integrated luminosity of 138 fb$^{-1}$ and were collected from 2016 to 2018. The LQs are assumed to decay promptly to a quark and an electron with a branching fraction $\\beta$. The search targets a final state with two electrons and two jets. No excess of data over the background expectation is observed. Scalar LQs with $\\beta=1$ are (expected to be) excluded at 95% confidence level for masses below 1710 (1760) GeV. The data are also interpreted to set excl",
+  "interest": [
+   "Korajac"
+  ]
+ },
+ {
+  "id": "2612.17304",
+  "title": "Data-driven Ionization-only Background Modeling and Mitigation in XENONnT",
+  "authors": "XENONnT Collaboration",
+  "area": "hep-ex",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "XENONnT builds a machine-learning model of ionization-only backgrounds (delayed electrons, pile-up) to improve sub-GeV light dark matter searches near detector threshold.",
+  "abstract": "Searches for rare events near detector threshold are often limited by instrumental backgrounds that are difficult to model from first principles. This is the case for ionization-only (S2-only) searches for light dark matter in dual-phase liquid xenon time projection chambers, which reach sub-keV nuclear recoil energies and probe light dark matter candidates in the sub-GeV/c$^2$ to a few GeV/c$^2$ mass range. In XENONnT, the S2-only search is limited by instrumental backgrounds such as delayed electrons emitted after large ionization signals, accidental single electron pile-ups, and radioactivity on the detector electrodes and walls. We present a data-driven machine learning framework that mo",
+  "interest": [
+   "Di Lecce",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.17204",
+  "title": "Resummed Gravitational Compton Scattering off Schwarzschild Black Holes",
+  "authors": "G. Brunello, L. Juliano, M. Meo",
+  "area": "gr-qc",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "Gravitational Compton scattering off a Schwarzschild black hole is resummed at all frequencies and evaluated to 100PM order, linking high-order coefficients to the fundamental quasinormal mode.",
+  "abstract": "We resum gravitational Compton scattering off a Schwarzschild black hole at every real frequency. The helicity-flipping $N$-matrix element is given in closed form, and the helicity-preserving one as a one-fold integral summed over its Regge poles and zeros. We give an explicit formula for every post-Minkowskian (PM) order and evaluate it through 100PM. At every order the angular dependence is given by harmonic polylogarithms and iterated integrals on one elliptic curve. Quasinormal modes are logarithmic branch points of the $N$ matrix, and the fundamental one shapes the high-order coefficients.",
+  "interest": [
+   "Brunello",
+   "Juliano",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.17318",
+  "title": "Priming black hole perturbations for the strong field",
+  "authors": "J. Parra-Martinez, Z. Zhou",
+  "area": "gr-qc",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "The Kerr circular-orbit waveform is computed to 500PN order, showing the PN series has a finite convergence radius and how to extend it past a branch point.",
+  "abstract": "We compute the multipolar waveform of a test mass on an equatorial circular orbit around a Kerr black hole to 500th post-Newtonian (PN) order, leveraging properties of the recent factorization of Cipriani et al. with finite-field arithmetic and rational reconstruction. We find that the PN series has a finite domain of convergence, limited by a branch point of the renormalized angular momentum. For the quadrupole, the PN series ceases to converge before the orbit reaches the innermost stable circular orbit (ISCO) for spins above about $0.77$. This branch point is not a true singularity of the waveform. By constructing quantities that are single-valued around it, we are able to extend the doma",
+  "interest": [
+   "Brunello",
+   "Juliano",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.15656",
+  "title": "New forecasts for ultra-light superradiant clouds from atomic interferometers, LISA and 3G gravitational wave detectors",
+  "authors": "D. Blas, D. Govardhan, C. McCabe",
+  "area": "hep-ph",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "A unified population study of gravitational-wave signals from ultralight boson clouds around stellar, intermediate and supermassive black holes, with forecasts for atom interferometers, LISA and 3G detectors.",
+  "abstract": "Ultralight scalar and vector bosons can form superradiant clouds around spinning black holes, producing gravitational waves that probe their existence independently of their dark-matter abundance. We present the first unified population study of both stochastic and individually resolvable signals from these fields across stellar-mass, intermediate-mass and supermassive black holes. A central new ingredient is an intermediate-mass black-hole (IMBH) population formed through runaway stellar collisions in dense clusters, with formation probabilities and remnant masses calibrated to numerical simulations. Following cloud growth and GW depletion, we construct peak-integrated sensitivity curves an",
+  "interest": [
+   "Trincherini",
+   "Marino",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.15653",
+  "title": "Multi-messenger probes of heavy dark matter in intermediate-mass black hole spikes",
+  "authors": "R. Caiozzo, T. Okawa, P. Ullio",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "Forecasts for gamma-ray and neutrino point sources from dark matter spikes around Galactic intermediate-mass black holes, as targets for super-heavy dark matter searches with LHAASO and others.",
+  "abstract": "Intermediate mass black holes (IMBHs) wandering in the Galactic halo could be surrounded by dense dark matter (DM) spikes, providing very bright sources of DM annihilation products. Such spikes are particularly promising targets for indirect searches for super heavy DM, since annihilation-induced depletion of their innermost regions can lead to a milder suppression of the signal with increasing DM mass than for conventional targets. We investigate the prospects for detecting gamma-ray and neutrino point sources associated with a Galactic population of IMBHs, modeled using a mock catalogue of Milky Way analogues from the EAGLE simulations, estimating the projected sensitivities of LHAASO and ",
+  "interest": [
+   "Gaggero",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.15648",
+  "title": "The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation",
+  "authors": "J. W. Foster, K. Raman, N. L. Rodd et al.",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "The ~20 GeV Fermi-LAT high-latitude excess is robust to systematics but its morphology correlates with the Fermi bubbles, not with dark matter annihilation.",
+  "abstract": "A $\\sim$20 GeV gamma-ray excess recently reported at high latitudes in the Fermi-LAT survey has been claimed to trace the morphology of dark matter (DM) annihilation, representing a possible discovery of $\\sim$TeV particle DM. We confirm the existence of this excess and find that while it appears robust to a variety of systematic tests - most importantly the choice of diffuse background model for Milky Way continuum emission - it does not have a spatial morphology consistent with that expected from DM annihilation. We show that the excess has features strongly correlated with the Fermi bubbles: it extends north and south of the Galactic center, but not along the plane, and is much brighter i",
+  "interest": [
+   "Gaggero",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.16884",
+  "title": "A minimal axion-like model for a light pseudoscalar: from the LHC to Yukawa radiation at LEP and FCC-ee",
+  "authors": "G. Arcadi, A. Djouadi",
+  "area": "hep-ph",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "A minimal light axion-like pseudoscalar with 2HDM-type Yukawa couplings, depending only on mass and tanβ, is tested against LHC data and LEP/FCC-ee Yukawa radiation.",
+  "abstract": "We consider a light axion-like pseudoscalar $a$ whose only tree-level couplings are the Yukawa couplings of the CP-odd Higgs boson of a two-Higgs-doublet model (2HDM) in its various flavor configurations, all its interactions with gauge bosons being generated by fermion loops. If all other Higgs states are heavy, this minimal model depends only on the pseudoscalar mass $M_a$ and the parameter $\\tan\\beta$. Up to an overall mixing factor, it describes the light pseudoscalar state of many extensions of the Standard Model, most notably the NMSSM, but also the 2HD+a model or a 2HDM with a complex singlet. We show that, in a large part of the parameter space of the model, dubbed mALm, it is compat",
+  "interest": [
+   "Barducci",
+   "Buttazzo"
+  ]
+ },
+ {
+  "id": "2612.17149",
+  "title": "Electroweak corrections in the SMEFT to $e^+e^-\\to\\gamma \\gamma$ at future colliders",
+  "authors": "P. P. Giardino, F. Piccinini, F. P. Ucci",
+  "area": "hep-ph",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "NLO electroweak simulation of e+e- → γγ in the SMEFT shows its sensitivity to dimension-six and dimension-eight operators at FCC-ee and linear colliders.",
+  "abstract": "We study New Physics effects in diphoton production in future colliders scenarios within the Standard Model Effective Field Theory. We simulate the process at next-to-leading order (NLO) in the electroweak coupling, including the effect of all dimension-six operators and the effect of contact dimension-eight interactions in QED. The calculation has been implemented in the Monte Carlo event generator \\textsc{BabaYaga@NLO}. Phenomenological results are presented for the FCC-ee scenario at $\\sqrt{s}=91,160,240,365~\\mathrm{GeV}$, as well as a linear high-energy collider scenario at $\\sqrt{s}=500,1000 ~\\mathrm{GeV}$ featuring polarised beams. The sensitivity of $e^+e^-\\to\\gamma\\gamma$ to New Phys",
+  "interest": [
+   "Buttazzo",
+   "Barducci"
+  ]
+ },
+ {
+  "id": "2612.17097",
+  "title": "Dark Matter Relic Abundance from a Late First-Order Phase Transition",
+  "authors": "R. Allahverdi, C. Hauptmann, P. Huang",
+  "area": "hep-ph",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "A dark-sector first-order phase transition after freeze-out decouples the dark matter relic abundance from its present-day mass and cross section, tested for Dirac DM with a dark U(1).",
+  "abstract": "We propose a scenario in which the dark matter (DM) relic abundance is not tied to its present-day mass and annihilation cross section. In this scenario, thermal freeze-out of DM is followed by a first-order phase transition (FOPT) in a dark sector. The observed relic abundance is then set by the pre-FOPT annihilation cross section and the ratio of the DM masses before and after the transition, up to dilution from entropy released by the FOPT. As an explicit realization, we study Dirac fermion DM charged under a dark $U(1)^{\\prime}$ that is broken by the FOPT, with kinetic mixing as the only portal to the Standard Model. Thermal equilibrium before freeze-out and current direct-detection limi",
+  "interest": [
+   "Ekhterachian",
+   "Duch"
+  ]
+ },
+ {
+  "id": "2612.16426",
+  "title": "Zeros of Higher-Derivative Pion Amplitudes: Hidden in Plane Site",
+  "authors": "C. M. Ghizdavet, D. Roest, T. ter Veldhuis et al.",
+  "area": "hep-th",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "Chord diagrams built from Maurer-Cartan forms classify higher-derivative pion operators compatible with Hidden Zeros of the nonlinear sigma model at any multiplicity.",
+  "abstract": "Tree-level partial amplitudes of the nonlinear sigma model vanish on special kinematic loci at arbitrary multiplicity, a phenomenon dubbed Hidden Zeros. While obscured in the conventional approach to amplitudes, as it requires collaboration between Feynman diagrams, a covariant formulation in terms of Maurer-Cartan forms makes these zeros manifest diagram by diagram. In this work, we extend this approach to higher-derivative pion interactions. We show how all higher-order operators built entirely from Maurer-Cartan forms can be represented by chord diagrams, and prove that the connected subset represents operators that are compatible with Hidden Zeros at arbitrary multiplicity. When includin",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.15730",
+  "title": "Multi-detector event shapes from CFT correlators",
+  "authors": "C. Bercini, V. Goncalves, S. Harris et al.",
+  "area": "hep-th",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "Event shapes with any number of scalar detectors in a CFT are written via the Mellin amplitude of the correlator, with a three-detector example in N=4 SYM.",
+  "abstract": "We extend the correlation-function approach to event shapes beyond two detectors. For any number $k$ of scalar detectors in a conformal field theory, the event shape can be expressed in terms of the Mellin amplitude of the $(k+2)$-point correlator integrated against a universal kernel, which we determine explicitly. The kernel separates kinematics from dynamics and indicates where event shapes can become singular. We also show that, alternatively, the event shape can be written as an integral of a $k$-fold discontinuity of the same correlator. To demonstrate the general formalism, we compute the event shape of three scalar detectors in $\\mathcal{N}=4$ SYM at both weak and strong coupling. At",
+  "interest": [
+   "Vichi",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.16093",
+  "title": "Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal",
+  "authors": "A. Nemtinova, S. Aguí Salcedo, C. Reichardt et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-11",
+  "digest": "2026-12-11",
+  "gist": "Updated CMB constraints on inflationary gravitational waves give r < 0.033 and the tightest CMB-only bound on the tensor tilt, improved further by adding LIGO-Virgo-KAGRA data.",
+  "abstract": "We present updated constraints on inflationary gravitational waves (IGWs), parameterized by the tensor-to-scalar ratio $r$ and the tensor spectral tilt $n_{\\rm t}$, using the latest cosmic microwave background (CMB) data from Planck, ACT, BICEP/Keck, and SPT. We find 95% confidence limits of $-1.1 < n_{\\rm t} < 1.5$ and $r < 0.033$, providing the tightest CMB-only constraint on $n_{\\rm t}$ to date. The upper limit on the tensor spectral tilt tightens significantly when data from LIGO-Virgo-KAGRA (LVK) are added, yielding $-1.24 < n_{\\rm t} < 0.39$, an improvement over previous CMB+LVK constraints. We find that the Big Bang nucleosynthesis bound on the total IGW energy density gives a compara",
+  "interest": [
+   "Ferraz",
+   "Zantedeschi"
+  ]
  }
 ]
