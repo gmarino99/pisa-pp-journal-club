@@ -1,0 +1,226 @@
+{
+ "paper": "2612.11444",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Why look at $H\\to\\mu\\mu$?",
+   "text": [
+    "In the Standard Model the Higgs couples to each fermion in proportion to its mass. The muon is the only second-generation fermion whose Higgs coupling is within reach at the LHC."
+   ],
+   "math": [
+    "y_f=\\frac{\\sqrt2\\,m_f}{v},\\qquad \\Gamma(H\\to f\\bar f)\\propto N_c\\,y_f^2\\,m_H"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: Yukawa coupling grows linearly with the fermion mass. Not data.",
+    "xrange": [
+     0,
+     180
+    ],
+    "yrange": [
+     0,
+     1.1
+    ],
+    "xlabel": "fermion mass (GeV)",
+    "ylabel": "coupling (arbitrary units)",
+    "curves": [
+     {
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        175,
+        1
+       ]
+      ],
+      "label": "SM: $y_f\\propto m_f$",
+      "labelAt": 60,
+      "labelY": 0.5
+     }
+    ],
+    "markers": [
+     {
+      "x": 0.1,
+      "y": 0.02,
+      "label": "μ"
+     },
+     {
+      "x": 1.8,
+      "y": 0.05,
+      "label": "c"
+     },
+     {
+      "x": 4.2,
+      "y": 0.1,
+      "label": "b"
+     },
+     {
+      "x": 173,
+      "y": 1,
+      "label": "t"
+     }
+    ]
+   }
+  },
+  {
+   "title": "A tiny peak on a large background",
+   "text": [
+    "The decay is rare, so the signal is a narrow bump in the dimuon invariant mass at $m_H$ sitting on a smoothly falling Drell–Yan continuum. The result is quoted as a signal strength:"
+   ],
+   "math": [
+    "\\mu=\\frac{(\\sigma\\times\\mathcal B)_{\\rm observed}}{(\\sigma\\times\\mathcal B)_{\\rm SM}}",
+    "m_{\\mu\\mu}^2=(p_{\\mu^+}+p_{\\mu^-})^2"
+   ],
+   "figure": {
+    "type": "histogram",
+    "caption": "Schematic: a narrow signal over a falling background. Not the paper's spectrum.",
+    "xlabel": "m_μμ",
+    "ylabel": "events",
+    "bgLabel": "Drell–Yan background",
+    "sigLabel": "H → μμ",
+    "background": [
+     90,
+     70,
+     55,
+     44,
+     36,
+     30,
+     26,
+     22,
+     19,
+     17,
+     15,
+     13
+    ],
+    "signal": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     6,
+     3,
+     1,
+     0,
+     0,
+     0
+    ],
+    "data": [
+     88,
+     73,
+     52,
+     47,
+     34,
+     29,
+     32,
+     21,
+     20,
+     16,
+     15,
+     12
+    ]
+   }
+  },
+  {
+   "title": "The analysis",
+   "text": [
+    "ATLAS uses the full Run 3 dataset, 307 fb$^{-1}$ at 13.6 TeV, and combines it with Run 2, 140 fb$^{-1}$ at 13 TeV, to gain sensitivity."
+   ],
+   "bullets": [
+    "Select events with two opposite-sign muons",
+    "Fit the dimuon mass distribution for a signal over background",
+    "Combine Run 3 and Run 2 results into one significance and one $\\mu$"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Analysis chain (schematic).",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Run 2\n140 fb⁻¹",
+      "x": 12,
+      "y": 25,
+      "step": 0
+     },
+     {
+      "id": "b",
+      "label": "Run 3\n307 fb⁻¹",
+      "x": 12,
+      "y": 75,
+      "step": 0
+     },
+     {
+      "id": "c",
+      "label": "dimuon mass\nfits",
+      "x": 45,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "d",
+      "label": "combination",
+      "x": 72,
+      "y": 50,
+      "step": 2
+     },
+     {
+      "id": "e",
+      "label": "significance\nand μ",
+      "x": 92,
+      "y": 50,
+      "step": 3,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "c"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     },
+     {
+      "from": "c",
+      "to": "d"
+     },
+     {
+      "from": "d",
+      "to": "e"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Result",
+   "bullets": [
+    "Excess over background with significance $4.3\\sigma$, against $3.0\\sigma$ expected in the SM",
+    "The observed excess is larger than the expectation, so the best-fit signal strength is above one (exact value and uncertainty are in the paper; abstract truncated in our copy)",
+    "The clearest sign so far of the Higgs coupling to a second-generation fermion"
+   ]
+  },
+  {
+   "title": "What it means",
+   "text": [
+    "Evidence for $H\\to\\mu\\mu$ tests whether the Higgs mechanism also gives mass to the muon, and whether the coupling pattern follows $y_f\\propto m_f$."
+   ],
+   "bullets": [
+    "Next steps: an observation at $5\\sigma$ and a precise $\\mu$",
+    "Any deviation from SM would point to new physics in the flavour/Higgs sector"
+   ]
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Is $4.3\\sigma$ vs $3.0\\sigma$ expected compatible with a statistical fluctuation, and what would tell us?",
+    "What would a large deviation of $\\mu$ from 1 imply for the muon Yukawa?",
+    "How well can HL-LHC and future lepton colliders measure this coupling?",
+    "Are there models with different second- and third-generation Higgs couplings?"
+   ]
+  }
+ ]
+}

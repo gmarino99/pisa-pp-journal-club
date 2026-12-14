@@ -1,0 +1,433 @@
+{
+ "paper": "2612.13695",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Supercooled first-order phase transitions",
+   "text": [
+    "A first-order transition proceeds by nucleating bubbles of true vacuum. If the nucleation is slow, the Universe supercools and vacuum energy dominates. The transition speed is set by $\\beta$:"
+   ],
+   "math": [
+    "\\Gamma(t)\\simeq\\Gamma_\\star\\,e^{\\beta (t-t_\\star)},\\qquad \\frac{\\beta}{H_\\star}\\ \\text{small}\\ \\Rightarrow\\ \\text{slow, strongly supercooled}"
+   ],
+   "figure": {
+    "type": "potential",
+    "caption": "Schematic: tunnelling from the false to the true vacuum.",
+    "barrierLabel": "barrier",
+    "tunnelLabel": "nucleation"
+   }
+  },
+  {
+   "title": "Primordial black holes",
+   "text": [
+    "A PBH forms if a region of size $\\sim H^{-1}$ has a large enough overdensity, $\\delta>\\delta_c$. Regions that transition later than average keep their vacuum energy longer and are denser."
+   ],
+   "math": [
+    "\\delta=\\frac{\\delta\\rho}{\\rho},\\qquad \\text{collapse if }\\ \\delta>\\delta_c"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: late-transitioning regions are overdense. Not the paper's numbers.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     0,
+     1.2
+    ],
+    "xlabel": "time (arbitrary)",
+    "ylabel": "energy density (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0,
+        1
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        4.1,
+        0.2
+       ],
+       [
+        10,
+        0.1
+       ]
+      ],
+      "label": "early region",
+      "labelAt": 6,
+      "labelY": 0.35
+     },
+     {
+      "points": [
+       [
+        0,
+        1
+       ],
+       [
+        7,
+        1
+       ],
+       [
+        7.1,
+        0.2
+       ],
+       [
+        10,
+        0.15
+       ]
+      ],
+      "label": "late region",
+      "labelAt": 2,
+      "labelY": 1.1,
+      "dashed": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "The claim: bubble walls matter",
+   "text": [
+    "Recent results said supercooled transitions do not make PBHs. The paper shows the opposite: the walls carry the released vacuum energy into regions that are still in the false vacuum, and so source the metric perturbations."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Mechanism (schematic).",
+    "nodes": [
+     {
+      "id": "n",
+      "label": "bubble\nnucleation",
+      "x": 10,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "w",
+      "label": "walls accelerate,\ncarry energy",
+      "x": 38,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "collision",
+      "x": 62,
+      "y": 25,
+      "step": 2
+     },
+     {
+      "id": "f",
+      "label": "energy into\nfalse-vacuum\nregions",
+      "x": 62,
+      "y": 78,
+      "step": 2,
+      "accent": true
+     },
+     {
+      "id": "p",
+      "label": "metric\nperturbations",
+      "x": 90,
+      "y": 50,
+      "step": 3
+     }
+    ],
+    "edges": [
+     {
+      "from": "n",
+      "to": "w"
+     },
+     {
+      "from": "w",
+      "to": "c"
+     },
+     {
+      "from": "w",
+      "to": "f"
+     },
+     {
+      "from": "f",
+      "to": "p",
+      "label": "sources"
+     }
+    ]
+   }
+  },
+  {
+   "title": "What happens after the collision?",
+   "text": [
+    "The fate of the walls after they collide is uncertain. The authors bracket it between two limits:"
+   ],
+   "bullets": [
+    "Free streaming: the walls' energy keeps travelling as a shell of particles",
+    "Instant thermalisation: the energy is immediately turned into plasma"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "The two limits used to bracket the result.",
+    "nodes": [
+     {
+      "id": "c",
+      "label": "wall\ncollision",
+      "x": 12,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "a",
+      "label": "free\nstreaming",
+      "x": 50,
+      "y": 22,
+      "step": 1
+     },
+     {
+      "id": "b",
+      "label": "instant\nthermalisation",
+      "x": 50,
+      "y": 78,
+      "step": 1
+     },
+     {
+      "id": "r",
+      "label": "PBH\nabundance",
+      "x": 88,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "c",
+      "to": "a"
+     },
+     {
+      "from": "c",
+      "to": "b"
+     },
+     {
+      "from": "a",
+      "to": "r"
+     },
+     {
+      "from": "b",
+      "to": "r"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Result",
+   "bullets": [
+    "Strongly supercooled transitions efficiently form PBHs, contrary to recent results",
+    "PBHs exceed the dark matter abundance for $\\beta/H_\\star\\lesssim 5$–$8$ around the electroweak scale"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: PBH abundance rises as the transition becomes slower. Illustrative only, not the paper's curve; the only quantitative statement is the threshold $\\beta/H_\\star\\lesssim5$–8.",
+    "xrange": [
+     2,
+     14
+    ],
+    "yrange": [
+     0,
+     1.2
+    ],
+    "xlabel": "β/H⋆",
+    "ylabel": "PBH abundance / DM (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        2.0,
+        1.15
+       ],
+       [
+        2.3,
+        1.1082
+       ],
+       [
+        2.6,
+        0.9539
+       ],
+       [
+        2.9,
+        0.821
+       ],
+       [
+        3.2,
+        0.7066
+       ],
+       [
+        3.5,
+        0.6082
+       ],
+       [
+        3.8,
+        0.5235
+       ],
+       [
+        4.1,
+        0.4506
+       ],
+       [
+        4.4,
+        0.3878
+       ],
+       [
+        4.7,
+        0.3338
+       ],
+       [
+        5.0,
+        0.2873
+       ],
+       [
+        5.3,
+        0.2473
+       ],
+       [
+        5.6,
+        0.2128
+       ],
+       [
+        5.9,
+        0.1832
+       ],
+       [
+        6.2,
+        0.1577
+       ],
+       [
+        6.5,
+        0.1357
+       ],
+       [
+        6.8,
+        0.1168
+       ],
+       [
+        7.1,
+        0.1005
+       ],
+       [
+        7.4,
+        0.0865
+       ],
+       [
+        7.7,
+        0.0745
+       ],
+       [
+        8.0,
+        0.0641
+       ],
+       [
+        8.3,
+        0.0552
+       ],
+       [
+        8.6,
+        0.0475
+       ],
+       [
+        8.9,
+        0.0409
+       ],
+       [
+        9.2,
+        0.0352
+       ],
+       [
+        9.5,
+        0.0303
+       ],
+       [
+        9.8,
+        0.0261
+       ],
+       [
+        10.1,
+        0.0224
+       ],
+       [
+        10.4,
+        0.0193
+       ],
+       [
+        10.7,
+        0.0166
+       ],
+       [
+        11.0,
+        0.0143
+       ],
+       [
+        11.3,
+        0.0123
+       ],
+       [
+        11.6,
+        0.0106
+       ],
+       [
+        11.9,
+        0.0091
+       ],
+       [
+        12.2,
+        0.0079
+       ],
+       [
+        12.5,
+        0.0068
+       ],
+       [
+        12.8,
+        0.0058
+       ],
+       [
+        13.1,
+        0.005
+       ],
+       [
+        13.4,
+        0.0043
+       ],
+       [
+        13.7,
+        0.0037
+       ],
+       [
+        14.0,
+        0.0032
+       ]
+      ],
+      "label": "PBH fraction",
+      "labelAt": 9,
+      "labelY": 0.2
+     }
+    ],
+    "markers": [
+     {
+      "x": 6.5,
+      "y": 0.3,
+      "label": "β/H⋆ ~ 5–8"
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Which details of the wall dynamics after collisions change the PBH yield most?",
+    "How do the PBH constraints depend on the energy scale of the transition?",
+    "Does this change the viable parameter space for gravitational-wave signals from supercooled transitions?",
+    "How does it compare with the earlier results that found no PBH formation?"
+   ]
+  }
+ ]
+}

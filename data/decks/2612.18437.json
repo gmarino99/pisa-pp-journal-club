@@ -1,0 +1,158 @@
+{
+ "paper": "2612.18437",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Planar $\\mathcal N=4$ SYM as a laboratory",
+   "text": [
+    "$\\mathcal N=4$ super Yang–Mills is a conformal gauge theory where many exact results are possible. The simplest dynamical object is the four-point correlator of stress-tensor multiplets, a function of two conformal cross ratios:"
+   ],
+   "math": [
+    "u=\\frac{x_{12}^2x_{34}^2}{x_{13}^2x_{24}^2},\\quad v=\\frac{x_{14}^2x_{23}^2}{x_{13}^2x_{24}^2},\\qquad \\langle\\mathcal O\\mathcal O\\mathcal O\\mathcal O\\rangle=\\text{free}+\\sum_{\\ell} a^{\\ell}\\,F^{(\\ell)}(u,v)"
+   ],
+   "figure": {
+    "type": "flow",
+    "caption": "Schematic: the correlator interpolates between short- and long-distance behaviour.",
+    "uvLabel": "short distance (OPE)",
+    "irLabel": "light-cone limit",
+    "note": "conformal cross ratios"
+   }
+  },
+  {
+   "title": "Four loops: what the paper computes",
+   "text": [
+    "The paper gives the planar four-loop correlator for arbitrary cross ratios. Each loop order is a sum of conformal integrals. At four loops there are 32 of them, including two elliptic ones, all determined with bootstrap methods."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Loop expansion of the correlator (schematic).",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "1 loop",
+      "x": 10,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "b",
+      "label": "2 loops",
+      "x": 32,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "3 loops",
+      "x": 54,
+      "y": 50,
+      "step": 2
+     },
+     {
+      "id": "d",
+      "label": "4 loops\n32 integrals",
+      "x": 78,
+      "y": 50,
+      "step": 3,
+      "accent": true
+     },
+     {
+      "id": "e",
+      "label": "3 polylogs\n+ 1 elliptic",
+      "x": 92,
+      "y": 18,
+      "step": 4
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     },
+     {
+      "from": "c",
+      "to": "d"
+     },
+     {
+      "from": "d",
+      "to": "e",
+      "label": "sum"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Simplicity",
+   "bullets": [
+    "Remarkably, the sum of the 32 integrals reduces to just three single-valued multiple polylogarithms and one elliptic function, plus their crossing images",
+    "On the Euclidean diagonal it simplifies further to generalized harmonic polylogarithms"
+   ],
+   "text": [
+    "The individual integrals are complicated; the physical sum is much simpler, a hint of hidden structure."
+   ]
+  },
+  {
+   "title": "OPE data: Konishi and beyond",
+   "text": [
+    "The short-distance limit expands the correlator over operators of dimension $\\Delta$. The paper reproduces the known four-loop anomalous dimension of the Konishi operator."
+   ],
+   "math": [
+    "\\mathcal O\\times\\mathcal O\\sim\\sum_{\\mathcal O'} C_{\\mathcal O'}\\,x^{\\Delta_{\\mathcal O'}-4}\\,\\mathcal O',\\qquad \\Delta_K=2+\\gamma_K(a)"
+   ],
+   "figure": {
+    "type": "spectrum",
+    "caption": "Schematic: the Konishi dimension moves away from the free value as the coupling grows.",
+    "xrange": [
+     1.5,
+     4
+    ],
+    "xlabel": "scaling dimension Δ",
+    "fixed": {
+     "x": 2,
+     "label": "free value"
+    },
+    "moving": {
+     "from": 2,
+     "to": 3.3,
+     "label": "Konishi, coupling on"
+    }
+   }
+  },
+  {
+   "title": "Light-cone limit and energy correlators",
+   "text": [
+    "The light-cone limit yields an explicit four-loop formula for the squared OPE coefficients (abstract truncated in our copy). These data feed energy correlators, which measure the energy flux correlated between two detector directions:"
+   ],
+   "math": [
+    "\\langle\\mathcal E(\\vec n_1)\\mathcal E(\\vec n_2)\\rangle=\\sum_{i,j}\\int d\\sigma\\;E_iE_j\\,\\delta^2(\\vec n_i-\\vec n_1)\\,\\delta^2(\\vec n_j-\\vec n_2)"
+   ],
+   "figure": {
+    "type": "events",
+    "caption": "Schematic: energy flow measured by two detectors in different event shapes.",
+    "panels": [
+     {
+      "label": "collimated (jets)",
+      "mode": "jets"
+     },
+     {
+      "label": "spread out",
+      "mode": "isotropic"
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "What is the structure behind the simplification of the 32-integral sum?",
+    "Which energy-correlator observables benefit most from the four-loop data?",
+    "What do elliptic functions tell us about the function space of the theory?",
+    "How far are such $\\mathcal N=4$ results from QCD energy correlators?"
+   ]
+  }
+ ]
+}

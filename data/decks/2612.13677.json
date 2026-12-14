@@ -1,0 +1,367 @@
+{
+ "paper": "2612.13677",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Direct detection and a surprising event",
+   "text": [
+    "Direct detection looks for nuclear recoils from dark matter scattering in xenon. The standard rate is:"
+   ],
+   "math": [
+    "\\frac{dR}{dE_R}=\\frac{\\rho_\\chi}{m_\\chi m_N}\\int_{v>v_{\\min}}\\! d^3v\\; v f(v)\\,\\frac{d\\sigma}{dE_R}",
+    "v_{\\min}^{\\rm el}=\\sqrt{\\frac{m_NE_R}{2\\mu^2}}"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: a standard elastic spectrum falls steeply with recoil energy. Illustrative shape only.",
+    "xrange": [
+     0,
+     300
+    ],
+    "yrange": [
+     0,
+     1.1
+    ],
+    "xlabel": "recoil energy (keV)",
+    "ylabel": "rate (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        1.0
+       ],
+       [
+        7.5,
+        0.829
+       ],
+       [
+        15.0,
+        0.6873
+       ],
+       [
+        22.5,
+        0.5698
+       ],
+       [
+        30.0,
+        0.4724
+       ],
+       [
+        37.5,
+        0.3916
+       ],
+       [
+        45.0,
+        0.3247
+       ],
+       [
+        52.5,
+        0.2691
+       ],
+       [
+        60.0,
+        0.2231
+       ],
+       [
+        67.5,
+        0.185
+       ],
+       [
+        75.0,
+        0.1534
+       ],
+       [
+        82.5,
+        0.1271
+       ],
+       [
+        90.0,
+        0.1054
+       ],
+       [
+        97.5,
+        0.0874
+       ],
+       [
+        105.0,
+        0.0724
+       ],
+       [
+        112.5,
+        0.0601
+       ],
+       [
+        120.0,
+        0.0498
+       ],
+       [
+        127.5,
+        0.0413
+       ],
+       [
+        135.0,
+        0.0342
+       ],
+       [
+        142.5,
+        0.0284
+       ],
+       [
+        150.0,
+        0.0235
+       ],
+       [
+        157.5,
+        0.0195
+       ],
+       [
+        165.0,
+        0.0162
+       ],
+       [
+        172.5,
+        0.0134
+       ],
+       [
+        180.0,
+        0.0111
+       ],
+       [
+        187.5,
+        0.0092
+       ],
+       [
+        195.0,
+        0.0076
+       ],
+       [
+        202.5,
+        0.0063
+       ],
+       [
+        210.0,
+        0.0052
+       ],
+       [
+        217.5,
+        0.0044
+       ],
+       [
+        225.0,
+        0.0036
+       ],
+       [
+        232.5,
+        0.003
+       ],
+       [
+        240.0,
+        0.0025
+       ],
+       [
+        247.5,
+        0.0021
+       ],
+       [
+        255.0,
+        0.0017
+       ],
+       [
+        262.5,
+        0.0014
+       ],
+       [
+        270.0,
+        0.0012
+       ],
+       [
+        277.5,
+        0.001
+       ],
+       [
+        285.0,
+        0.0008
+       ],
+       [
+        292.5,
+        0.0007
+       ],
+       [
+        300.0,
+        0.0006
+       ]
+      ],
+      "label": "elastic, standard",
+      "labelAt": 90,
+      "labelY": 0.3
+     }
+    ],
+    "markers": [
+     {
+      "x": 248,
+      "y": 0.03,
+      "label": "LZ230616"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The LZ event LZ230616",
+   "text": [
+    "LZ reported a single high-energy nuclear recoil at $T_{\\mathcal N}=248\\pm23\\,{\\rm (stat)}\\pm23\\,{\\rm (sys)}$ keV, with no accompanying excess at lower recoil energies."
+   ],
+   "bullets": [
+    "A steeply falling elastic spectrum would predict more events at low energy",
+    "So the question: which dark matter scenarios give a hard spectrum without a low-energy excess?"
+   ],
+   "figure": {
+    "type": "histogram",
+    "caption": "Schematic: one event at high recoil energy, nothing below. Not LZ data.",
+    "xlabel": "recoil energy",
+    "ylabel": "events",
+    "bgLabel": "expected background",
+    "sigLabel": "DM (hard spectrum)",
+    "background": [
+     6,
+     4,
+     3,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "signal": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "data": [
+     6,
+     4,
+     3,
+     2,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "title": "Scenarios considered",
+   "text": [
+    "The paper studies spin-1/2 dark matter scattering off xenon in three kinematic cases, each through four types of heavy mediator."
+   ],
+   "math": [
+    "v_{\\min}=\\frac1{\\sqrt{2m_NE_R}}\\left(\\frac{m_NE_R}{\\mu}+\\delta\\right),\\quad \\delta>0\\ \\text{endothermic},\\ \\delta<0\\ \\text{exothermic}"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Space of scenarios studied.",
+    "nodes": [
+     {
+      "id": "d",
+      "label": "DM + Xe",
+      "x": 8,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "e",
+      "label": "elastic",
+      "x": 36,
+      "y": 15,
+      "step": 1
+     },
+     {
+      "id": "n",
+      "label": "endothermic\ninelastic",
+      "x": 36,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "x",
+      "label": "exothermic\ninelastic",
+      "x": 36,
+      "y": 85,
+      "step": 1
+     },
+     {
+      "id": "m",
+      "label": "mediator:\nscalar, vector,\npseudoscalar,\naxial-vector",
+      "x": 76,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "d",
+      "to": "e"
+     },
+     {
+      "from": "d",
+      "to": "n"
+     },
+     {
+      "from": "d",
+      "to": "x"
+     },
+     {
+      "from": "e",
+      "to": "m"
+     },
+     {
+      "from": "n",
+      "to": "m"
+     },
+     {
+      "from": "x",
+      "to": "m"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Method",
+   "bullets": [
+    "A binned likelihood built from the public LZ data (rest of the abstract truncated in our copy)",
+    "Each scenario is tested for whether it explains the event while remaining consistent with the absence of lower-energy excess",
+    "Endothermic scattering needs a minimum velocity, which hardens the spectrum"
+   ],
+   "text": [
+    "Intuition: an inelastic mass splitting $\\delta$ removes low recoil energies from the spectrum."
+   ]
+  },
+  {
+   "title": "Outcome",
+   "text": [
+    "The paper delivers a comparison of the elastic, endothermic and exothermic cases for scalar, vector, pseudoscalar and axial-vector mediators. The detailed best-fit regions and which scenarios work are in the paper (abstract truncated in our copy)."
+   ]
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Is a single event enough to motivate a dark matter interpretation?",
+    "Which mass splittings and mediators survive other direct-detection and collider constraints?",
+    "Could a background explanation, rather than dark matter, be more natural?",
+    "What would a second event or a spectrum measurement change?"
+   ]
+  }
+ ]
+}
