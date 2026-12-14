@@ -2783,5 +2783,196 @@
    "Ferraz",
    "Zantedeschi"
   ]
+ },
+ {
+  "id": "2612.17840",
+  "title": "Quarkonium fragmenting energy correlators",
+  "authors": "M. Copeland, S. Fleming, T. Krasnigor",
+  "area": "hep-ph",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Introduces energy correlators that track a quarkonium in the final state and factorizes them onto NRQCD in two scale hierarchies, giving a new probe of quarkonium production in e+e- collisions.",
+  "abstract": "We consider fragmenting energy correlators (FECs) for quarkonium states as novel probes of quarkonium production at high energy colliders. In the collinear limit, where the angle between the quarkonium state and the surrounding radiation becomes small, we outline the various hierarchies between the collinear scale and the intrinsic scales involved during quarkonium production. As an example, we study the quarkonium energy correlator for $e^+e^-$ collisions at large $Q^2$, and show that the cross section can be factorized in terms of the quarkonium FEC. We calculate the matching of the FEC onto NRQCD under two different hierarchies of scales and demonstrate that these two regions access diffe",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.18245",
+  "title": "Boosted Dark Matter Across The Cosmic Ray Energy Spectrum",
+  "authors": "D. Alonso-González, D. Cerdeño, A. Ibarra et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Computes cosmic-ray-boosted dark matter from Galactic up to ultra-high-energy cosmic rays, including loss of coherence, and sets XENONnT and MiniBooNE limits with projections for future detectors.",
+  "abstract": "Cosmic rays can transfer part of their energy to dark matter (DM) particles, producing a boosted component that can be detected in experiments otherwise insensitive to light DM. In this work, we investigate the production of boosted DM across the cosmic ray energy spectrum, from Galactic cosmic rays at lower energies to ultra-high-energy cosmic rays (UHECRs) of extragalactic origin. In our calculation, we account for the loss of coherence in DM-nucleus scattering, both in the production of boosted DM and in its propagation through the Earth. We derive constraints on the spin-independent DM-proton scattering cross section from XENONnT and MiniBooNE, as well as projected sensitivities for XLZD",
+  "interest": [
+   "Panci",
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.18268",
+  "title": "Boosting Top-to-charm Higgs decays with Manifold Learning",
+  "authors": "A. De, A. Chakraborty",
+  "area": "hep-ph",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Proposes a largely unsupervised manifold-learning analysis (t-SNE, UMAP) of jet substructure and displaced tracks to search for the rare FCNC decay t→cH at the LHC.",
+  "abstract": "Flavor-changing neutral currents (FCNCs) serve as a sensitive probe of physics beyond the Standard Model, though heavily suppressed rates make them difficult to isolate at the LHC. We introduce a predominantly unsupervised machine-learning framework to search for the rare FCNC decay $t\\to cH$ (with $H\\to b\\bar b$) using high-dimensional jet substructure and displaced-track observables. Our approach integrates nonlinear dimensionality reduction, specifically $t$-distributed stochastic neighbour embedding (t-SNE) and uniform manifold approximation and projection (UMAP), with supervised classification and unsupervised clustering. Using observables capturing jet substructure, heavy-flavor conten",
+  "interest": [
+   "Barducci",
+   "Buttazzo"
+  ]
+ },
+ {
+  "id": "2612.18856",
+  "title": "Toward Closing the Turner Window and the Cosmological Triangle with Reactor Axions",
+  "authors": "H. Li, Z. Liu, N. Song",
+  "area": "hep-ph",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Studies MeV axions from nuclear reactors via hadronic couplings; Bugey-5 data with new 11B* lines close the remaining Turner window and constrain the cosmological triangle.",
+  "abstract": "Nuclear reactors provide intense, controlled sources of MeV-scale axions that freely escape the core even at large couplings. We present a comprehensive study of reactor axions produced and detected solely through hadronic axion-nucleon interactions, overcoming the trapping barrier that limits astrophysical probes. Using nuclear shell-model calculations, we evaluate previously unexplored $^{11}\\mathrm{B}^*$ deexcitation axion lines. Employing Bugey-5 heavy-water data via axion dissociation with these lines closes the entire remaining Turner window above SNO for pure proton coupling. Mapped onto the axion-photon plane, this bound yields a cosmology-independent exclusion of the cosmological tr",
+  "interest": [
+   "Zantedeschi",
+   "Strumia",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.18980",
+  "title": "No baryogenesis from Callan--Rubakov processes in the Standard Model",
+  "authors": "R. Alonso, D. Dimakou, V. V. Khoze",
+  "area": "hep-ph",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Examines whether monopole-catalysed baryon-number violation (Callan–Rubakov) with a CP-violating electromagnetic theta term can generate the baryon asymmetry in the Standard Model, and finds it cannot.",
+  "abstract": "We investigate whether the observed baryon asymmetry of the universe could be produced by $(B+L)$-violating processes catalysed by magnetic monopoles in the Standard Model (SM). In the presence of $CP$-violating $\\theta$ parameters, in particular, the often overlooked and unconstrained $\\theta_{\\textrm{em}}$ of the QED sector, monopoles acquire an electric charge and become dyons. Their interactions with SM fermions then include a Coulomb potential that is repulsive or attractive depending on the fermion's electric charge. As a result, dyons scattering off fermions in the primordial plasma catalyse $C$- and $CP$-non-conserving baryon-number-violating processes, satisfying two of the three Sa",
+  "interest": [
+   "Ekhterachian",
+   "Duch"
+  ]
+ },
+ {
+  "id": "2612.18437",
+  "title": "The Four-Loop Stress-Tensor Correlator: Simplicity, OPE Data and Energy Correlators",
+  "authors": "S. He, X. Jiang",
+  "area": "hep-th",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Presents the planar N=4 SYM four-loop stress-tensor correlator for general kinematics, with its OPE data and light-cone limit relevant for energy correlators.",
+  "abstract": "We present the four-loop four-point correlator of stress-tensor multiplets in planar $\\mathcal N=4$ supersymmetric Yang--Mills theory for arbitrary conformal cross ratios. Using bootstrap methods, we determine all 32 constituent conformal integrals, including two elliptic integrals. Remarkably, their sum reduces to just three single-valued multiple polylogarithmic functions and one elliptic function, together with their crossing images. On the Euclidean diagonal, the correlator simplifies further to generalized harmonic polylogarithms. The short-distance limit reproduces the four-loop Konishi anomalous dimension, while the light-cone limit yields an explicit four-loop formula for the squared",
+  "interest": [
+   "Marino",
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.18881",
+  "title": "scone: a cone solver for the S-matrix bootstrap",
+  "authors": "A. Guerrieri",
+  "area": "hep-th",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Presents scone, a cone solver for the non-perturbative S-matrix bootstrap that handles its severe ill-conditioning with double-double arithmetic and returns certified answers.",
+  "abstract": "The non-perturbative S-matrix bootstrap carves out the space of scattering amplitudes compatible with causality, crossing and unitarity. In practice, this program can be translated into a convex optimization problem with two difficulties: its constraints come in many forms, and the ansatz for the amplitude is so ill-conditioned that hundreds of digits are needed to solve it. We present scone, a cone solver designed around both. Each constraint is stated in its natural form, and one change of variables, computed once in high precision, removes the ill-conditioning, so that the iterations run in double-double arithmetic. Every answer comes with a certificate, checked in high precision, that no",
+  "interest": [
+   "Vichi",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.18886",
+  "title": "Scattering gravitational waveform at $G^4$ order in the small-velocity expansion",
+  "authors": "G. Brunello, S. De Angelis, D. A. Kosower et al.",
+  "area": "hep-th",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Computes the gravitational waveform from two-body scattering at O(G^4) to 6PN, giving radiated energy and angular-momentum fluxes and spectra through O(G^5).",
+  "abstract": "We compute the gravitational waveform from the scattering of two non-spinning compact bodies at fourth order in Newton's constant, $\\mathcal{O}(G^4)$, using the in-in worldline formalism. We construct the fully relativistic integrand and integrate it in the small-velocity expansion through relative 6PN order, using the method of regions. The waveform is a path to finding the radiated-energy and angular-momentum fluxes and spectra, which we derive through $\\mathcal{O}(G^5)$. For the total energy, our results are equivalent to the state-of-the-art inclusive-observable calculations. For fluxes and spectra, our result provides a new order. It is the first with corrections to radiated gravitons i",
+  "interest": [
+   "Brunello",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.17943",
+  "title": "Quasinormal Modes from Local Geometry around an Unstable Circular Photon Orbit",
+  "authors": "A. U. Palomino Ylla, D. Takagi, C.-M. Yoo et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Uses the Penrose limit around an unstable circular photon orbit to derive near-equatorial eikonal quasinormal modes of rotating black holes from local geometry.",
+  "abstract": "It is well known that, in the eikonal limit, quasinormal modes of static, spherically symmetric black holes are closely related to unstable circular null geodesics. Building on the Penrose limit, we generalise this correspondence by formulating it locally around an equatorial unstable circular null orbit in a stationary axisymmetric rotating spacetime. The Penrose limit reduces the geometry near the reference orbit to a plane wave whose transverse matrix determines an unstable Lyapunov scale and a stable transverse oscillation frequency. These quantities, together with the orbital angular velocity, determine the near-equatorial eikonal quasinormal mode spectrum. In our generalisation, we do ",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.18791",
+  "title": "Probing dissipative effects in cosmological phase transitions with space-based gravitational-wave detectors",
+  "authors": "H. Zhang, Q. Liang, S. Xiao et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Introduces a dissipation scale suppressing the high-frequency sound-wave spectrum of first-order phase transitions and assesses its detectability with Taiji using realistic noise and foregrounds.",
+  "abstract": "Gravitational waves from first-order phase transitions (PTs) in the early Universe are natural targets for space-based detectors. Dissipative effects can suppress the high-frequency part of the standard sound-wave spectrum. We introduce a dissipation scale $f_{\\rm silk}$ to characterize the strength of this effect. We investigate how dissipation affects the detectability of PT signals with Taiji and under what conditions the dissipative spectrum can be distinguished from the standard sound-wave spectrum. We use simulated Taiji data incorporating realistic instrumental noise, a Galactic double-white-dwarf (DWD) foreground, and an extragalactic compact-binary background. In our Bayesian analys",
+  "interest": [
+   "Ekhterachian",
+   "Fadakar",
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.18570",
+  "title": "Constraining the Inner Galactic Dark Matter Density Profile with the Cherenkov Telescope Array Observatory",
+  "authors": "J. Zuriaga-Puig, V. Gammaldi, J. Pérez-Romero et al.",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Forecasts CTAO sensitivity to thermal WIMP annihilation for cuspy and spiked dark matter profiles in the inner Galaxy, with a detailed Galactic Centre astrophysical model.",
+  "abstract": "The Galactic Center (GC) is one of the preferred targets in the search for gamma-ray signals of thermal dark matter (DM) due to its proximity and high DM content. GC observations yield the strongest constraints for well-known DM models, such as Weakly Interacting Massive Particles (WIMPs) and a possible fit for a multi-TeV WIMP candidate. In this context, the forthcoming Cherenkov Telescope Array Observatory (CTAO) will improve the sensitivity to DM signals in the TeV regime, thanks to both its expected angular resolution and flux sensitivity. In this work, we focus on a wide range of cuspy and spiked DM density profile distributions, including state-of-the-art modeling of the GC astrophysic",
+  "interest": [
+   "Gaggero",
+   "Panci",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.19004",
+  "title": "Support for structure near $20\\,M_\\odot$ and $60\\,M_\\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+  "authors": "S. Alvarez-Lopez, I. Juarez Reyes, S. Vitale et al.",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Two independent flexible analyses of GWTC-5.0 find consistent features in the binary black hole primary-mass distribution, including a dip near 13 solar masses and structure near 20 and 60.",
+  "abstract": "Structure in the mass distribution of merging binary black holes (BBHs) can shed light on the astrophysical processes that shape the population. While previous studies have reported hints of additional structure beyond the prominent features near $10\\,M_\\odot$ and $30\\,M_\\odot$, its significance and morphology remain uncertain and sensitive to modeling assumptions. In this Letter, we analyze the GWTC-5.0 dataset with two independent mixture models that combine parametric peaks with a flexible continuum. Despite substantially different modeling assumptions, we find striking agreement between the inferred primary-mass distributions. Across our analyses, we recover a dip near $13\\,M_\\odot$ and ",
+  "interest": []
+ },
+ {
+  "id": "2612.18558",
+  "title": "Measurement of the neutrino-nucleon cross section across four decades in energy with IceCube",
+  "authors": "IceCube Collaboration",
+  "area": "hep-ex",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Measures the neutrino-nucleon cross section from 750 GeV to 10 PeV with ten years of IceCube data via Earth attenuation, reaching sub-10% precision up to 200 TeV.",
+  "abstract": "High-energy neutrinos are attenuated by the Earth in proportion to their interaction cross section, making our planet a natural laboratory for probing neutrino-nucleon scattering. We present a measurement of the averaged neutrino/antineutrino-nucleon deep-inelastic scattering cross section from 750 GeV to 10 PeV using 10 years of IceCube data. Our result connects measurements at accelerators and high-energy neutrino observatories using a sample of both atmospheric and astrophysical neutrinos. By combining (statistically independent) track-like and shower-like event selections, we achieve sub-10% precision up to 200 TeV and leading constraints up to 10 PeV.",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.18978",
+  "title": "A posterior-predictive perspective on CMB and DESI consistency",
+  "authors": "M. Bonici, W. J. Percival, N. El Ariny et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-14",
+  "digest": "2026-12-14",
+  "gist": "Tests CMB and DESI DR2 BAO consistency with a leave-one-out posterior-predictive method and finds significant calibration departures in flat LCDM when the two are combined.",
+  "abstract": "We investigate the posterior predictive consistency of cosmic microwave background (CMB) and Dark Energy Spectroscopic Instrument (DESI) second data release baryon acoustic oscillation (BAO) measurements using the leave-one-out probability integral transform (LOO-PIT). We consider three high-$\\ell$ CMB likelihoods, Plik, HiLLiPoP, and HiLLiK, and quantify departures from predictive calibration using a dependence-aware pointwise calibration test. We find no significant inconsistencies within flat $\\Lambda$CDM for CMB-only analyses. Combining CMB with DESI BAO within flat $\\Lambda$CDM, however, leads to significant departures from posterior predictive calibration, as expected given the known t",
+  "interest": []
  }
 ]
