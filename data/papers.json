@@ -3004,5 +3004,201 @@
     "gist": "Tests CMB and DESI DR2 BAO consistency with a leave-one-out posterior-predictive method and finds significant calibration departures in flat LCDM when the two are combined.",
     "abstract": "We investigate the posterior predictive consistency of cosmic microwave background (CMB) and Dark Energy Spectroscopic Instrument (DESI) second data release baryon acoustic oscillation (BAO) measurements using the leave-one-out probability integral transform (LOO-PIT). We consider three high-$\\ell$ CMB likelihoods, Plik, HiLLiPoP, and HiLLiK, and quantify departures from predictive calibration using a dependence-aware pointwise calibration test. We find no significant inconsistencies within flat $\\Lambda$CDM for CMB-only analyses. Combining CMB with DESI BAO within flat $\\Lambda$CDM, however, leads to significant departures from posterior predictive calibration, as expected given the known t",
     "interest": []
+  },
+  {
+    "id": "2612.19291",
+    "title": "How heavy can thermal self-interacting dark matter be?",
+    "authors": "M. Dutta",
+    "area": "hep-ph",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Thermal self-interacting dark matter with a light mediator: the relic-abundance coupling and the velocity dependence of self-scattering imply an upper limit on the dark matter mass.",
+    "abstract": "Self-interacting dark matter with a light mediator produces a cross section that falls with velocity, as suggested by the inner structure of halos from dwarf galaxies to galaxy clusters. If the dark matter is a thermal relic that annihilates into the mediator, the coupling is not free but fixed by the relic abundance as a function of the dark matter mass. We show that this implies an upper limit on the dark matter mass that follows from the shape of the velocity dependence alone. We compute the self-scattering cross sections from converged partial waves, including the spin statistics of identical and distinguishable fermions for both attractive and repulsive potentials, and fit them to the c",
+    "interest": [
+      "Duch",
+      "Panci"
+    ]
+  },
+  {
+    "id": "2612.19331",
+    "title": "Strong Constraints on Evaporating Primordial Black Holes and Sub-GeV Dark Matter with Interstellar H$\\alpha$ Emission",
+    "authors": "R. K. Leane, G. Sundaresan",
+    "area": "hep-ph",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Uses H-alpha emission from interstellar gas in a dwarf galaxy to set the strongest limits on evaporating primordial black holes (10^15-10^17 g) and sub-GeV dark matter.",
+    "abstract": "Evaporating primordial black holes (PBHs) and many sub-GeV particle dark matter (DM) candidates produce photons and electrons with energies below the X-ray band or in the MeV gap between X-ray and gamma-ray telescopes. We probe these gaps using interstellar gas as the detector, in which the deposited energy makes hydrogen glow in H$\\alpha$, its red 656 nm line. Using MUSE/VLT H$\\alpha$ observations of the quiescent dwarf galaxy Leo T, we exclude evaporating PBHs as all of the DM below $\\sim1.1\\times10^{17}$g, and set the strongest limits on their abundance from $\\sim 10^{15}$ to $10^{17}$g. We also set updated and leading model-independent limits on sub-GeV DM annihilation and decay, and app",
+    "interest": [
+      "Gaggero",
+      "Zantedeschi",
+      "Panci",
+      "Marino"
+    ]
+  },
+  {
+    "id": "2612.19631",
+    "title": "Extraction of anomalous Higgs interactions at a muon collider: the advantages of $Z$-fusion",
+    "authors": "J. Lahiri, A. P., B. Mukhopadhyaya et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Shows that Z-fusion at a muon collider gives a clean, significant probe of the Higgs trilinear self-coupling via mu+mu- -> mu+mu- hh.",
+    "abstract": "We explore the potential of a muon collider in extracting the trilinear self-coupling strength of the Higgs boson ($h$), which has a crucial role in finding out if it exhibits any departure from the phenomenology set down by the standard model (SM). We point out that $Z$-fusion at a muon collider can give us rather clean and statistically significant signals of the Higgs self-coupling via the channel $ \\mu^+ \\mu^- \\rightarrow \\mu^+ \\mu^- hh $, with appropriate event selection criteria, which owe themselves to the choice of $Z$-fusion as against $W$-fusion processes. We also show that, in the way of deciding whether it is the SM Higgs, not only has the multiplicative modification $\\kappa_\\lam",
+    "interest": [
+      "Barducci",
+      "Buttazzo",
+      "Chaudhary"
+    ]
+  },
+  {
+    "id": "2612.20796",
+    "title": "MulBos: A Monte Carlo program for polarized multiboson production processes at the LHC",
+    "authors": "T. N. Dao, T. T. Huynh, D. N. Le et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Release of MulBos, a public parton-level code for polarized WW, WZ and ZZ production at the LHC at NLO QCD+EW accuracy.",
+    "abstract": "MulBos (for MultiBoson production) is a parton-level program to calculate polarized cross sections for WW, WZ, and ZZ production processes with fully leptonic decays at the LHC. The calculations are performed at next-to-leading order (NLO) QCD+EW accuracy. In this release paper, we describe important features of the program and give instructions for installation and usage. Important practical details are also provided. The source code is publicly available.",
+    "interest": [
+      "Korajac",
+      "Chaudhary"
+    ]
+  },
+  {
+    "id": "2612.22927",
+    "title": "The high-energy SMEFT fit",
+    "authors": "S. Bera, S. Banerjee, R. S Gupta et al.",
+    "area": "hep-ph",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Combined projected fit of high-energy-growing SMEFT effects in diboson and weak-boson-fusion Higgs production, giving indirect bounds on the scale of new physics.",
+    "abstract": "The strongest indirect bounds on the scale of new physics arise from effects that grow with energy with respect to the Standard Model (SM). Focussing on processes that probe the electroweak and Higgs sectors---namely the diboson production processes, $p p \\to W^+W^-,\\, W^{\\pm}Z,\\,W^{\\pm}h,\\, Zh$, and the weak boson fusion production of Higgs bosons, $pp \\to hjj$---we perform a combined fit to obtain projected constraints on the Wilson coefficients that give the leading contributions in the high-energy limit. In this limit, the dominant contributions to all the above processes in the dimension-6 SMEFT arise from a set of only four operators in the Warsaw basis. Combining the bounds from the a",
+    "interest": [
+      "Korajac",
+      "Chaudhary",
+      "Buttazzo"
+    ]
+  },
+  {
+    "id": "2612.22731",
+    "title": "Searching for non-rational Virasoro CFTs with the modular bootstrap",
+    "authors": "M. Ferragatta, F. Russo, B. C. van Rees",
+    "area": "hep-th",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Numerical modular bootstrap for non-rational 2d Virasoro CFTs with c>1, overcoming the obstacle of vacuumless solutions by imposing gaps on scalar and spinning operators separately.",
+    "abstract": "We use the numerical modular bootstrap to study non-rational Virasoro conformal field theories (CFTs), which are compact, unitary two-dimensional CFTs with $c>1$ and no conserved currents beyond the Virasoro identity module. A key obstacle in this program is the presence of vacuumless solutions, modular-invariant functions without a vacuum that enter the numerics. No functional with a finite number of derivatives can exclude them whenever they satisfy the gap assumptions. We overcome this obstacle in two ways, by imposing a scalar gap independently of the twist gap on spinning operators and by minimizing the partition function. Separating the scalar gap carves out a clean region free of vacu",
+    "interest": [
+      "Vichi",
+      "Fadakar"
+    ]
+  },
+  {
+    "id": "2612.21281",
+    "title": "Binary Black Hole Dynamics at Fifth Order in Newton's Constant",
+    "authors": "Z. Bern, R. Roiban, M. S. Ruf et al.",
+    "area": "hep-th",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Computes the complete fifth post-Minkowskian (G^5) impulse for non-spinning black-hole scattering, including dissipative effects, with a new integral-reduction algorithm.",
+    "abstract": "We present the complete impulse at the fifth post-Minkowskian order, including both conservative and dissipative contributions, thereby determining the scattering angle and total radiated energy in relativistic nonspinning black-hole encounters to $O(G^5)$. We use an efficient integration-by-parts algorithm, incorporating insights from computational algebraic geometry and machine learning. This algorithm aligns well with relativistic worldline methods and allows us to overcome one of the main obstacles in ongoing post-Minkowskian computations, enabling the complete integral reduction to be run on a personal computer, rather than requiring supercomputers. We express the result analytically in",
+    "interest": [
+      "Brunello",
+      "Trincherini"
+    ]
+  },
+  {
+    "id": "2612.22067",
+    "title": "Is inflation thermal?",
+    "authors": "P. Creminelli, J. Gambín Egea, F. Riccardi",
+    "area": "hep-th",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Shows that the stationary state of inflationary perturbations along a comoving worldline is generally not thermal, as it violates the KMS condition, despite the Bunch-Davies state.",
+    "abstract": "Do inflationary perturbations inherit the Gibbons--Hawking thermality of de Sitter space? The inflaton background selects a preferred foliation and breaks the de Sitter boosts. If deviations from the de Sitter geometry and from scale invariance are neglected, the remaining symmetries still make the state stationary along a comoving worldline. We show that this stationary state is in general not thermal: correlation functions along the worldline violate the Kubo--Martin--Schwinger (KMS) condition. This happens even though the Bunch--Davies state can still be defined by analytic continuation from the sphere. We exhibit the violation explicitly in several examples. In particular, models with a ",
+    "interest": [
+      "Ferraz",
+      "Strumia"
+    ]
+  },
+  {
+    "id": "2612.19689",
+    "title": "Kerr quasinormal modes and excitation factors from complex scaling",
+    "authors": "S. Ogawa, T. Hirose, O. Morikawa",
+    "area": "gr-qc",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Computes Kerr black hole quasinormal modes and excitation factors as eigenvalues of a matrix problem using complex scaling, a new numerical method.",
+    "abstract": "In this paper, by using the complex scaling method, we compute quasinormal modes (QNMs) of Kerr black holes as eigenvalues of a finite-dimensional matrix problem. We expand the Teukolsky variable in spin-weighted spherical harmonics, which do not depend on the frequency; then, the rotation couples neighboring angular channels, and the radial problem becomes quadratic in the frequency. After the complex scaling of the tortoise coordinate and the expansion in shifted Gaussians, the QNM condition becomes a quadratic eigenvalue problem, which we solve by linearization. For gravitational perturbations, the frequencies agree with Leaver's method to about $10^{-10}M^{-1}$ at moderate spins and to b",
+    "interest": [
+      "Trincherini",
+      "Juliano"
+    ]
+  },
+  {
+    "id": "2612.20096",
+    "title": "Double-Peaked Gravitational Waves from Relativistic Inflaton Oscillons",
+    "authors": "S. Wang, Z. Zhao",
+    "area": "astro-ph.CO",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Studies how relativistic DBI throat dynamics in string-inspired inflation produces oscillons after inflation, leading to a double-peaked gravitational-wave spectrum.",
+    "abstract": "Infrared-localized noncanonical kinetics of top-down string origin, such as warped-throat D-brane motion, is suppressed on the slow-roll plateau, leaving cosmic microwave background (CMB) observables degenerate with canonical inflation. Yet how strongly relativistic Dirac-Born-Infeld (DBI) throat dynamics reshapes postinflationary soliton formation and gravitational-wave (GW) emission remains unresolved. Formulating the Einstein-DBI action in unconstrained Hamiltonian phase space, we resolve this regime from first principles, showing that periodic throat crossings trigger sharp sound-speed drops and fragment the condensate into compact relativistic oscillons. For a smooth monodromy potential",
+    "interest": [
+      "Ferraz",
+      "Zantedeschi"
+    ]
+  },
+  {
+    "id": "2612.22566",
+    "title": "Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays",
+    "authors": "A. H. Yadav, S. Thoudam",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Finds that cosmic-ray propagation parameters fixed by the boron-to-carbon ratio fail to reproduce primary spectra above ~1 TeV/nucleon, in a standard diffusion model.",
+    "abstract": "New space-based measurements of cosmic rays up to energies of $\\sim\\,10^5$ GeV/nucleon by the AMS-02, CALET and DAMPE experiments have revealed puzzling features in the energy spectra and secondary-to-primary flux ratios of cosmic rays. Within a standard diffusion model of cosmic-ray propagation in the Galaxy, we show that propagation parameters determined from the observed boron-to-carbon ratio fail to reproduce the measured spectra above $\\sim\\,10^3$ GeV/nucleon, in contrast to general predictions. This result follows from a comprehensive analysis of multiple cosmic-ray species from protons to iron combined with the boron-to-carbon ratio within a Bayesian framework using Markov Chain Monte",
+    "interest": [
+      "Gaggero"
+    ]
+  },
+  {
+    "id": "2612.21071",
+    "title": "Probing very-light axion-like particles using the X-ray transparency of galaxy clusters with $NewAthena$/X-IFU",
+    "authors": "J. M. Sisk-Reynés, H. Hiscocks, P. Domínguez-Fernández et al.",
+    "area": "astro-ph.HE",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Forecasts how NewAthena/X-IFU could probe very-light axion-like particles through the absence of X-ray spectral distortions in galaxy clusters.",
+    "abstract": "Axion-like particles (ALPs) are hypothetical pseudoscalar particles with potentially important implications for fundamental physics and dark matter (DM). Photon-ALP interactions can induce spectral modulations as X-rays propagate through the magnetized intracluster medium (ICM). The absence of such distortions in deep $Chandra$/Grating observations of bright cluster-hosted active galactic nuclei (AGN) has set the current tightest constraints on the photon-ALP coupling $g_\\mathrm{a\\gamma}$ for very-light ALPs (masses $m_\\mathrm{a}<{10}^{-12} \\ \\mathrm{eV}$). With its improved collecting area and spectral resolution, $NewAthena$ is positioned to extend searches for ALPs beyond current capabili",
+    "interest": [
+      "Gaggero",
+      "Zantedeschi"
+    ]
+  },
+  {
+    "id": "2612.20945",
+    "title": "Cosmic axion Background Search with a Tunable Spin-Based Sensor",
+    "authors": "S. Abi Mershed, S. Zop, D. Aybas",
+    "area": "hep-ex",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Proposes a tunable spin-based sensor to search for the broadband Cosmic axion Background from dark matter decay or cosmic strings.",
+    "abstract": "Cosmic axion Background (CaB) is a relativistic broadband axion stream produced as a result of dark matter decaying or cosmic strings emission. A single axion detected on a spin-based sensor gives a sharp peak as magnetic field measurement, and many axions with different masses distributed across a broadband energy spectrum give effective oscillating magnetic fields in different directions, mimicking spin-projection noise and magnetic field jitters. The cosmological redshift from dark matter decay site gives CaB a broadband stochastic nature that makes it unsuitable to search with current spin-based sensors, such as Global Network of Optical Magnetometers for Exotic physics searches (GNOME) ",
+    "interest": [
+      "Zantedeschi",
+      "Panci"
+    ]
+  },
+  {
+    "id": "2612.20993",
+    "title": "The pion decay constant in the two-flavor Schwinger model from matrix product states",
+    "authors": "J. Barata, A. Jüttner, J. Moscoso et al.",
+    "area": "hep-lat",
+    "announced": "2026-12-15",
+    "digest": "2026-12-15",
+    "gist": "Determines the pion decay constant in the two-flavor Schwinger model with matrix product states at ~1% precision, matching analytic predictions.",
+    "abstract": "We present a determination of the pion decay constant in the two-flavor Schwinger model using matrix product states. We compute the vacuum-to-pion axial-current matrix element directly, with a systematic uncertainty budget accounting for finite bond dimension, finite volume, lattice spacing, and the chiral extrapolation. We obtain the chiral-limit value $F_\\pi=0.3991(41)$ with approximately 1% precision, consistent with the sine-Gordon prediction and the current algebra bound $F_\\pi\\leq1/\\sqrt{2\\pi}$. The pion mass and renormalized condensate also reproduce analytic predictions. By contrast, the Gell-Mann-Oakes-Renner ratio yields $F_{\\rm GMOR}=0.447(20)$. Spectral sum rules explain this dif",
+    "interest": []
   }
 ]
