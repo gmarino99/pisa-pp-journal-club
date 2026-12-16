@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:52Z",
+ "updated": "2026-12-16T05:52Z",
  "papers": {
   "2611.22092": {
    "up": 1,
@@ -1631,6 +1631,90 @@
    "up": 0,
    "down": 0,
    "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/228",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.23127": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/245",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.23131": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/243",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24350": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/247",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24458": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/241",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24653": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/248",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24765": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/239",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24771": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/238",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24785": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/246",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24846": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/249",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24851": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/240",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.24902": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/244",
+   "ncomments": 0,
+   "comments": []
+  },
+  "2612.25030": {
+   "up": 0,
+   "down": 0,
+   "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/242",
    "ncomments": 0,
    "comments": []
   }
