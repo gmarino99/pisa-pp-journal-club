@@ -3363,5 +3363,197 @@
    "Gaggero",
    "Trincherini"
   ]
+ },
+ {
+  "id": "2612.25277",
+  "title": "Testing the QCD instanton interpretation of the ATLAS isotropic excess with charm production",
+  "authors": "A. Capolupo, G. Pisacane",
+  "area": "hep-ph",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Estimates how much charm the ATLAS isotropic excess should contain if it comes from QCD instantons, giving a concrete test of that interpretation.",
+  "abstract": "ATLAS has observed an excess of events in which low-momentum charged particles are emitted nearly uniformly in all directions. In this work, we estimate how much charm these events are expected to contain under the assumption that the excess is due to instantons in quantum chromodynamics. We compare two descriptions of charm production. In the first, adopted by ATLAS, every instanton-induced transition produces a charm--anticharm pair together with light quarks and gluons. In the second, the nonzero mass of the charm quark also allows transitions in which only light quarks and gluons are produced. We calculate the relative probabilities of the two processes and simulate the subsequent evolut",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.26443",
+  "title": "Prospects for Higgs Pair Production at $\\mu$TRISTAN",
+  "authors": "Y. Hamada, W. Naskar, G. Weiglein",
+  "area": "hep-ph",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Studies double-Higgs production at the proposed muTRISTAN collider to constrain the trilinear Higgs self-coupling and the HHVV coupling, complementing other colliders.",
+  "abstract": "We explore the physics reach of Higgs pair production processes at the proposed $\\mu$TRISTAN collider. We analyse the prospects of Higgs pair production via weak boson fusion both for $e^- \\mu^+$ collisions and $\\mu^+ \\mu^+$ collisions, as well as for Higgs pair production with an associated $W^+$ boson from $\\mu^+ \\mu^+$ collisions. We investigate in this context the simultaneous determination of the coupling modifiers of two Higgs bosons and two vector bosons ($\\kappa_{2Z/2W}$) and of the trilinear Higgs-boson self-coupling ($\\kappa_{\\lambda}$). Our results illustrate that the $\\mu$TRISTAN collider, taking into account different possible variants of it, can provide complementary reach to t",
+  "interest": [
+   "Barducci",
+   "Buttazzo",
+   "Chaudhary",
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.27161",
+  "title": "Complete four-loop pressure of cold and dense quark matter",
+  "authors": "T. Gorda, A. Kärkkäinen, A. Kurkela et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Completes the weak-coupling pressure of cold, dense quark matter at N3LO, including four-loop diagrams, a result open since 1977.",
+  "abstract": "Extending the weak-coupling expansion of the pressure of cold and dense quark matter to Next-to-Next-to-Next-to-Leading order (N3LO) has remained an open problem since the classic N2LO result of Freedman and McLerran in 1977. Here we present the complete N3LO pressure, including the previously unknown contribution from four-loop vacuum diagrams containing massless quark loops. We assess the perturbative uncertainty through renormalization-scale variation and by estimating the effect of missing higher-order contributions and compare the result to lower-order predictions.",
+  "interest": []
+ },
+ {
+  "id": "2612.25320",
+  "title": "Heavy-Hadron Fragmentation in Higgs Decays at NNLO in QCD at Lepton Colliders",
+  "authors": "S. Caletti, A. Gehrmann-De Ridder, M. Marcoli et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Gives NNLO QCD predictions for B and D meson production in Higgs decays at e+e- colliders, useful for Yukawa couplings and fragmentation studies.",
+  "abstract": "We present next-to-next-to-leading order predictions in QCD for semi-inclusive and in-jet hadron production in the hadronic decays of a Higgs boson in the $e^+e^-\\to ZH$ reaction. We investigate the contribution of different Higgs decay modes, to charm and bottom quarks via Yukawa interaction and to gluons via an effective vertex, to the production of $B$- or $D$-mesons. Differential predictions in the hadron energy fraction can enhance the sensitivity to specific decay modes, especially in exclusive setups where the hadron is required to be found in a jet. These results indicate promising avenues for both the extraction of Yukawa couplings and the determination of heavy-hadron fragmentation",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.27204",
+  "title": "Per-event quantum state tomography at particle colliders",
+  "authors": "R. P. Grabarczyk, C. G. Lester",
+  "area": "hep-ph",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Proposes a neural-network method to extract spin-density matrices per event at colliders, handling cuts and inefficiencies without binning, for quantum-information tests.",
+  "abstract": "We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts and detection inefficiencies. Using a neural-network-based approach, we introduce a loss function capable of fitting the spin-density matrix directly from the sample at hand without the need for calibration curves or extrapolation to full phase space. The method is based on previous work of one of the authors on finding broken symmetries in collider data; in our case, the relevant symmetry consists of spatial rotations in the parent part",
+  "interest": [
+   "Duch"
+  ]
+ },
+ {
+  "id": "2612.25303",
+  "title": "Augmenting Effective-One-Body Waveforms with Quadratic Quasinormal Modes",
+  "authors": "F. Crescimbeni, G. Carullo",
+  "area": "gr-qc",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Adds the quadratic (2,2,0)x(2,2,0) quasinormal mode to the TEOBResumS waveform model and calibrates it against numerical relativity simulations.",
+  "abstract": "We extend the post-merger portion of the effective-one-body model TEOBResumS, describing black hole binary merger signals, to include the dominant quasinormal mode quadratic coupling predicted by second-order black-hole perturbation theory. We incorporate the stationary (2,2,0)x(2,2,0) contribution into the late-time portion of the (l,|m|)=(4,4) harmonic, where the non-linear term is fixed by the parent linear (2,2,0) mode via the complex amplitude ratio predicted by perturbation theory. Lacking an analytical model for the early post-merger regime, we describe its dynamical-to-stationary transition through an activation function and calibrate the resulting waveform to nonprecessing, quasi-ci",
+  "interest": [
+   "Juliano",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.25486",
+  "title": "Unbounded superradiance in string-inspired black holes",
+  "authors": "O. B. González, F. Moura",
+  "area": "hep-th",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Shows that Born-Infeld electrodynamics in Gauss-Bonnet gravity opens a near-extremal region of unbounded superradiance for charged scalar fields around black holes.",
+  "abstract": "We investigate superradiant scattering around static, spherically symmetric black holes in Einstein-Gauss-Bonnet gravity coupled to Born-Infeld electrodynamics in four and higher dimensions. We use black hole perturbation theory in the test-field approximation for a charged, massive Klein-Gordon field. The low-momentum behaviour of the absorption cross section is shown to depend qualitatively on spacetime dimension. In four dimensions, Born-Infeld electrodynamics modifies the horizon potential and extremal charge, opening a near-extremal region of unbounded superradiance that is absent for Reissner-Nordstr\\\"om black holes. In five dimensions, the inverse-square asymptotic potential produces ",
+  "interest": [
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.25308",
+  "title": "Scattering of Massless Scalar Particles: from weak to finite coupling",
+  "authors": "S. Bocchia, A. Guerrieri, K. Häring et al.",
+  "area": "hep-th",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Compares numerical S-matrix bootstrap bounds for massless scalars in non-perturbative and weakly coupled settings, showing the weak-coupling region sits inside the non-perturbative one.",
+  "abstract": "We study two-to-two scattering amplitudes of massless neutral scalar identical particles in theories with non-perturbative UV completions and in theories whose UV completions admit a weak coupling expansion. We use a framework in which we treat both situations on the same footing. We then review and extend existing numerical $S$-matrix bootstrap results in the non-perturbative and weakly coupled settings. We show numerically that the region allowed by the weakly coupled bootstrap lies within the region allowed by the non-perturbative bootstrap. We also show that, in appropriate weak-coupling limits, the amplitudes saturating the non-perturbative bounds match those saturating the weakly coupl",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.26176",
+  "title": "Some Aspects of Matrix Theory via Positivity Bootstrap",
+  "authors": "S. Luo",
+  "area": "hep-th",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Applies the positivity bootstrap to the BFSS matrix model, obtaining bounds on ground-state properties and correlators at large and finite N.",
+  "abstract": "We apply and extend the positivity bootstrap framework of Lin and Zheng (arXiv:2410.14647) to static and dynamical observables in the Banks-Fischler-Shenker-Susskind (BFSS) matrix model. At large $N$ we obtain ground-state bounds, as well as thermal-energy and real-time correlator intervals in the ungauged model. At finite $N$ we retain independent multi-trace moments and implement a full color--rotation component decomposition. Specifically, for $SU(3)$ model, we are able to get an island for ground state wavefunction radius. For the $SU(2)$ threshold bound state we derive an analytic bound on membrane dipole fluctuations. Combining algebraic identities with published moment bounds, we cons",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.25344",
+  "title": "Search for three top quark production in single-lepton, same-sign dilepton, and multilepton final states in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+  "authors": "CMS Collaboration",
+  "area": "hep-ex",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "First LHC search specifically targeting standard-model three-top production with 138 fb-1 at 13 TeV, in single-lepton, same-sign dilepton and multilepton final states.",
+  "abstract": "A search for the standard model production of three top quarks is presented. The data analyzed were collected with the CMS detector at the CERN LHC in proton-proton collisions at a center-of-mass energy of 13 TeV and correspond to an integrated luminosity of 138 fb$^{-1}$. Selected events are required to contain jets and either one lepton (electron or muon), two same-sign charged leptons, or at least three leptons. Multivariate techniques are employed to take full advantage of kinematic differences between the signal and the major background. With this analysis, the first LHC result specifically targeting triple top quark production is provided. No significant deviations with respect to the ",
+  "interest": []
+ },
+ {
+  "id": "2612.26720",
+  "title": "Accelerator-assisted search for muonium-to-antimuonium conversion using laser ionization",
+  "authors": "S. Kamioka, N. Kawamura, M. Kimura et al.",
+  "area": "hep-ex",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Proposes using laser ionization and a muon accelerator to search for muonium-antimuonium conversion, with a projected single-event sensitivity of 1e-11 at J-PARC.",
+  "abstract": "Muonium-to-antimuonium conversion provides a promising approach to search for physics beyond the Standard Model that violates individual lepton-flavor numbers by two units. We propose a new approach using laser ionization of antimuonium and muon acceleration. A muon accelerator, an emerging technology for next-generation muon experiments, is employed for signal identification and background rejection. In this work, we formulate the experimental method and quantitatively assess its sensitivity. As a realistic benchmark, we show the sensitivity at the J-PARC muon accelerator. A single-event sensitivity of $1\\times10^{-11}$ is expected after 300 days of beam exposure, corresponding to about an ",
+  "interest": [
+   "Barducci"
+  ]
+ },
+ {
+  "id": "2612.25296",
+  "title": "Ultracompact minihalo abundances and their implications for primordial black hole formation",
+  "authors": "D. Croon, S. Sevillano Muñoz, T. Bringmann",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Shows that common prescriptions for ultracompact minihalo abundance disagree substantially, which affects what UCMH bounds imply for primordial black holes.",
+  "abstract": "Ultracompact minihalos (UCMHs) and primordial black holes (PBHs) probe the same primordial density fluctuations, but form from overdensities of vastly different amplitudes. A cosmologically relevant PBH abundance therefore generically implies a large population of UCMHs, strongly constrained by observations on scales $k\\lesssim 10^6\\,{\\rm Mpc}^{-1}$, unless PBHs constitute all of dark matter. We critically review commonly used prescriptions to compute the final abundances of these objects -- single-scale, Press-Schechter, peaks theory, excursion sets -- and show that they disagree substantially, with a larger ambiguity in UCMH than in PBH formation because the former is both delayed and more",
+  "interest": [
+   "Gaggero",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.25343",
+  "title": "Super-heavy annihilating dark matter at present and upcoming neutrino telescopes",
+  "authors": "M. Cirelli, A. Kar",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Computes neutrino-telescope signals from super-heavy annihilating dark matter, finding IceCube already constrains new parameter space between 1 PeV and 1 EeV.",
+  "abstract": "We consider the signals in neutrino telescopes of the annihilations of super-heavy Dark Matter (DM), i.e. particles with a mass beyond the unitarity bound of $\\sim$ 100 TeV and up to a few EeV. We include the galactic as well as extra-galactic component, we consider different possible annihilation channels and we assess the impact of astrophysical uncertainties. We find that the current data from ICECUBE allow to constrain the DM annihilation cross-section in significant portions of the parameter space that were allowed by previous bounds, between $\\sim$1 PeV and 1 EeV. The results from upcoming telescopes such as ICECUBE-GEN2, GRAND, P-ONE and TRIDENT will allow to explore the parameter spa",
+  "interest": [
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.27030",
+  "title": "A three-dimensional atlas of the binary black hole population after GWTC-5",
+  "authors": "T. Dent, J. Sadiq, A. Lorenzo-Medina et al.",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Builds a model-independent multi-dimensional map of the merging binary black hole population from GWTC-5 to help separate formation channels.",
+  "abstract": "It is very likely that two or more distinct formation channels contribute to the merging binary black hole (BBH) population observed in gravitational waves (GWs). Estimating the relative contributions and properties of each channel is challenging, due to high uncertainties and possible overlaps between channels in the observable parameter space. We show a multi-dimensional BBH merger distribution deduced from GWTC-5 observations without restrictive model assumptions, to aid in disentangling such \"subpopulations\" and quantifying overall trends and correlations. Population inference is fundamentally limited by the detection count and uncertainties in binary properties: our adaptive KDE-based a",
+  "interest": []
+ },
+ {
+  "id": "2612.25859",
+  "title": "Continuum and chiral extrapolations in the lattice calculation of the inclusive $D_s$-meson semileptonic decays",
+  "authors": "R. Kellermann, A. Barone, A. Elgaziari et al.",
+  "area": "hep-lat",
+  "announced": "2026-12-17",
+  "digest": "2026-12-17",
+  "gist": "Presents lattice extrapolation strategy and a total inclusive D_s semileptonic decay rate with systematics, a test of inclusive methods used for |V_cb|-type analyses.",
+  "abstract": "We report on the progress in the calculation of the inclusive semileptonic decay of the $D_s$ meson on the lattice. The $D_s \\rightarrow X_s\\ell\\bar{\\nu}_\\ell$ process is simulated with M\\\"obius domain-wall charm and strange quarks, whose masses are approximately tuned to their physical values, and we cover the whole kinematical region. The focus of this work is to present our strategy for extrapolating our results towards the physical pion mass and continuum limit, respectively, and present a determination of the total inclusive decay rate with all systematics accounted for. Moreover, we briefly review how important systematics, especially those associated with our choice of approximation o",
+  "interest": []
  }
 ]
