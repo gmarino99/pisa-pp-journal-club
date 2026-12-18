@@ -3555,5 +3555,170 @@
   "gist": "Presents lattice extrapolation strategy and a total inclusive D_s semileptonic decay rate with systematics, a test of inclusive methods used for |V_cb|-type analyses.",
   "abstract": "We report on the progress in the calculation of the inclusive semileptonic decay of the $D_s$ meson on the lattice. The $D_s \\rightarrow X_s\\ell\\bar{\\nu}_\\ell$ process is simulated with M\\\"obius domain-wall charm and strange quarks, whose masses are approximately tuned to their physical values, and we cover the whole kinematical region. The focus of this work is to present our strategy for extrapolating our results towards the physical pion mass and continuum limit, respectively, and present a determination of the total inclusive decay rate with all systematics accounted for. Moreover, we briefly review how important systematics, especially those associated with our choice of approximation o",
   "interest": []
+ },
+ {
+  "id": "2612.27339",
+  "title": "Taming Charge-Charge Correlation in the Bulk with Celestial Harmonic Analysis",
+  "authors": "H. Chen, P. Monni, G. Vita et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Charge-charge correlators in QCD are infrared unsafe because of operator mixing with the BFKL detector. The paper explains the origin and shows how to make predictions for them.",
+  "abstract": "Correlation functions of conserved currents, such as energy and electric charge, encode fundamental properties of the dynamics of field theories. While energy correlators have been widely studied in the literature, the understanding of charge correlators in Quantum Chromodynamics (QCD) is limited due to intricate infrared divergences in their perturbative series. In this Letter, we identify the origin of infrared unsafety from symmetry and operator perspectives, and explain it as operator mixing between the product of two charge detectors and the BFKL detector, which measures the density of color dipoles on the celestial sphere. Through celestial harmonic analysis and detector matching, we r",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.27337",
+  "title": "Dark matter self-interactions from quantum forces",
+  "authors": "S. Ferrante, M. Perelstein, C. Sieng et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Shows that a loop-induced quantum force from pair exchange of light particles can dominate self-scattering of weak-scale dark matter, relevant for self-interacting dark matter solutions to small-scale puzzles.",
+  "abstract": "Self-interacting dark matter is a well-motivated solution to the small-scale puzzles of cold dark matter. The cross sections it requires are so large that, for weak-scale dark matter, self-scattering through a light mediator is inherently non-perturbative, even at small couplings. If the mediator couples to much lighter particles, their pair exchange generates a quantum force that falls off as a power law at distances where the tree-level Yukawa is exponentially suppressed. We show that, despite its loop suppression, this quantum force can dominate low-energy scattering. This is because strong low-energy scattering is controlled primarily by the \\emph{size} of the interaction region rather t",
+  "interest": [
+   "Duch",
+   "Di Lecce"
+  ]
+ },
+ {
+  "id": "2612.27371",
+  "title": "On the observation of the Migdal effect with neutral probes, or lack thereof",
+  "authors": "A. Esposito, A. Messina et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Examines whether the Migdal effect can be observed with neutral probes, such as neutrons or neutrinos, and why it has not been seen, which matters for low-mass dark matter detection claims.",
+  "abstract": "The MARVEL collaboration recently reported six events as the first observation of the Migdal effect induced by neutrons. Using simulations of the recoil tracks, we show that at least four of the six events are recoiling hydrogen nuclei. We then compare the data with several theory predictions, one of which includes a molecular correction for hydrogen, and some of which are independent of the composition and energy distribution of the recoil sample. All point the same way: the observed events are most likely not Migdal events, and their origin remains to be identified.",
+  "interest": [
+   "Panci",
+   "Di Lecce"
+  ]
+ },
+ {
+  "id": "2612.28406",
+  "title": "The role of the magnetic moment of the $\\boldsymbol{\\tau}$-lepton in $\\boldsymbol{\\tau}$-pair production via ultraperipheral Pb-Pb collisions",
+  "authors": "S. Dittmaier, J. L. Hernandez et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Studies how the tau magnetic moment affects tau-pair production, and what that implies for extracting tau dipole moments at lepton colliders.",
+  "abstract": "At the LHC, experimental constraints on the anomalous magnetic moment of the $\\tau$-lepton, $a_\\tau$, are obtained from analyses of ultraperipheral collisions of lead ions. Due to the specific kinematic configuration of the process and the fact that the anomalous contribution also arises in higher-order corrections within the Standard Model, care has to be taken when interpreting $a_\\tau$ from data. In that respect, the present work aims at a deeper theoretical understanding of the determination of $a_\\tau$ from this process. To this end, we construct an approximation for the next-to-leading-order QED corrections that identifies the imprint of the anomalous magnetic moment. To quantify the i",
+  "interest": [
+   "Buttazzo",
+   "Barducci"
+  ]
+ },
+ {
+  "id": "2612.27354",
+  "title": "Constraints on dark photons from continuous wave superradiance searches",
+  "authors": "M. Baryakhtar, E. Henry, C. Mondino",
+  "area": "hep-ph",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Uses continuous-wave gravitational-wave searches for black-hole superradiance to constrain dark photons, extending bounds on ultralight bosons.",
+  "abstract": "Continuous, quasi-monochromatic gravitational waves provide a direct probe of ultralight bosons through black hole superradiance. Vector clouds around Galactic stellar-mass black holes produce loud, robust, and individually resolvable signals already within the sensitivity of current interferometers. We compute the effects of the cloud's own gravity and find that, unlike for scalars, it leaves the fastest-growing vector cloud unaffected and shortens, but does not eliminate, the signal from the next, slower-growing cloud. We develop a semi-analytical framework to predict the joint strain and frequency distribution of resolvable signals from the first two superradiant levels, accounting for th",
+  "interest": [
+   "Trincherini",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.27400",
+  "title": "Nuggets of Positivity: Panning the Six-Point Amplitude in a Single Goldstone EFT",
+  "authors": "S. Kremminger, A. Tolley et al.",
+  "area": "hep-th",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Studies positivity bounds from the six-point amplitude in a single Goldstone EFT, going beyond four-point constraints on EFT coefficients.",
+  "abstract": "Unitarity and analyticity are well known to constrain Nambu-Goldstone effective field theories. However, the majority of progress is centred around $2\\rightarrow2$ scattering processes, leaving the wealth of information on higher-point amplitudes untouched. We derive nonlinear positivity bounds on the six-point amplitude of a single Nambu-Goldstone boson in a class of tree-level UV completions in $D=4$. The considered model involves $N$ $U(1)$ gauge fields and $N+1$ charged scalars, with general couplings, each of which acquires a nonzero vacuum expectation value leaving a single massless Goldstone. By evaluating the tree-level six-point amplitude of the Goldstone states both in the UV and I",
+  "interest": [
+   "Vichi",
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.29257",
+  "title": "Superradiance from Scattering Amplitudes",
+  "authors": "R. Aoude, P. Marinellis et al.",
+  "area": "hep-th",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Derives superradiance effects from scattering amplitudes, connecting on-shell methods to spinning black hole dynamics.",
+  "abstract": "We present a quantum-field-theoretic description of charged and rotational superradiance using on-shell scattering amplitudes. We focus on dissipative massive-massless scattering and work in an effective theory valid at wavelengths much larger than the size of the compact object, encoding its internal-mode transitions through mass-changing amplitudes and spectral functions. We show how electrostatic and rotational energy shifts enter these transitions and determine the competition between absorption and stimulated emission. We first study a simple model of a massless charged scalar partial wave that scatters off a massive particle and match the leading net absorption cross section to the Rei",
+  "interest": [
+   "Trincherini",
+   "Brunello"
+  ]
+ },
+ {
+  "id": "2612.27340",
+  "title": "On-shell Reorganization of Scalar EFT Renormalization",
+  "authors": "N. W. Ariston, M. Giroux, D. McLoughlin et al.",
+  "area": "hep-th",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Reorganizes the renormalization of scalar EFTs using on-shell methods, giving a cleaner way to compute running of higher-dimension operators.",
+  "abstract": "We continue investigating the interplay between unitarity and renormalization, focusing on scalar effective field theories (EFTs). We demonstrate that the Callan--Symanzik equations can be derived from unitarity through at least subleading logarithmic order. This result is achieved with the use of Unitarity Flow Equations, which state that derivatives of scattering amplitudes are equal to polynomial functions of these same amplitudes. We put these insights into practice by studying renormalization flow of generic couplings in scalar EFTs, including the non-linear sigma model. We combine these techniques with positivity constraints, giving novel sharp bounds on their Wilson coefficients.",
+  "interest": [
+   "Brunello"
+  ]
+ },
+ {
+  "id": "2612.27375",
+  "title": "Quasinormal modes and their excitation beyond general relativity. III: formulation of the inhomogeneous problem",
+  "authors": "G. Tambalo, H. O. Silva et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Part III of a series on black hole quasinormal modes and their excitation beyond GR, formulating the inhomogeneous perturbation problem.",
+  "abstract": "The effective-field-theory (EFT) extension of general relativity adds higher powers of the Riemann tensor in the action without new light degrees of freedom, and describes, in a model-independent way, the leading deviations from general relativity in gravitational waves from black-hole binaries. For small mass ratios, waveform calculations require the master equations describing the linear gravitational perturbations to the larger black hole, sourced by the energy-momentum tensor of the smaller body. For a nonrotating black hole, we derive these equations for an arbitrary energy-momentum tensor and for all the independent cubic and quartic EFT operators, at linear order in the couplings, com",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.29073",
+  "title": "GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog",
+  "authors": "LIGO, Virgo and KAGRA Collaborations",
+  "area": "gr-qc",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Introduces the sixth gravitational-wave transient catalogue, summarising the observing runs and the compact binary events detected.",
+  "abstract": "The Gravitational-Wave Transient Catalog (GWTC) is a collection of short-duration (transient) gravitational-wave candidates identified by the LIGO-Virgo-KAGRA Collaboration in gravitational-wave data produced by the eponymous detectors. The catalog provides information about the identified candidates, such as the arrival time and amplitude of the signal and properties of the signal's source as inferred from the observational data. GWTC is the release of this dataset and version 6.0 extends the catalog to include observations made during the third (and final) part of the fourth observing run, up until 2025 November 18. This paper marks an introduction to a collection of articles related to th",
+  "interest": [
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.28732",
+  "title": "Probing full-shape cosmological collider signals with dark-ages 21 cm fluctuations",
+  "authors": "S. Aoki, T. Takahashi et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Explores how full-shape cosmological collider signals of inflationary particles could be probed with dark-ages 21 cm fluctuations.",
+  "abstract": "We study cosmological-collider signals in Dark-Ages 21 cm observations using the full momentum dependence of scalar exchange bispectra. We consider single-, double-, and triple-exchange topologies and compare their full shapes with the conventional squeezed-limit clock template. We find that the full exchange bispectra can have only modest overlap with the clock template over the complete triangle domain, despite their close resemblance in sufficiently squeezed configurations. Assuming a cosmic-variance-limited survey, we perform a Fisher matrix analysis to forecast constraints on the exchange amplitude and mass parameter. As a result, the efficiency of particle-mass spectroscopy varies stro",
+  "interest": [
+   "Strumia",
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.29042",
+  "title": "Gamma-ray emission from young stellar ecosystems",
+  "authors": "L. Mohrmann",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-18",
+  "digest": "2026-12-18",
+  "gist": "Discusses gamma-ray emission from young stellar clusters as sources of cosmic rays and diffuse emission in the Galaxy.",
+  "abstract": "Young stellar ecosystems - aggregations of massive stars and the ambient medium influenced by them - have emerged as powerful accelerators of cosmic rays, as revealed through $\\gamma$-ray observations. In this contribution, I review the current observational perspective, covering $\\gamma$-ray energies from the GeV up to the PeV domain. Several prominent star clusters are discussed in detail: Westerlund 1, the most massive young star cluster in the Milky Way; the enigmatic Cygnus region hosting the Cygnus OB2 association; the 30 Doradus region in the Large Magellanic Cloud, containing the super star cluster R136 and the X-ray superbubble 30 Dor C; and the Galactic mini-starburst W43.",
+  "interest": [
+   "Gaggero"
+  ]
  }
 ]
