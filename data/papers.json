@@ -3033,6 +3033,12 @@
    "Zantedeschi",
    "Panci",
    "Marino"
+  ],
+  "explain": [
+   "Question: can interstellar gas act as a detector for evaporating primordial black holes and sub-GeV dark matter in the MeV gap?",
+   "Method: use MUSE/VLT H-alpha observations of the quiescent dwarf galaxy Leo T.",
+   "Result: PBHs are excluded as all the DM below ~1.1e17 g; strongest limits from ~1e15 to 1e17 g.",
+   "Why it matters: it also gives leading model-independent limits on sub-GeV DM annihilation and decay."
   ]
  },
  {
@@ -3119,6 +3125,12 @@
   "interest": [
    "Ferraz",
    "Strumia"
+  ],
+  "explain": [
+   "Question: do inflationary perturbations inherit the Gibbons-Hawking thermality of de Sitter?",
+   "Method: neglect departures from de Sitter and scale invariance; study correlators along a comoving worldline for the stationary state.",
+   "Result: the state is generally not thermal, as it violates the KMS condition, despite the Bunch-Davies state.",
+   "Why it matters: it clarifies what thermality means for cosmological perturbations."
   ]
  },
  {
@@ -3375,6 +3387,12 @@
   "abstract": "ATLAS has observed an excess of events in which low-momentum charged particles are emitted nearly uniformly in all directions. In this work, we estimate how much charm these events are expected to contain under the assumption that the excess is due to instantons in quantum chromodynamics. We compare two descriptions of charm production. In the first, adopted by ATLAS, every instanton-induced transition produces a charm--anticharm pair together with light quarks and gluons. In the second, the nonzero mass of the charm quark also allows transitions in which only light quarks and gluons are produced. We calculate the relative probabilities of the two processes and simulate the subsequent evolut",
   "interest": [
    "Marino"
+  ],
+  "explain": [
+   "Question: if the ATLAS isotropic excess comes from QCD instantons, how much charm should those events contain?",
+   "Method: compare ATLAS's $c\\bar c$-always picture with one allowing light-only transitions via the charm mass; simulate the final states.",
+   "Result: relative probabilities of the two processes are calculated; the full numbers are beyond our truncated abstract.",
+   "Why it matters: charm content gives a concrete test of the instanton interpretation."
   ]
  },
  {
@@ -3791,6 +3809,12 @@
    "Marino",
    "Trincherini",
    "Zantedeschi"
+  ],
+  "explain": [
+   "Question: can pulsar timing auto- and cross-correlations reveal ultralight axion-like dark matter?",
+   "Method: first dedicated correlation search in Parkes PTA third data release, validated on mock data.",
+   "Result: no evidence of correlations; limits begin to exclude ALDM as all local DM at 95% in the low-mass regime.",
+   "Why it matters: spatial and temporal coherence separates a genuine DM signal from noise."
   ]
  },
  {
@@ -3848,6 +3872,12 @@
   "interest": [
    "Trincherini",
    "Juliano"
+  ],
+  "explain": [
+   "Question: is there a fundamental limit to how many quasinormal modes ringdown data can resolve as detectors improve?",
+   "Method: model the ringdown as a linear Gaussian process in mode amplitudes, with priors from post-Newtonian theory and numerical relativity.",
+   "Result: our abstract copy is truncated; the quantitative answer is in the paper.",
+   "Why it matters: black hole spectroscopy tests GR and the nature of compact objects."
   ]
  },
  {

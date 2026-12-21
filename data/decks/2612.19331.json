@@ -1,0 +1,498 @@
+{
+ "paper": "2612.19331",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Evaporating black holes as dark matter",
+   "text": [
+    "A black hole of mass $M$ radiates like a thermal body (Hawking radiation). Lighter holes are hotter and evaporate faster:"
+   ],
+   "math": [
+    "T_H=\\frac{\\hbar c^3}{8\\pi G M k_B},\\qquad \\tau_{\\rm evap}\\propto M^3"
+   ],
+   "bullets": [
+    "Primordial black holes (PBHs) of $\\sim10^{15}$–$10^{17}$ g are still evaporating today",
+    "They could be all of the dark matter, if not excluded by data"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: Hawking temperature falls as the mass grows. Not the paper's numbers.",
+    "xrange": [
+     1,
+     10
+    ],
+    "yrange": [
+     0,
+     10
+    ],
+    "xlabel": "PBH mass (arbitrary)",
+    "ylabel": "temperature (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        1.0,
+        10.0
+       ],
+       [
+        1.15,
+        8.6957
+       ],
+       [
+        1.3,
+        7.6923
+       ],
+       [
+        1.45,
+        6.8966
+       ],
+       [
+        1.6,
+        6.25
+       ],
+       [
+        1.75,
+        5.7143
+       ],
+       [
+        1.9,
+        5.2632
+       ],
+       [
+        2.05,
+        4.878
+       ],
+       [
+        2.2,
+        4.5455
+       ],
+       [
+        2.35,
+        4.2553
+       ],
+       [
+        2.5,
+        4.0
+       ],
+       [
+        2.65,
+        3.7736
+       ],
+       [
+        2.8,
+        3.5714
+       ],
+       [
+        2.95,
+        3.3898
+       ],
+       [
+        3.1,
+        3.2258
+       ],
+       [
+        3.25,
+        3.0769
+       ],
+       [
+        3.4,
+        2.9412
+       ],
+       [
+        3.55,
+        2.8169
+       ],
+       [
+        3.7,
+        2.7027
+       ],
+       [
+        3.85,
+        2.5974
+       ],
+       [
+        4.0,
+        2.5
+       ],
+       [
+        4.15,
+        2.4096
+       ],
+       [
+        4.3,
+        2.3256
+       ],
+       [
+        4.45,
+        2.2472
+       ],
+       [
+        4.6,
+        2.1739
+       ],
+       [
+        4.75,
+        2.1053
+       ],
+       [
+        4.9,
+        2.0408
+       ],
+       [
+        5.05,
+        1.9802
+       ],
+       [
+        5.2,
+        1.9231
+       ],
+       [
+        5.35,
+        1.8692
+       ],
+       [
+        5.5,
+        1.8182
+       ],
+       [
+        5.65,
+        1.7699
+       ],
+       [
+        5.8,
+        1.7241
+       ],
+       [
+        5.95,
+        1.6807
+       ],
+       [
+        6.1,
+        1.6393
+       ],
+       [
+        6.25,
+        1.6
+       ],
+       [
+        6.4,
+        1.5625
+       ],
+       [
+        6.55,
+        1.5267
+       ],
+       [
+        6.7,
+        1.4925
+       ],
+       [
+        6.85,
+        1.4599
+       ],
+       [
+        7.0,
+        1.4286
+       ],
+       [
+        7.15,
+        1.3986
+       ],
+       [
+        7.3,
+        1.3699
+       ],
+       [
+        7.45,
+        1.3423
+       ],
+       [
+        7.6,
+        1.3158
+       ],
+       [
+        7.75,
+        1.2903
+       ],
+       [
+        7.9,
+        1.2658
+       ],
+       [
+        8.05,
+        1.2422
+       ],
+       [
+        8.2,
+        1.2195
+       ],
+       [
+        8.35,
+        1.1976
+       ],
+       [
+        8.5,
+        1.1765
+       ],
+       [
+        8.65,
+        1.1561
+       ],
+       [
+        8.8,
+        1.1364
+       ],
+       [
+        8.95,
+        1.1173
+       ],
+       [
+        9.1,
+        1.0989
+       ],
+       [
+        9.25,
+        1.0811
+       ],
+       [
+        9.4,
+        1.0638
+       ],
+       [
+        9.55,
+        1.0471
+       ],
+       [
+        9.7,
+        1.0309
+       ],
+       [
+        9.85,
+        1.0152
+       ],
+       [
+        10.0,
+        1.0
+       ]
+      ],
+      "label": "$T_H\\propto 1/M$",
+      "labelAt": 3,
+      "labelY": 4
+     }
+    ]
+   }
+  },
+  {
+   "title": "A gap in the spectrum",
+   "text": [
+    "Evaporating PBHs and many sub-GeV dark matter candidates emit photons and electrons below the X-ray band or in the MeV gap between X-ray and gamma-ray telescopes. Little data covers this range."
+   ],
+   "figure": {
+    "type": "spectrum",
+    "caption": "Schematic: the energy range probed by telescopes and the poorly covered gap.",
+    "xrange": [
+     0,
+     10
+    ],
+    "xlabel": "photon energy (arbitrary, increasing)",
+    "fixed": {
+     "x": 3,
+     "label": "X-ray telescopes"
+    },
+    "moving": {
+     "from": 3,
+     "to": 7,
+     "label": "MeV gap"
+    }
+   }
+  },
+  {
+   "title": "The key idea: gas as the detector",
+   "text": [
+    "Interstellar gas absorbs the deposited energy. The hydrogen is ionised and recombines, making it glow in H$\\alpha$, the red 656 nm line:"
+   ],
+   "math": [
+    "n=3\\to n=2,\\qquad \\lambda_{\\rm H\\alpha}=656\\ {\\rm nm}"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Schematic: from the invisible source to a visible line.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "PBH evaporation\nor sub-GeV DM",
+      "x": 12,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "b",
+      "label": "photons and\nelectrons",
+      "x": 40,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "heating and\nionisation of gas",
+      "x": 68,
+      "y": 50,
+      "step": 2
+     },
+     {
+      "id": "d",
+      "label": "H$\\alpha$ glow\n656 nm",
+      "x": 90,
+      "y": 50,
+      "step": 3,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     },
+     {
+      "from": "c",
+      "to": "d"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The target: the dwarf galaxy Leo T",
+   "text": [
+    "The authors use MUSE/VLT H$\\alpha$ observations of Leo T, a quiescent dwarf galaxy. Quiescent means little ordinary star formation, so the astrophysical H$\\alpha$ background is low and any excess from new physics would stand out."
+   ],
+   "bullets": [
+    "Observed H$\\alpha$ sets an upper bound on the energy injected",
+    "Translated into limits on PBH abundance and on DM annihilation or decay"
+   ],
+   "figure": {
+    "type": "histogram",
+    "caption": "Schematic: a possible line over a smooth background. Not data.",
+    "xlabel": "wavelength (arbitrary)",
+    "ylabel": "flux (arbitrary)",
+    "bgLabel": "astrophysical background",
+    "sigLabel": "possible DM/PBH line",
+    "background": [
+     9,
+     9,
+     8,
+     8,
+     8,
+     7,
+     7,
+     7,
+     7,
+     8,
+     8,
+     8,
+     9,
+     9
+    ],
+    "signal": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     4,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "data": [
+     9,
+     9,
+     8,
+     8,
+     9,
+     9,
+     11,
+     9,
+     8,
+     8,
+     8,
+     8,
+     9,
+     9
+    ]
+   }
+  },
+  {
+   "title": "Results",
+   "bullets": [
+    "Evaporating PBHs are excluded as all of the DM below $\\sim1.1\\times10^{17}$ g",
+    "Strongest limits on their abundance from $\\sim10^{15}$ to $10^{17}$ g",
+    "Updated and leading model-independent limits on sub-GeV DM annihilation and decay (abstract truncated in our copy; see the paper for the rest)"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: excluded region in the PBH dark-matter fraction vs mass. Not the paper's curve.",
+    "xrange": [
+     15,
+     18
+    ],
+    "yrange": [
+     -4,
+     0.5
+    ],
+    "xlabel": "log10 of PBH mass (g)",
+    "ylabel": "log10 of DM fraction",
+    "curves": [
+     {
+      "points": [
+       [
+        15,
+        -3.3
+       ],
+       [
+        16,
+        -2.6
+       ],
+       [
+        17,
+        -0.1
+       ],
+       [
+        17.04,
+        0.5
+       ]
+      ],
+      "label": "limit",
+      "labelAt": 15.3,
+      "labelY": -2.2,
+      "fill": "above"
+     }
+    ],
+    "markers": [
+     {
+      "x": 17.04,
+      "y": 0,
+      "label": "$1.1\\times10^{17}$ g"
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How robust is the limit to the modelling of gas heating and ionisation in Leo T?",
+    "Could dwarf galaxies in other targets or other lines (e.g. Lyman or 21 cm) probe the same gap?",
+    "Which sub-GeV DM models are now closed by model-independent limits?",
+    "What would a future MeV telescope add?"
+   ]
+  }
+ ]
+}

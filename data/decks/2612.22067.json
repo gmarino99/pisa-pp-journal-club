@@ -1,0 +1,159 @@
+{
+ "paper": "2612.22067",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Thermality of de Sitter",
+   "text": [
+    "Static observers in de Sitter space see a thermal bath at the Gibbons–Hawking temperature. For a field in the Bunch–Davies state, correlators along a worldline are thermal: they satisfy the KMS condition."
+   ],
+   "math": [
+    "T_{\\rm GH}=\\frac{H}{2\\pi},\\qquad G(t-i/T)=G(-t)\\ \\ \\text{(KMS)}"
+   ],
+   "figure": {
+    "type": "potential",
+    "caption": "Schematic analogy: a thermal state fluctuates over barriers.",
+    "barrierLabel": "thermal fluctuations",
+    "tunnelLabel": "Gibbons–Hawking bath"
+   }
+  },
+  {
+   "title": "Inflation breaks the symmetry",
+   "text": [
+    "The inflaton background selects a preferred foliation and breaks the de Sitter boosts. The question: do inflationary perturbations still inherit the thermality of de Sitter?"
+   ],
+   "bullets": [
+    "Neglect deviations from de Sitter geometry and from scale invariance",
+    "The remaining symmetries still make the state stationary along a comoving worldline"
+   ],
+   "figure": {
+    "type": "hierarchy",
+    "caption": "Schematic: symmetries left after the inflaton background is turned on.",
+    "sets": [
+     {
+      "label": "de Sitter isometries"
+     },
+     {
+      "label": "+ boosts broken by the inflaton"
+     },
+     {
+      "label": "stationarity along a comoving worldline"
+     }
+    ],
+    "axis": {
+     "label": "symmetry",
+     "range": [
+      0,
+      1
+     ],
+     "marks": [
+      {
+       "at": 0.1,
+       "label": "full"
+      },
+      {
+       "at": 0.9,
+       "label": "reduced"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "The main claim",
+   "text": [
+    "Stationary does not mean thermal. The authors show that this stationary state is in general not thermal: correlation functions along the worldline violate the KMS condition."
+   ],
+   "bullets": [
+    "This holds even though the Bunch–Davies state can still be defined by analytic continuation from the sphere",
+    "The violation is exhibited explicitly in several examples (the abstract is truncated in our copy; the examples are in the paper)"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Schematic logic of the argument.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "Bunch–Davies state\n(analytic continuation)",
+      "x": 15,
+      "y": 25,
+      "step": 0
+     },
+     {
+      "id": "b",
+      "label": "stationary along\ncomoving worldline",
+      "x": 15,
+      "y": 75,
+      "step": 0
+     },
+     {
+      "id": "c",
+      "label": "KMS test",
+      "x": 55,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "d",
+      "label": "not thermal",
+      "x": 88,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "c"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     },
+     {
+      "from": "c",
+      "to": "d",
+      "label": "violated"
+     }
+    ]
+   }
+  },
+  {
+   "title": "How to check thermality",
+   "text": [
+    "A state is thermal if the Wightman function is periodic in imaginary time. Equivalently, its spectral content obeys detailed balance:"
+   ],
+   "math": [
+    "\\frac{\\rho(\\omega)\\ \\text{(absorption)}}{\\rho(-\\omega)\\ \\text{(emission)}}=e^{\\omega/T}"
+   ],
+   "figure": {
+    "type": "spectrum",
+    "caption": "Schematic: a thermal state has a fixed absorption/emission ratio; a non-thermal one does not.",
+    "xrange": [
+     -5,
+     5
+    ],
+    "xlabel": "frequency (arbitrary)",
+    "fixed": {
+     "x": 0,
+     "label": "$\\omega=0$"
+    },
+    "moving": {
+     "from": -3,
+     "to": 3,
+     "label": "detailed-balance test"
+    }
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Does a non-thermal stationary state change what a detector along a comoving worldline would measure?",
+    "What is the physical meaning of a KMS violation when the state is still pure?",
+    "Which corrections (slow roll, non-scale-invariance) might restore or further spoil thermality?",
+    "Are there observable consequences for the cosmological correlators?"
+   ]
+  }
+ ]
+}

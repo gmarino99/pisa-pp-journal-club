@@ -1,0 +1,433 @@
+{
+ "paper": "2612.31329",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Ultralight dark matter as a wave",
+   "text": [
+    "If dark matter is an ultralight axion-like particle (ALDM) with mass $m$, its number density is so high that it behaves as a classical oscillating field, coherent over the de Broglie wavelength:"
+   ],
+   "math": [
+    "\\phi(t,\\vec x)\\simeq\\frac{\\sqrt{2\\rho_{\\rm DM}}}{m}\\cos(mt+\\varphi(\\vec x)),\\qquad \\lambda_{\\rm dB}=\\frac{2\\pi}{m v}"
+   ],
+   "figure": {
+    "type": "waves",
+    "mode": "granules",
+    "label": "Schematic: a field with random granules of size $\\lambda_{\\rm dB}$"
+   }
+  },
+  {
+   "title": "How pulsars feel it",
+   "text": [
+    "Pulsar timing arrays (PTAs) monitor arrival times of radio pulses from many millisecond pulsars. An oscillating dark-matter field perturbs these timings. Because the field is coherent in space and time, pulsars of the same patch see correlated signals."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Schematic: one ALDM wave field acts on every pulsar.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "ALDM wave field",
+      "x": 15,
+      "y": 50,
+      "step": 0,
+      "accent": true
+     },
+     {
+      "id": "b",
+      "label": "pulsar A",
+      "x": 60,
+      "y": 18,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "pulsar B",
+      "x": 60,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "d",
+      "label": "pulsar C",
+      "x": 60,
+      "y": 82,
+      "step": 1
+     },
+     {
+      "id": "e",
+      "label": "auto- and\ncross-correlations",
+      "x": 92,
+      "y": 50,
+      "step": 2
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b"
+     },
+     {
+      "from": "a",
+      "to": "c"
+     },
+     {
+      "from": "a",
+      "to": "d"
+     },
+     {
+      "from": "b",
+      "to": "e"
+     },
+     {
+      "from": "c",
+      "to": "e"
+     },
+     {
+      "from": "d",
+      "to": "e"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Correlations as a smoking gun",
+   "text": [
+    "Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field. This is a powerful diagnostic to separate a genuine signal from noise, which is generally not correlated in this way."
+   ],
+   "math": [
+    "\\langle\\delta t_a(t)\\,\\delta t_b(t')\\rangle\\ \\ \\text{(auto: } a=b;\\ \\text{cross: } a\\neq b)"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: coherence of the field decays beyond the coherence length/time. Not the paper's curve.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     -0.5,
+     1.1
+    ],
+    "xlabel": "separation (arbitrary)",
+    "ylabel": "correlation (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        1.0
+       ],
+       [
+        0.1667,
+        0.9166
+       ],
+       [
+        0.3333,
+        0.7853
+       ],
+       [
+        0.5,
+        0.6194
+       ],
+       [
+        0.6667,
+        0.4326
+       ],
+       [
+        0.8333,
+        0.2388
+       ],
+       [
+        1.0,
+        0.0507
+       ],
+       [
+        1.1667,
+        -0.1208
+       ],
+       [
+        1.3333,
+        -0.2668
+       ],
+       [
+        1.5,
+        -0.381
+       ],
+       [
+        1.6667,
+        -0.4597
+       ],
+       [
+        1.8333,
+        -0.5017
+       ],
+       [
+        2.0,
+        -0.5083
+       ],
+       [
+        2.1667,
+        -0.4828
+       ],
+       [
+        2.3333,
+        -0.4302
+       ],
+       [
+        2.5,
+        -0.3566
+       ],
+       [
+        2.6667,
+        -0.2687
+       ],
+       [
+        2.8333,
+        -0.1735
+       ],
+       [
+        3.0,
+        -0.0775
+       ],
+       [
+        3.1667,
+        0.0131
+       ],
+       [
+        3.3333,
+        0.0934
+       ],
+       [
+        3.5,
+        0.1595
+       ],
+       [
+        3.6667,
+        0.2088
+       ],
+       [
+        3.8333,
+        0.24
+       ],
+       [
+        4.0,
+        0.2531
+       ],
+       [
+        4.1667,
+        0.2492
+       ],
+       [
+        4.3333,
+        0.2304
+       ],
+       [
+        4.5,
+        0.1993
+       ],
+       [
+        4.6667,
+        0.1591
+       ],
+       [
+        4.8333,
+        0.1134
+       ],
+       [
+        5.0,
+        0.0655
+       ],
+       [
+        5.1667,
+        0.0185
+       ],
+       [
+        5.3333,
+        -0.0246
+       ],
+       [
+        5.5,
+        -0.0617
+       ],
+       [
+        5.6667,
+        -0.091
+       ],
+       [
+        5.8333,
+        -0.1117
+       ],
+       [
+        6.0,
+        -0.1233
+       ],
+       [
+        6.1667,
+        -0.1261
+       ],
+       [
+        6.3333,
+        -0.1208
+       ],
+       [
+        6.5,
+        -0.1086
+       ],
+       [
+        6.6667,
+        -0.0909
+       ],
+       [
+        6.8333,
+        -0.0695
+       ],
+       [
+        7.0,
+        -0.0461
+       ],
+       [
+        7.1667,
+        -0.0223
+       ],
+       [
+        7.3333,
+        0.0004
+       ],
+       [
+        7.5,
+        0.0207
+       ],
+       [
+        7.6667,
+        0.0375
+       ],
+       [
+        7.8333,
+        0.0503
+       ],
+       [
+        8.0,
+        0.0586
+       ],
+       [
+        8.1667,
+        0.0625
+       ],
+       [
+        8.3333,
+        0.062
+       ],
+       [
+        8.5,
+        0.0578
+       ],
+       [
+        8.6667,
+        0.0505
+       ],
+       [
+        8.8333,
+        0.0408
+       ],
+       [
+        9.0,
+        0.0296
+       ],
+       [
+        9.1667,
+        0.0178
+       ],
+       [
+        9.3333,
+        0.0061
+       ],
+       [
+        9.5,
+        -0.0047
+       ],
+       [
+        9.6667,
+        -0.0141
+       ],
+       [
+        9.8333,
+        -0.0217
+       ],
+       [
+        10.0,
+        -0.0271
+       ]
+      ],
+      "label": "ALDM",
+      "labelAt": 1.2,
+      "labelY": 0.95
+     }
+    ]
+   }
+  },
+  {
+   "title": "Data and method",
+   "bullets": [
+    "Data: third data release of the Parkes Pulsar Timing Array (PTA) program",
+    "First dedicated search for auto- and cross-correlations induced by ALDM",
+    "The new methodology is validated with mock analysis"
+   ]
+  },
+  {
+   "title": "Result",
+   "text": [
+    "No evidence of ALDM correlations is found in the Parkes data. The limits begin to exclude ALDM as the entirety of the local dark matter at 95% credibility in the low-mass regime."
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: a 95% exclusion region in coupling vs mass. Not the paper's limit.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     0,
+     10
+    ],
+    "xlabel": "ALDM mass (arbitrary)",
+    "ylabel": "coupling (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        6,
+        5
+       ],
+       [
+        10,
+        9
+       ]
+      ],
+      "label": "95% limit",
+      "labelAt": 1,
+      "labelY": 3.5,
+      "fill": "above"
+     }
+    ]
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How does the coherence-based approach compare to the standard single-pulsar power-spectrum search?",
+    "What is the interplay with the stochastic gravitational-wave background in the same data?",
+    "Which mass range could be closed with the next data releases or with combined PTAs?",
+    "How does the unknown local DM phase and stochastic amplitude affect the limits?"
+   ]
+  }
+ ]
+}

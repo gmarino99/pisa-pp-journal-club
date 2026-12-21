@@ -1,0 +1,673 @@
+{
+ "paper": "2612.29529",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Black hole spectroscopy",
+   "text": [
+    "After a merger, the remnant rings down as a sum of quasinormal modes (QNMs), complex frequencies fixed by the remnant mass and spin. Resolving several of them tests General Relativity and the nature of compact objects:"
+   ],
+   "math": [
+    "h(t)=\\sum_{\\ell mn}A_{\\ell mn}\\,e^{-i\\omega_{\\ell mn}t},\\qquad \\omega_{\\ell mn}=\\omega_{\\ell mn}(M,\\chi)"
+   ],
+   "figure": {
+    "type": "spectrum",
+    "caption": "Schematic: two quasinormal frequencies in a ringdown spectrum.",
+    "xrange": [
+     0,
+     4
+    ],
+    "xlabel": "frequency (arbitrary)",
+    "fixed": {
+     "x": 1.2,
+     "label": "fundamental mode"
+    },
+    "moving": {
+     "from": 1.2,
+     "to": 2.2,
+     "label": "overtone"
+    }
+   }
+  },
+  {
+   "title": "The question",
+   "text": [
+    "Current observations already resolve one, sometimes two, QNMs. As detectors improve, will we keep resolving more and more modes with louder signals, or is there a fundamental limit?"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: two possible scenarios for the number of resolvable modes. Not the paper's result.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     0,
+     10
+    ],
+    "xlabel": "signal loudness (arbitrary)",
+    "ylabel": "resolved modes (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.1667,
+        0.1667
+       ],
+       [
+        0.3333,
+        0.3333
+       ],
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.6667,
+        0.6667
+       ],
+       [
+        0.8333,
+        0.8333
+       ],
+       [
+        1.0,
+        1.0
+       ],
+       [
+        1.1667,
+        1.1667
+       ],
+       [
+        1.3333,
+        1.3333
+       ],
+       [
+        1.5,
+        1.5
+       ],
+       [
+        1.6667,
+        1.6667
+       ],
+       [
+        1.8333,
+        1.8333
+       ],
+       [
+        2.0,
+        2.0
+       ],
+       [
+        2.1667,
+        2.1667
+       ],
+       [
+        2.3333,
+        2.3333
+       ],
+       [
+        2.5,
+        2.5
+       ],
+       [
+        2.6667,
+        2.6667
+       ],
+       [
+        2.8333,
+        2.8333
+       ],
+       [
+        3.0,
+        3.0
+       ],
+       [
+        3.1667,
+        3.1667
+       ],
+       [
+        3.3333,
+        3.3333
+       ],
+       [
+        3.5,
+        3.5
+       ],
+       [
+        3.6667,
+        3.6667
+       ],
+       [
+        3.8333,
+        3.8333
+       ],
+       [
+        4.0,
+        4.0
+       ],
+       [
+        4.1667,
+        4.1667
+       ],
+       [
+        4.3333,
+        4.3333
+       ],
+       [
+        4.5,
+        4.5
+       ],
+       [
+        4.6667,
+        4.6667
+       ],
+       [
+        4.8333,
+        4.8333
+       ],
+       [
+        5.0,
+        5.0
+       ],
+       [
+        5.1667,
+        5.1667
+       ],
+       [
+        5.3333,
+        5.3333
+       ],
+       [
+        5.5,
+        5.5
+       ],
+       [
+        5.6667,
+        5.6667
+       ],
+       [
+        5.8333,
+        5.8333
+       ],
+       [
+        6.0,
+        6.0
+       ],
+       [
+        6.1667,
+        6.1667
+       ],
+       [
+        6.3333,
+        6.3333
+       ],
+       [
+        6.5,
+        6.5
+       ],
+       [
+        6.6667,
+        6.6667
+       ],
+       [
+        6.8333,
+        6.8333
+       ],
+       [
+        7.0,
+        7.0
+       ],
+       [
+        7.1667,
+        7.1667
+       ],
+       [
+        7.3333,
+        7.3333
+       ],
+       [
+        7.5,
+        7.5
+       ],
+       [
+        7.6667,
+        7.6667
+       ],
+       [
+        7.8333,
+        7.8333
+       ],
+       [
+        8.0,
+        8.0
+       ],
+       [
+        8.1667,
+        8.1667
+       ],
+       [
+        8.3333,
+        8.3333
+       ],
+       [
+        8.5,
+        8.5
+       ],
+       [
+        8.6667,
+        8.6667
+       ],
+       [
+        8.8333,
+        8.8333
+       ],
+       [
+        9.0,
+        9.0
+       ],
+       [
+        9.1667,
+        9.1667
+       ],
+       [
+        9.3333,
+        9.3333
+       ],
+       [
+        9.5,
+        9.5
+       ],
+       [
+        9.6667,
+        9.6667
+       ],
+       [
+        9.8333,
+        9.8333
+       ],
+       [
+        10.0,
+        10.0
+       ]
+      ],
+      "label": "no limit",
+      "labelAt": 7,
+      "labelY": 8.5,
+      "dashed": true
+     },
+     {
+      "points": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.1667,
+        0.4797
+       ],
+       [
+        0.3333,
+        0.9211
+       ],
+       [
+        0.5,
+        1.3272
+       ],
+       [
+        0.6667,
+        1.7008
+       ],
+       [
+        0.8333,
+        2.0446
+       ],
+       [
+        1.0,
+        2.3608
+       ],
+       [
+        1.1667,
+        2.6518
+       ],
+       [
+        1.3333,
+        2.9195
+       ],
+       [
+        1.5,
+        3.1658
+       ],
+       [
+        1.6667,
+        3.3924
+       ],
+       [
+        1.8333,
+        3.6009
+       ],
+       [
+        2.0,
+        3.7927
+       ],
+       [
+        2.1667,
+        3.9692
+       ],
+       [
+        2.3333,
+        4.1316
+       ],
+       [
+        2.5,
+        4.281
+       ],
+       [
+        2.6667,
+        4.4184
+       ],
+       [
+        2.8333,
+        4.5449
+       ],
+       [
+        3.0,
+        4.6612
+       ],
+       [
+        3.1667,
+        4.7683
+       ],
+       [
+        3.3333,
+        4.8667
+       ],
+       [
+        3.5,
+        4.9574
+       ],
+       [
+        3.6667,
+        5.0407
+       ],
+       [
+        3.8333,
+        5.1174
+       ],
+       [
+        4.0,
+        5.188
+       ],
+       [
+        4.1667,
+        5.2529
+       ],
+       [
+        4.3333,
+        5.3126
+       ],
+       [
+        4.5,
+        5.3676
+       ],
+       [
+        4.6667,
+        5.4182
+       ],
+       [
+        4.8333,
+        5.4647
+       ],
+       [
+        5.0,
+        5.5075
+       ],
+       [
+        5.1667,
+        5.5469
+       ],
+       [
+        5.3333,
+        5.5831
+       ],
+       [
+        5.5,
+        5.6164
+       ],
+       [
+        5.6667,
+        5.6471
+       ],
+       [
+        5.8333,
+        5.6753
+       ],
+       [
+        6.0,
+        5.7013
+       ],
+       [
+        6.1667,
+        5.7252
+       ],
+       [
+        6.3333,
+        5.7471
+       ],
+       [
+        6.5,
+        5.7674
+       ],
+       [
+        6.6667,
+        5.786
+       ],
+       [
+        6.8333,
+        5.8031
+       ],
+       [
+        7.0,
+        5.8188
+       ],
+       [
+        7.1667,
+        5.8333
+       ],
+       [
+        7.3333,
+        5.8466
+       ],
+       [
+        7.5,
+        5.8589
+       ],
+       [
+        7.6667,
+        5.8702
+       ],
+       [
+        7.8333,
+        5.8806
+       ],
+       [
+        8.0,
+        5.8901
+       ],
+       [
+        8.1667,
+        5.8989
+       ],
+       [
+        8.3333,
+        5.907
+       ],
+       [
+        8.5,
+        5.9144
+       ],
+       [
+        8.6667,
+        5.9213
+       ],
+       [
+        8.8333,
+        5.9276
+       ],
+       [
+        9.0,
+        5.9333
+       ],
+       [
+        9.1667,
+        5.9387
+       ],
+       [
+        9.3333,
+        5.9436
+       ],
+       [
+        9.5,
+        5.9481
+       ],
+       [
+        9.6667,
+        5.9522
+       ],
+       [
+        9.8333,
+        5.9561
+       ],
+       [
+        10.0,
+        5.9596
+       ]
+      ],
+      "label": "saturation",
+      "labelAt": 6,
+      "labelY": 7
+     }
+    ]
+   }
+  },
+  {
+   "title": "The method: a linear Gaussian process",
+   "text": [
+    "The authors model the ringdown as a linear Gaussian process in the mode amplitudes. With a Gaussian prior on the amplitudes $a$ and Gaussian noise, the posterior stays Gaussian and the information gain is computable:"
+   ],
+   "math": [
+    "d=Ma+n,\\qquad a\\sim\\mathcal N(0,\\Sigma_{\\rm prior}),\\quad n\\sim\\mathcal N(0,N)"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Schematic of the logic.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "physical priors on\nmode amplitudes",
+      "x": 15,
+      "y": 25,
+      "step": 0
+     },
+     {
+      "id": "b",
+      "label": "ringdown data\n(linear in amplitudes)",
+      "x": 15,
+      "y": 75,
+      "step": 0
+     },
+     {
+      "id": "c",
+      "label": "Gaussian-process\nposterior",
+      "x": 55,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "d",
+      "label": "how much do data\nadd to the prior?",
+      "x": 88,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "c"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     },
+     {
+      "from": "c",
+      "to": "d"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Physical priors",
+   "text": [
+    "The priors on the amplitudes are built from post-Newtonian theory and from fits to numerical relativity. The question becomes: how much can the data add to this prior knowledge?"
+   ],
+   "bullets": [
+    "Amplitudes are not free: the progenitor binary constrains them",
+    "Weak modes may be dominated by the prior, not by the data"
+   ],
+   "figure": {
+    "type": "hierarchy",
+    "caption": "Schematic: modes ordered by information.",
+    "sets": [
+     {
+      "label": "prior-dominated modes"
+     },
+     {
+      "label": "data-informed modes"
+     },
+     {
+      "label": "loud fundamental mode"
+     }
+    ],
+    "axis": {
+     "label": "signal-to-noise (arbitrary)",
+     "range": [
+      0,
+      10
+     ],
+     "marks": [
+      {
+       "at": 2,
+       "label": "low"
+      },
+      {
+       "at": 9,
+       "label": "high"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "What the paper concludes",
+   "text": [
+    "The abstract available to us stops at the set-up (truncated copy), so the quantitative conclusions are not summarised here. The central message is the framework: a prior-aware, linear Gaussian-process estimate of how many modes data can actually inform."
+   ]
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Is a Gaussian approximation adequate for weak or nonlinear modes?",
+    "How dependent are the conclusions on the numerical-relativity priors and on the progenitor parameters?",
+    "Do nonlinear (quadratic) modes change the counting?",
+    "What detector sensitivities are needed for a second or third mode?"
+   ]
+  }
+ ]
+}

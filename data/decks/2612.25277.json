@@ -1,0 +1,133 @@
+{
+ "paper": "2612.25277",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "QCD instantons",
+   "text": [
+    "Instantons are tunnelling solutions of Yang–Mills theory in Euclidean time. They mediate processes that violate chiral symmetry and change the winding number $n_{\\rm CS}$ of the gauge field. The instanton-induced vertex for $N_f$ light flavours has $2N_f$ fermion legs:"
+   ],
+   "math": [
+    "\\Delta n_{\\rm CS}=1:\\quad \\mathcal L_{\\rm eff}\\sim\\prod_{f=1}^{N_f}\\bar q_{f,R}\\,q_{f,L}\\ +\\ {\\rm gluons}"
+   ],
+   "figure": {
+    "type": "potential",
+    "caption": "Schematic: tunnelling between topologically distinct vacua.",
+    "barrierLabel": "barrier between vacua",
+    "tunnelLabel": "instanton"
+   }
+  },
+  {
+   "title": "An isotropic excess at ATLAS",
+   "text": [
+    "ATLAS has observed an excess of events in which low-momentum charged particles are emitted nearly uniformly in all directions. A spherical, isotropic final state is what instanton-induced processes are expected to give, unlike jets from perturbative QCD."
+   ],
+   "figure": {
+    "type": "events",
+    "caption": "Schematic: a jet-like event vs an isotropic event.",
+    "panels": [
+     {
+      "label": "jet-like (perturbative QCD)",
+      "mode": "jets"
+     },
+     {
+      "label": "isotropic (instanton-like)",
+      "mode": "isotropic"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The question: how much charm?",
+   "text": [
+    "If the excess is due to QCD instantons, how many charm quarks do these events contain? This gives a test that can confirm or exclude the interpretation."
+   ],
+   "bullets": [
+    "ATLAS description: every instanton-induced transition produces a $c\\bar c$ pair together with light quarks and gluons",
+    "Alternative: since $m_c\\neq0$, transitions with only light quarks and gluons are also allowed"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "The two descriptions of charm in an instanton transition.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "instanton\ntransition",
+      "x": 12,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "b",
+      "label": "$c\\bar c$ + light\nquarks and gluons",
+      "x": 50,
+      "y": 22,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "only light quarks\nand gluons",
+      "x": 50,
+      "y": 78,
+      "step": 1
+     },
+     {
+      "id": "d",
+      "label": "charm content\nof the events",
+      "x": 88,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": "ATLAS"
+     },
+     {
+      "from": "a",
+      "to": "c",
+      "label": "massive charm"
+     },
+     {
+      "from": "b",
+      "to": "d"
+     },
+     {
+      "from": "c",
+      "to": "d"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Method",
+   "text": [
+    "The authors calculate the relative probabilities of the two processes and simulate the subsequent evolution of the final state (abstract truncated in our copy; see the paper for the simulation details and the resulting charm fractions)."
+   ],
+   "bullets": [
+    "Compute the relative rate of the two transition types",
+    "Simulate parton shower and hadronisation of each",
+    "Compare the charm yield with what can be measured"
+   ],
+   "figure": {
+    "type": "flow",
+    "caption": "Schematic: from the hard transition to the observed hadrons.",
+    "uvLabel": "instanton vertex",
+    "irLabel": "hadrons",
+    "note": "shower and hadronisation"
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Is a charm measurement in low-$p_T$ isotropic events experimentally feasible?",
+    "How sensitive is the expected charm fraction to the charm-mass treatment?",
+    "What other observables (strangeness, multiplicity, sphericity) could discriminate instantons from other explanations?",
+    "What would non-instanton origins of the excess look like?"
+   ]
+  }
+ ]
+}
