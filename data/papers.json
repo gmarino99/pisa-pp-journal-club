@@ -3720,5 +3720,190 @@
   "interest": [
    "Gaggero"
   ]
+ },
+ {
+  "id": "2612.30371",
+  "title": "Searching for a Higgs-mixed Scalar at $\\mu$TRISTAN",
+  "authors": "P. Fox et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Shows that the proposed muon-ion collider μTRISTAN could probe a Higgs-mixed light scalar with mixing angles of 0.02-0.15, beyond the LEP limits for masses of 12-100 GeV.",
+  "abstract": "A scalar singlet that mixes with the Higgs bosons provides a well-motivated extension of the Standard Model Higgs sector and a portal to new physics. For scalar masses in the $12-100$ GeV range, the strongest constraints come from LEP searches. We show that the proposed $\\mu$TRISTAN collider experiment is sensitive to a mixing angle between $0.02$ and $0.15$ over this mass range with an integrated luminosity of $1~\\rm ab^{-1}$. Using the ALP-Higgs model as an example, we demonstrate that this sensitivity can probe a significant portion of the parameter space where the electroweak phase transition can be strongly first-order.",
+  "interest": [
+   "Barducci",
+   "Buttazzo",
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.31337",
+  "title": "Determination of Bubble Wall Velocity from Entropy Production",
+  "authors": "M. Carena et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Proposes a way to fix the terminal bubble wall velocity in first-order phase transitions by matching entropy production, a key input for gravitational-wave predictions.",
+  "abstract": "The terminal bubble wall velocity is a key input for predicting the cosmological signatures of first-order phase transitions, but its first-principles determination requires solving the scalar field equation of motion coupled to the Boltzmann equations of the plasma. We generalize the local thermal equilibrium (LTE) approach, in which entropy conservation closes the hydrodynamic system, by requiring instead that the entropy-flux discontinuity across the wall match the entropy produced microscopically by departures from equilibrium. This entropy production vanishes in LTE and is expected to be maximal in the ballistic limit. We compute it in the near-LTE regime with a Chapman-Enskog expansion",
+  "interest": [
+   "Strumia",
+   "Fadakar",
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.31156",
+  "title": "Hadronisation tuning beyond LEP: complementary constraints from HERA data",
+  "authors": "C. Gütschow et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Tests whether HERA deep-inelastic data and LEP data can share one hadronisation parameter set in event generators, giving extra constraints on Lund-string and cluster models.",
+  "abstract": "Monte Carlo event generators rely on phenomenological models of hadronisation, such as the Lund-string and cluster-fragmentation models, whose parameters are traditionally calibrated to $e^+e^-$ collider data. We investigate whether deep-inelastic scattering measurements at HERA admit a common parameterisation with LEP data and provide additional constraints on hadronisation. To facilitate their use, we have migrated additional HERA analyses to the Rivet framework. Employing History Matching, an emulator-based approach that identifies regions of parameter space compatible with the data, we independently calibrate the cluster-fragmentation model of the Sherpa event generator to LEP and HERA m",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.29716",
+  "title": "How BBN, the CMB and PTAs can constrain the QCD epoch in the early Universe",
+  "authors": "O. Ferreira",
+  "area": "hep-ph",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Links BBN and CMB bounds on lepton flavour asymmetries to the equation of state of the QCD epoch, connecting these constraints to PTA-relevant early-Universe signals.",
+  "abstract": "A full determination of the equation of state (EoS) of the quantum chromodynamics (QCD) epoch of the early Universe requires a combined effort of theory and observations, since it depends on poorly known lepton flavor asymmetries. Studies of the EoS and observational constraints on these asymmetries have so far progressed independently. In this work, we present a framework to bridge them and turn the bounds that Big Bang nucleosynthesis (BBN) and the cosmic microwave background (CMB) place on these asymmetries into constraints on the EoS. We show that for asymmetries up to a few times $10^{-2}$, where the BBN and CMB bounds are available, the EoS parameter $w=p/\\varepsilon$ stays within 0.03",
+  "interest": [
+   "Marino",
+   "Ferraz"
+  ]
+ },
+ {
+  "id": "2612.31329",
+  "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
+  "authors": "Y. Liu et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "First search for pulsar auto- and cross-correlations from ultralight axion-like dark matter in Parkes PTA data. No signal is found, and new limits are set.",
+  "abstract": "We present the first dedicated search for pulsar auto- and cross-correlations induced by ultralight axion-like dark matter (ALDM) in timing, using the third data release of the Parkes Pulsar Timing Array (PTA) program. Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field, offering a powerful diagnostic to separate genuine signals from noise. We validate our new methodology with mock analysis. For the Parkes data, we find no evidence of ALDM correlations and establish limits which begin to exclude ALDM as the entirety of the local dark matter at 95% credibility for the low mass regime.",
+  "interest": [
+   "Marino",
+   "Trincherini",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.30735",
+  "title": "Probing the birth spin of primordial black holes with the dark-age 21 cm monopole",
+  "authors": "Z. Xu",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Asks whether the dark-age 21 cm monopole can tell rapidly spinning primordial black holes from a larger abundance of non-spinning ones, for masses 10^15-10^18 g.",
+  "abstract": "At fixed birth mass and abundance, rapidly rotating primordial black holes (PBHs) can heat neutral hydrogen more strongly than nonrotating PBHs, while a higher abundance can produce a similar change in the dark-age 21 cm absorption trough. We test whether the dark-age 21 cm monopole can distinguish these effects by following the mass and spin evolution of monochromatic PBH populations with birth masses from $10^{15}$ to $10^{18}$ g, using the same histories to predict both gas heating and the diffuse photon background. For an ideal radiometer observing from 10 to 45 MHz for 1000 live hours, a five-parameter foreground fit absorbs most of the spectral change and leaves no improvement over the",
+  "interest": [
+   "Gaggero",
+   "Zantedeschi",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.30895",
+  "title": "Search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 Years of Fermi-LAT data",
+  "authors": "M. Giliberti et al.",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Fermi-LAT search in 17 years of data for dark matter gamma-ray lines and boxes in the Milky Way halo. No signal, strongest Fermi limits to date.",
+  "abstract": "We search for dark matter gamma-ray line-like and box-like spectral features in the Milky Way halo using 17 years of Fermi-LAT data in the energy range 1 GeV--1 TeV. Our likelihood analysis combines improved background modeling, control-region constraints on systematic uncertainties, and a detailed treatment of energy dispersion, substantially enhancing sensitivity to weak spectral features. No significant signal is found. We obtain the strongest Fermi-LAT constraints to date on dark matter annihilation or decay into monochromatic gamma rays, improving previous limits by up to two orders of magnitude below 10 GeV. We constrain annihilation cross sections down to $10^{-31}$ cm$^{3}$/s, well b",
+  "interest": [
+   "Panci",
+   "Gaggero",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.29903",
+  "title": "Measurement of the all-particle energy spectrum of cosmic rays with the ALPAQUITA air shower observatory",
+  "authors": "ALPACA Collaboration",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Measures the all-particle cosmic-ray spectrum from 10 to 300 TeV with 240 days of ALPAQUITA data, a step toward PeV cosmic-ray and gamma-ray astronomy in the Southern hemisphere.",
+  "abstract": "The Andes Large area PArticle detector for Cosmic-ray physics and Astronomy (ALPACA) experiment is a ground-based air shower observatory designed to measure cosmic rays and $\\gamma$ rays in the multi-TeV to PeV energy range. The ALPAQUITA surface array, corresponding to a quarter-scale configuration of the full ALPACA array, has been in operation since 2023. Using 240 days of data, we measured the all-particle cosmic-ray energy spectrum in the energy range from 10 to 300 TeV. The measured spectrum exhibits a clear spectral softening around 30 TeV. A double-break structure is favored over a single-break scenario, with an additional spectral feature appearing around 90 TeV. The first spectral ",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.29529",
+  "title": "The limits of black hole spectroscopy",
+  "authors": "J. Redondo-Yuste et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Asks whether there is a fundamental limit to how many quasinormal modes can be resolved in a ringdown signal as detectors improve.",
+  "abstract": "Black hole spectroscopy tests general relativity and the nature of compact objects by resolving several quasinormal modes (QNMs) in the postmerger gravitational wave signal. Current observations are already able to resolve one or sometimes two QNMs. Is there a fundamental limit to how many QNMs observation data can inform as detectors improve, or will we simply keep resolving more and more modes with increasingly louder signals? We address this question by modeling the ringdown as a linear Gaussian process in the mode amplitudes. We build physical priors for the amplitudes from post-Newtonian theory and fits to numerical relativity, then ask how much the data can add to this prior knowledge.",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.31193",
+  "title": "Black hole spectroscopy: beyond quasinormal modes",
+  "authors": "R. Dyer et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Shows that ringdown starts 10-15M before the peak strain and includes a prompt direct wave, allowing earlier and higher-SNR ringdown analyses.",
+  "abstract": "This paper shows that black-hole ringdown --- the final stage of a merger, where the gravitational-wave frequency can be described in terms of the remnant --- starts $\\sim 10M - 15M$ before the peak strain. The early part of the ringdown contains a prompt, direct wave alongside the quasinormal modes (QNMs). By including the direct wave, we show that ringdown analyses can be performed from earlier start times and with substantially higher signal-to-noise ratios than with QNM-only models.",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.29505",
+  "title": "Spectra and Correlators in the 3d Ising CFT",
+  "authors": "C. Chang et al.",
+  "area": "hep-th",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Improves the 3d Ising conformal bootstrap with stronger gap assumptions and derivative order 51, gaining nearly an order of magnitude in precision.",
+  "abstract": "We continue studying the conformal bootstrap of the 3d Ising CFT using four-point functions of $\\sigma$, $\\epsilon$, and the stress tensor $T$. By imposing stronger, self-consistent gap assumptions and increasing the derivative order to $\\Lambda=51$, we improve the precision of the leading scaling dimensions and OPE coefficients by nearly an order of magnitude. We extract extremal spectra over the allowed region using a new clustering algorithm for identifying stable operators, obtaining estimates for the dimensions and OPE coefficients of numerous irrelevant operators. Comparing extremal spectra obtained with and without the stress tensor, we find excellent agreement at low scaling dimensio",
+  "interest": [
+   "Vichi",
+   "Fadakar"
+  ]
+ },
+ {
+  "id": "2612.30483",
+  "title": "Multiscalar Field Theories at Large $N$: Combinatorial, Functional and Conformal Methods",
+  "authors": "D. Benedetti",
+  "area": "hep-th",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Review of the large-N limit of quartic scalar field theories (vector, matrix, tensor), focusing on the methods: dominant diagrams and functional techniques.",
+  "abstract": "The large-$N$ limit is one of the few controlled non-perturbative approximations in quantum field theory. This review presents the large-$N$ limit of Euclidean scalar field theories with quartic interactions, in vector, matrix and tensor incarnations, from the point of view of the methods that make it tractable rather than of the results obtained. We first discuss the combinatorics that selects the dominant Feynman diagrams (cactus, planar and melonic graphs). We then describe two complementary functional tools: the intermediate-field (Hubbard--Stratonovich) method for vector models, and the two-particle-irreducible (2PI) effective action, which extends to tensor models. Such tools help us i",
+  "interest": [
+   "Fadakar",
+   "Juliano",
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.29851",
+  "title": "Building Better Bases for the Amplitude Bootstrap",
+  "authors": "H. Cao et al.",
+  "area": "hep-th",
+  "announced": "2026-12-21",
+  "digest": "2026-12-21",
+  "gist": "Presents methods to find sparser linear systems for the polylogarithm amplitude bootstrap, tested on form factors in planar N=4 SYM.",
+  "abstract": "We discuss methods to find sparser systems of linear equations, particularly geared toward the amplitude bootstrap. In this approach, bases of polylogarithmic functions, or their symbols, are constructed iteratively in the weight (number of integrations). The matrix relating two bases at successive weights can be improved iteratively. In the cases of the three-point form factors for the operators ${\\rm tr}\\phi^2$ and ${\\rm tr}\\phi^3$ in planar ${\\cal N}=4$ super-Yang-Mills theory, bases can be constructed that maintain the integrality of the matrix coefficients through weights 7 and above, which is related to the integrality of coefficients of the form factors' symbols.",
+  "interest": [
+   "Brunello"
+  ]
  }
 ]
