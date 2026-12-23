@@ -3935,5 +3935,185 @@
   "interest": [
    "Brunello"
   ]
+ },
+ {
+  "id": "2612.35626",
+  "title": "Multi-Point Probes of Hadronization with Energy Correlators",
+  "authors": "B. Jiang, K. Lee, I. Stewart",
+  "area": "hep-ph",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Introduces energy-correlator observables with extra energy measurements that isolate universal nonperturbative hadronization matrix elements, offering a cleaner handle on non-perturbative QCD effects in jets.",
+  "abstract": "We introduce a new family of observables, $\\mathrm{EEC}_n(z,\\{\\zeta_a\\})$, formed by augmenting the back-to-back energy-energy correlator $\\mathrm{EEC}_0(z)$ with $n$ additional energy measurements at fixed angular variable $\\zeta_a$. We demonstrate that $\\mathrm{EEC}_n$ obeys a $\\mathrm{SCET}_{II}$ factorization similar to that of the standard back-to-back EEC, but with a generalized soft function containing additional measurements at $\\zeta_a$. The observable $\\mathrm{EEC}_n$ is sensitive to universal nonperturbative field theory matrix elements $\\Omega_{n}(\\zeta_1,\\ldots,\\zeta_n)$ and exploiting the $z$ dependence of the ratio $\\mathrm{EEC}_n/\\mathrm{EEC}_0$ enables their extraction. The ",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.35615",
+  "title": "Peccei-Quinn Supercooled Phase transitions, Gravity and Radiative Symmetry Breaking",
+  "authors": "H. Ahmad, F. Cutrona, A. Salvio",
+  "area": "hep-ph",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "General analysis of supercooled Peccei-Quinn phase transitions with radiative symmetry breaking, including gravity effects, in the parameter range that gives detectable gravitational waves.",
+  "abstract": "We perform a general analysis of Peccei-Quinn (PQ) first-order phase transitions (FOPTs) in theories with radiative mass generation and radiative symmetry breaking (RSB), focusing on the region of parameter space that is relevant for gravitational-wave (GW) production. We adopt a model-independent approach that is valid when a quantity (which is computable once the model is specified) is small enough. Special attention is paid to the classic range of the PQ scale $f_a$ that is allowed by observations and we study the nucleation and the duration of the FOPTs, including the effect of gravity. We also show that reheating is fast in the above-mentioned range of $f_a$ when Einstein gravity can be",
+  "interest": [
+   "Strumia",
+   "Fadakar",
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.37750",
+  "title": "Testing the classicality of spin at particle colliders",
+  "authors": "I. Asljung, R. Grabarczyk",
+  "area": "hep-ph",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Argues that spin correlations in decaying particles at colliders can rule out classical hidden-variable models, and that existing top-pair entanglement data already do so for spin-1/2.",
+  "abstract": "We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles. Using Spekkens' notion of measurement noncontextuality, we argue that requiring an LHVT of well-studied spin-$J$ particles to be classical restricts every response function to be a combination of spherical harmonics of degree at most $2J$. We further show that using accessible momentum measurements without external settings, one can exclude all such classical LHVTs. First, we argue that from existing measurements of $t\\bar t$ spin entanglement one may already exclude classical LHVTs of spin-1/2 particle decays. Next, we derive a new witness for excluding clas",
+  "interest": [
+   "Duch"
+  ]
+ },
+ {
+  "id": "2612.37732",
+  "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
+  "authors": "F. Bernardo, A. Ianniccari, A. Iovino, et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Shows that strong first-order transitions visible to LISA require fine-tuned model parameters, but that a detection would then fix a combination of them precisely.",
+  "abstract": "Strong and slow first-order phase transitions in the early universe can produce a stochastic gravitational-wave background within reach of the Laser Interferometer Space Antenna (LISA). Applying a modified version of Wilson's naturalness criterion to the Abelian Higgs model, we find that naturalness is progressively lost as the transition becomes strong enough to be observed by LISA. Conversely, the large sensitivity to the model parameters that renders such a signal unnatural implies that its detection would allow one to determine a combination of these parameters with high precision. Along the way, using an effective theory for strong transitions, we derive the gauge-invariant effective po",
+  "interest": [
+   "Strumia",
+   "Fadakar",
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.35891",
+  "title": "Galactic constraints on dark matter forces",
+  "authors": "P. Barbosa, E. Boero, S. Landau, et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Uses Galactic measurements of the fine-structure constant and proton-electron mass ratio to constrain long-range fifth forces coupled to dark matter.",
+  "abstract": "Astrophysical tests of the stability of nature's dimensionless fundamental couplings, such as the fine-structure constant, $\\alpha$, and the proton-to-electron mass ratio, $\\mu$, are among the most sensitive tests of our standard particle cosmology paradigm, and of possible extensions thereof. Here we rely on measurements of both couplings within our Galaxy to provide constraints on long range fifth forces which mainly couple to dark matter. We find that if only $\\alpha$ data is used the current astrophysical constraints on the model's parameters are much weaker than local laboratory constraints, while if $\\mu$ data is also used (under additional assumptions) the astrophysical constraints ar",
+  "interest": [
+   "Duch"
+  ]
+ },
+ {
+  "id": "2612.35609",
+  "title": "Conformal Collider Bounds for Interacting CFTs",
+  "authors": "C. Chang, C. Cordova",
+  "area": "hep-th",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Asks whether conformal collider bounds on stress-tensor OPE coefficients can be strengthened for interacting CFTs, using the ANEC and its spin-4 generalization to derive new bounds.",
+  "abstract": "We study constraints on general conformal field theories (CFTs) in $d=3$ and $d=4$ from the average null energy condition (ANEC) and its higher-spin generalization. In particular, we address the question of whether the Hofman-Maldacena conformal collider bounds on the stress tensor OPE coefficients $\\lambda_{TTT}$, saturated by free theories, can be strengthened for interacting CFTs. By imposing the ANEC and the spin-4 ANEC in states created by linear combinations of the stress tensor $T$ and the leading spin-4 operator $\\mathcal{O}_4$, we derive universal analytic and numerical bounds on $\\lambda_{TTT}$ as functions of the leading spin-4 twist $\\tau_4$ and OPE coefficients $\\lambda_{TT\\math",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.37708",
+  "title": "Back to the chiral Bootstrap",
+  "authors": "A. Antunes, V. Gonçalves, G. Lage",
+  "area": "hep-th",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Classifies W-algebras of 2d CFTs with the bootstrap and conjectures a maximal spin of 8 for the first strong generator, constraining enhanced chiral symmetries.",
+  "abstract": "We revisit the Bootstrap approach to chiral algebras of 2d CFTs. We prove complete classification results for $\\mathcal{W}$-algebras at low number of generators as well as partial classification results for an arbitrary number of generators. Based on these results and on the explicit constructions known in the literature, we conjecture a maximum spin of 8 for the first strong generator of a generic/deformable bosonic chiral algebra. The classification results can be applied to exclude certain enhanced chiral symmetries of putative $c>1$ Virasoro CFTs obtained in conformal perturbation theory as IR fixed points of coupled rational CFTs. Proving the spin-8 conjecture and using some mild physic",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.37309",
+  "title": "Self-gravity in superradiant clouds of ultralight vectors: From ground-state protection to catalytic depletion",
+  "authors": "Z. Lyu, R. Cai, S. Wang",
+  "area": "gr-qc",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Studies how self-gravity changes superradiant clouds of ultralight vector fields around Kerr black holes, finding the ground state protected at first and depleted later.",
+  "abstract": "Recent breakthroughs indicate that self-gravity can play a dominant role in the evolution of scalar clouds formed by black hole superradiance, potentially obscuring their observational signatures and raising similar concerns for vector clouds. We investigate self-gravitational scattering in superradiant vector clouds by solving the sourced Proca equation on Kerr, retaining Newtonian self-gravity and black hole recoil in the source, and identify three distinct regimes as the black hole spins down. The vector ground state $|1011\\rangle$ remains largely unaffected because the leading s-wave scattering channels replenish it, while p-wave scattering is too slow to compete with annihilation. At lo",
+  "interest": [
+   "Trincherini",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.36940",
+  "title": "How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays",
+  "authors": "G. Cusin, C. Pitrou",
+  "area": "gr-qc",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Describes how anisotropies of the nanohertz gravitational-wave background appear in pulsar timing correlations and forecasts how well PTAs can measure them.",
+  "abstract": "Pulsar timing arrays (PTAs) have found evidence of a gravitational-wave background through the Hellings--Downs (HD) correlation of the timing residuals. We describe the PTA correlations of an anisotropic background through the multipoles $\\mathcal{A}_{LM}$ of the angular distribution of the gravitons, including the pulsar term and the finite number of pulsars. Averaged over the pairs at fixed separation, the correlation keeps the HD shape for any sky, and the expected anisotropies shift the measured HD curve by much less than its error. We forecast the errors on $\\mathcal{A}_{LM}$ with a Fisher matrix, and give an analytic estimate which reproduces them within $20\\%$ up to $L=10$ for an IPTA",
+  "interest": [
+   "Zantedeschi",
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.37658",
+  "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
+  "authors": "F. Scarcella, B. Kavanagh",
+  "area": "gr-qc",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "N-body simulations show how fast an orbiting companion erodes a dark matter spike around a black hole, with a depletion time scaling as q^-2, relevant for GW environmental signals.",
+  "abstract": "Dark matter (DM) around black holes can imprint promising environmental signatures in gravitational-wave (GW) signals. However, orbiting compact objects inject energy into this DM `spike' and deplete it substantially. In this work, we use Newtonian $N$-body simulations to measure the characteristic timescale for this depletion, for mass ratios $q = m_2/m_1 = 10^{-3} - 0.7$. In units of the orbital period, we find that the depletion timescale is independent of the local density and of the total mass, and it scales as $q^{-2}$ for small $q$. We derive a simple analytical model with no fitted parameters, relating this timescale to the phase-space distribution of dark matter particles, which mat",
+  "interest": [
+   "Gaggero",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.37263",
+  "title": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back",
+  "authors": "A. Ashoorioon, N. Talebizadeh",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Shows how a residual angular velocity during hyperinflation on a negatively curved field space sets the curvature spectrum, giving a mechanism for primordial black hole production.",
+  "abstract": "On a negatively curved field space, the inflationary trajectory can remain close to the radial slow-roll solution long after that solution has lost stability. We show that the residual angular velocity controls both the delay before hyperinflation resumes and the amplitude of the curvature perturbations generated in the transition. A $\\delta N$ argument based on the conservation of angular momentum gives the curvature power spectrum in terms of the angular velocity at horizon exit, in agreement with the full coupled perturbation equations. We construct a potential with two \\emph{moderate} changes in its logarithmic slope, which produces two stages of hyperinflation separated by an intermedia",
+  "interest": [
+   "Zantedeschi",
+   "Ferraz",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.36452",
+  "title": "From Local Electron Spectra to Galactic Diffuse Gamma Rays: Uncertainty from Stochastic Sources",
+  "authors": "E. Chen, X. Lv, K. Fang, et al.",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Quantifies how random nearby cosmic-ray electron sources limit predictions of Galactic diffuse inverse-Compton gamma rays from the local electron spectrum.",
+  "abstract": "The propagation distances of high energy cosmic-ray electrons are limited by radiative cooling, which makes the local high-energy electron spectrum sensitive to the injection history of nearby sources. Using three-dimensional, time-dependent GALPROP simulations with discrete, finite-lifetime sources, we investigate the fluctuations in the local electron spectrum. When the Galactic electron injection spectrum is calibrated using the measured local electron spectrum, source-history fluctuations introduce uncertainty into the inferred Galactic electron spectrum, which propagates into predictions of Galactic diffuse inverse-Compton (IC) emission. For both the inner and outer Galactic-plane regio",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.37499",
+  "title": "Search for True Muonium and Precision Study of Muon $g\\!-\\!2$ at a Dedicated Electron--Positron Collider",
+  "authors": "H. Hu, H. Ma, L. Wu, et al.",
+  "area": "hep-ex",
+  "announced": "2026-12-23",
+  "digest": "2026-12-23",
+  "gist": "Proposes a dedicated low-energy e+e- collider to search for true muonium and measure the muon g-2 at two interaction points, with predicted rates and detector design.",
+  "abstract": "True muonium and the muon anomalous magnetic moment are among the most promising topics in muon physics. We propose a dedicated $e^+e^-$ collider to study both of them simultaneously at its two interaction points. Including initial-state radiation, beam energy spread, and angular divergence, we find that the visible $1^3S_1$ state cross section peaks at a nominal center-of-mass energy 23~keV above the $\\mu^+\\mu^-$ threshold for a beam energy of 512~MeV. At the design luminosity of $1.33\\times10^{32}~\\mathrm{cm}^{-2}\\mathrm{s}^{-1}$, we predict 73 visible $1^3S_1$ state decays per hour. Simulations of an hourglass-shaped gas-pixel detector yield a longitudinal vertex resolution well below the",
+  "interest": [
+   "Barducci",
+   "Buttazzo",
+   "Chaudhary"
+  ]
  }
 ]
