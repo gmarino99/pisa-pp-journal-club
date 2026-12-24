@@ -4115,5 +4115,217 @@
    "Buttazzo",
    "Chaudhary"
   ]
+ },
+ {
+  "id": "2612.37779",
+  "title": "Rise of the Lepto-axion: Dark Matter and Baryogenesis with Lepton Flavor Instantons, Monopoles and Sphalerons",
+  "authors": "M. Berbig, S. Koren",
+  "area": "hep-ph",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Proposes an axion tied to a lepton-flavour SU(3) gauge sector, which can be dark matter via misalignment and also feed baryogenesis. Links neutrino masses, axions and instantons.",
+  "abstract": "With three right-handed neutrinos, the leptons of the Standard Model can enjoy their own $SU(N_c=3)$ gauge interactions with $N_f=2$. It seems only fair that they should have an axion too. The lepto-axion controls the relative phase between two contributions to the Dirac neutrino mass, from a Type II Seesaw built into the DFSZ structure and from lepton flavor instantons. Their interference generates a potential for the lepto-axion, which can constitute the dark matter via misalignment. We find examples both in the ultralight regime and, thanks to dilution following a transient epoch of lepton flavor monopole domination, around 100 keV. For even heavier lepto-axions, we explore spontaneous Di",
+  "interest": [
+   "Zantedeschi",
+   "Strumia",
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.39021",
+  "title": "Pseudo-Goldstone Dark Matter from an O(N) multiplet",
+  "authors": "S. Farzand, M. Heikinheimo, K. Tuominen",
+  "area": "hep-ph",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Extends pseudo-Goldstone dark matter to a hidden O(N) sector with Higgs portal. Thermal freeze-out is kept while direct-detection rates stay suppressed.",
+  "abstract": "Pseudo-Goldstone dark matter is a well-motivated way to reconcile thermal freeze-out with the null results of direct detection experiments, since the derivative couplings of Goldstone bosons suppress dark matter--nucleon scattering at low momentum transfer. We generalize the commonly studied U(1)-symmetric setup to a hidden sector with a global O($N$) symmetry, coupled to the Standard Model via the Higgs portal and spontaneously broken to O($N-1$). Small explicit breaking of the symmetry lifts the degeneracy of the resulting multiplet of pseudo-Goldstone bosons, the lightest of which is the dark matter candidate. Using O(3), with two pseudo-Goldstone states, as a benchmark, we carry out the ",
+  "interest": [
+   "Di Lecce",
+   "Panci",
+   "Duch"
+  ]
+ },
+ {
+  "id": "2612.39333",
+  "title": "All two-loop six-point massless integrals",
+  "authors": "Y. Liu, A. Matijašić, Z. Yang, et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Computes all nonplanar two-loop six-point massless integrals, completing the basis needed for full-colour NNLO six-parton amplitudes, using an agent-assisted workflow.",
+  "abstract": "We compute all nonplanar two-loop six-point massless Feynman integrals, completing the set of master integrals required for full-color two-loop six-parton scattering amplitudes. Using the agent-assisted framework CANON, we construct pure integral bases and determine the corresponding alphabet and symbols. Together with the planar families, we obtain a complete basis of hexagon functions with just 57 seed orbits at weight four. We demonstrate numerical evaluation in the physical $2\\to4$ scattering region using CHESS. Our results provide essential building blocks for full-color NNLO QCD predictions for four-jet production at hadron colliders.",
+  "interest": [
+   "Brunello"
+  ]
+ },
+ {
+  "id": "2612.39354",
+  "title": "ALP-meson phenomenology: mixing, decays and scattering amplitudes",
+  "authors": "N. Duarte-González, R. Escribano, P. Sanchez-Puertas",
+  "area": "hep-ph",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Studies how light axion-like particles mix with pi0, eta, eta' and appear in meson decays and scattering, in large-Nc chiral perturbation theory.",
+  "abstract": "Axion-like particles (ALPs) with masses below the GeV scale interact with the lightest pseudoscalar mesons, so their couplings can be probed in $\\eta$ and $\\eta'$ decays and through meson scattering in the early Universe. We study these interactions at leading order in large-$N_c$ chiral perturbation theory, for an ALP with arbitrary mass and arbitrary couplings to the light degrees of freedom of the Standard Model, including linear isospin-breaking effects, which are relevant in some scenarios. We first obtain the kinetic and mass mixing of the ALP with the $\\pi^0$, $\\eta$ and $\\eta'$ mesons. As a byproduct, we also provide the ALP mass at $\\mathcal{O}(F^2/f_a^2)$. Our main result is a comp",
+  "interest": [
+   "Brunello",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.37817",
+  "title": "Enlightening BSM in $W$ boson mass measurements",
+  "authors": "K. Agashe, R. Franceschini, S. Su, et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Shows how a second W-mass analysis in the lepton+MET+photon channel can separate new-physics effects from the W-mass determination in CMS, ATLAS and CDF data.",
+  "abstract": "The high-precision $M_W$ measurements by CMS, ATLAS and CDF collaborations can be harnessed to probe BSM in the ($\\ell+\\mathrm{mET}$) channel. A simultaneous fit of the differential distribution to $M_W$ and BSM parameters leads to degeneracy. In this work, we investigate how to disentangle such BSM physics from $M_W$ determination by performing another $M_W$ analysis in $\\ell+\\mathrm{mET}+\\gamma$ channel. We illustrate the general principle with various models chosen to exemplify the features of the spectra that can be affected by BSM physics. In particular, we focus on models of light new physics produced on-shell at the LHC. In an MSSM set-up, we show how a bias in $M_W$ measurement could",
+  "interest": [
+   "Barducci",
+   "Buttazzo"
+  ]
+ },
+ {
+  "id": "2612.37791",
+  "title": "Integrability Does Not Melt: Conformal Blocks at Finite Temperature and Beyond",
+  "authors": "I. Burić, F. Mangialardi, F. Russo, et al.",
+  "area": "hep-th",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Shows that conformal blocks on thermal and higher-genus manifolds are governed by quantum Hitchin integrable systems, giving a route to compute them.",
+  "abstract": "Conformal field theories in $d$ dimensions can be placed on a large family of conformally flat manifolds, obtained by gluing three-holed spheres along a trivalent graph. The family includes the sphere $S^d$, the thermal manifold $S^1\\times S^{d-1}$ and the genus-two geometry of Benjamin et al. Correlation functions on these manifolds contain the same dynamical data as on the sphere, but their partial wave expansions involve new and considerably more intricate conformal blocks. We show that these blocks are governed by quantum Hitchin integrable systems. More precisely, the Casimir differential equations for $N$-point blocks on a genus-$g$ manifold arise from the Hitchin system on an auxiliar",
+  "interest": [
+   "Vichi",
+   "Fadakar"
+  ]
+ },
+ {
+  "id": "2612.38006",
+  "title": "Massive Graviton Sum Rules in Curved Spacetimes",
+  "authors": "S. Sethi, K. Yan",
+  "area": "hep-th",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Derives sum rules from massive-graviton scattering in flat, dS and AdS space, bounding the mass and couplings of the scalars that must accompany them.",
+  "abstract": "We study tree-level elastic scattering of massive gravitons in Minkowski, de Sitter (dS) and anti-de Sitter (AdS) space. For $d\\geq4$, requiring $O(E^2)$ high-energy growth fixes the cubic graviton coupling ratios to their Einstein values and yields three independent sum rules. In Minkowski and AdS, every gravitationally interacting massive graviton requires scalar exchange. We bound the mass of the lightest such scalar from above and the combined coupling strength of light scalars from below. In dS, assuming scalar stability, we determine the allowed masses of the lightest massive graviton. For $d=4$ we obtain a lower bound significantly stronger than the Higuchi bound. For $d=3,5,6,7$ we d",
+  "interest": [
+   "Vichi",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.37789",
+  "title": "False Vacuum Decay in D Dimensions: Higher Orders in the Thin Wall Expansion",
+  "authors": "M. Nemevšek, N. Plesec, L. Ubaldi",
+  "area": "hep-th",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Computes higher-order thin-wall corrections to false vacuum decay in D dimensions at one loop, using a Mellin-transform treatment of the determinant.",
+  "abstract": "We revisit the instanton approach to computing the false vacuum decay rate for the canonical linearly displaced quartic potential in the thin wall limit in $D$ dimensions. At one loop, we obtain analytic expressions for the fluctuations of generic multipoles at higher orders in the thin wall expansion in any $D$ and compute the renormalized determinant using the Mellin transform, which clearly separates short and long wavelength modes. We recover the previously known infrared contributions from the low multipoles and calculate the dominant and subleading power corrections from the ultraviolet fluctuations resolving the bubble wall with four complete orders in the thin wall expansion. We disc",
+  "interest": [
+   "Fadakar",
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.37839",
+  "title": "Parameterized field regularization for black hole quasinormal modes",
+  "authors": "L. London, M. Minucci, M. Ferrus, et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Introduces a gauge and tetrad choice that removes the horizon and infinity divergences of black hole quasinormal mode functions, helping numerical and analytic work.",
+  "abstract": "The quasinormal modes (QNMs) of perturbed black holes are a key tool in gravitational wave observation and tests of general relativity. However, in standard coordinates and tetrads, the QNM spatial functions diverge at the black hole event horizon and at infinity, thus presenting challenges for numerical and analytic relativity. We introduce parameterized field regularization (PFR), a boundary-condition-driven approach to gauge and tetrad fixing that removes these divergences. Whether this is possible is decided by counting degrees of freedom, which defines strong and weak geometric regularity. For Kerr QNMs, PFR selects the Cauchy-fixing hyperboloidal coordinates. Applied to thirteen black ",
+  "interest": [
+   "Juliano",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.39120",
+  "title": "General cubic curvature corrections to compact stars in gravitational EFTs",
+  "authors": "K. Numajiri, P. Hu, Y. Pang, et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Computes how the eight cubic-curvature operators of gravitational EFT shift the mass of compact stars, and derives indicative bounds on their coefficients.",
+  "abstract": "We investigate general cubic curvature corrections to compact stars within the effective field theory of gravity. Treating the eight independent six-derivative operators perturbatively, we construct static, spherically symmetric stellar solutions and compute corrections to their gravitational masses. To ensure regularity, we introduce a prescription for regularizing and smoothing the stellar equation of state. We find that different curvature operators induce distinct mass corrections, depending on the central pressure and equation of state. By examining perturbative consistency, we obtain indicative constraints on the EFT parameters that can be tighter than existing black-hole-based bounds.",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.37796",
+  "title": "Gamma rays from dark matter annihilation in the triaxial halo of the Milky Way",
+  "authors": "M. Scuderi, S. Manconi, M. Cirelli",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Predicts gamma-ray maps from dark matter annihilation in a triaxial Milky Way halo, showing halo shape is a sizeable uncertainty for indirect searches.",
+  "abstract": "Recent results from Galactic astrometric surveys, such as Gaia, and from hydrodynamical cold dark matter simulations of Milky Way-like galaxies have shown that the Galactic dark matter halo likely deviates from spherical symmetry. Its shape and orientation may constitute an additional significant source of modelling uncertainty for indirect dark matter searches. In this work we explore parametric density profiles with arbitrary triaxial halo shapes and orientations and predict the corresponding gamma-ray flux maps as observed from Earth. We inspect the different triaxial Galactic dark matter halo configurations by means of pixel-wise morphological difference estimators. This allows to quanti",
+  "interest": [
+   "Panci",
+   "Gaggero",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.39174",
+  "title": "PTABlox: joint Bayesian inference of pulsar timing and noise parameters using a delayed acceptance architecture",
+  "authors": "G. M. Shaifullah",
+  "area": "astro-ph.IM",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Presents a Bayesian sampler that fits pulsar timing and noise parameters jointly with the full Tempo2 model, made cheaper by delayed acceptance.",
+  "abstract": "Context. Slow variations in pulse arrival times can arise from spin evolution or time-correlated noise. Fitting both jointly propagates noise uncertainty into the timing estimates, but recalculating the residuals for a non-linear timing model is costly. Aims. PTABlox is designed to obtain robust joint estimates of pulsar timing and noise parameters using the full Tempo2 timing model. Methods. During warm-up, PTABlox learns how parameters vary together and uses that information to propose joint changes. For selected timing blocks, a preliminary test combines a quadratic approximation to the log-likelihood change with the prior to decide whether to recalculate the Tempo2 residuals. A second te",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.38669",
+  "title": "Projected Sensitivities to New Physics in RELICS with Electronic Recoils",
+  "authors": "Y. Yue, H. Dai, C. Cai, et al. (RELICS Collaboration)",
+  "area": "hep-ex",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Projects RELICS liquid-xenon sensitivity to neutrino magnetic moment, millicharged particles, ALPs and dark photons using electronic recoils at a reactor.",
+  "abstract": "We investigate the projected sensitivity of the REactor neutrino LIquid xenon Coherent Scattering experiment (RELICS) to physics beyond the Standard Model through electronic recoils. The intense reactor antineutrino and photon fluxes enable searches for neutrino magnetic moment, millicharged particles, axion-like particles (ALPs), and dark photons. We model the relevant signal spectra and backgrounds and incorporate detector efficiency and energy resolution into a binned profile-likelihood analysis. For a nominal exposure of about 5 kg$\\cdot$yr, the projected median sensitivity of 90% confidence-level upper limit on neutrino magnetic moment is $5.6\\times10^{-11}\\,\\mu_\\mathrm{B}$, while the s",
+  "interest": [
+   "Panci",
+   "Di Lecce"
+  ]
+ },
+ {
+  "id": "2612.38812",
+  "title": "Precision measurement of the triple-product asymmetries in the decay $B_s^0 \\rightarrow \\phi \\phi$",
+  "authors": "LHCb Collaboration",
+  "area": "hep-ex",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Measures triple-product asymmetries in Bs→φφ with 2024 data, consistent with negligible CP violation and twice as precise as before.",
+  "abstract": "Using a dataset corresponding to an integrated luminosity of $4.4\\,\\textrm{fb}^{-1}$, collected in proton-proton collisions during 2024 with the upgraded LHCb detector, the triple-product asymmetries in the decay $B_s^0 \\rightarrow \\phi \\phi$ are measured to be $A_U = 0.0056 \\pm 0.0054\\,\\mathrm{(stat)} \\pm 0.0024\\,\\mathrm{(syst)}$, $A_V = 0.0038 \\pm 0.0054\\,\\mathrm{(stat)} \\pm 0.0024\\,\\mathrm{(syst)}$. These results are consistent with the Standard Model expectation of negligible CP violation in this decay and improve the precision by a factor of two with respect to previous measurements.",
+  "interest": [
+   "Korajac",
+   "Buttazzo"
+  ]
+ },
+ {
+  "id": "2612.39677",
+  "title": "Supermassive Black Hole--Fuzzy Dark Matter Soliton Binary System",
+  "authors": "K. Wang",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-24",
+  "digest": "2026-12-24",
+  "gist": "Simulates a supermassive black hole orbiting a fuzzy dark matter soliton, tracking the orbit and the soliton response.",
+  "abstract": "Fuzzy dark matter (FDM) solitons, as the only stable solution of the Schr\\\"odinger-Poisson (SP) equations, are a kind of diffuse and extended astrophysical object. By incorporating the evolution of supermassive black hole (SMBH) into the SP system, this SP system extension can be used to study the SMBH--FDM soliton binary system. In this paper, we simulate the evolution of an equal-mass SMBH--FDM soliton binary system using a pseudospectral algorithm within a modified $\\mathtt{PyUltraLight}$. We find that both SMBH and FDM soliton peak well follow the Keplerian orbit when SMBH merely grazes the soliton, while SMBH can ``peel the onion\" of the FDM soliton and eventually disrupt the soliton wh",
+  "interest": [
+   "Marino",
+   "Gaggero",
+   "Zantedeschi"
+  ]
  }
 ]
