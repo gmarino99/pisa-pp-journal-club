@@ -4327,5 +4327,196 @@
    "Gaggero",
    "Zantedeschi"
   ]
+ },
+ {
+  "id": "2612.40298",
+  "title": "Long-lived particles from Higgs decays at multi-TeV muon colliders",
+  "authors": "Y. Lu, Y. Mao, K. Wang",
+  "area": "hep-ph",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Sensitivity study for neutral long-lived particles from Higgs and heavy-scalar decays at 3 and 10 TeV muon colliders, with idealised backgrounds and efficiencies. Shows the reach in Higgs exotic branching ratio.",
+  "abstract": "We investigate the sensitivity of future muon colliders to neutral long-lived particles (LLPs) $X$ pair-produced in the decays of the 125 GeV Higgs boson $h$ and a heavier scalar $H$. Within a Higgs--singlet mixing framework, we consider the production of both scalars via $WW$ fusion at $\\sqrt{s}=3$ and 10 TeV with integrated luminosities of 1 and 10 $\\mathrm{ab}^{-1}$, respectively. We estimate the geometric sensitivity by requiring three expected LLP decays within the fiducial tracking volume, assuming zero background, a unit visible branching fraction, and unit reconstruction and selection efficiencies. For $m_X=10$ GeV, the best sensitivity to BR$(h\\to XX)$ is achieved at proper decay le",
+  "interest": [
+   "Barducci",
+   "Buttazzo",
+   "Chaudhary"
+  ]
+ },
+ {
+  "id": "2612.40839",
+  "title": "Multi-Higgs Probes of the Two-Real-Singlet Model at a Muon Collider",
+  "authors": "S. El Handi et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Studies multi-Higgs final states from a heavy scalar in the two-real-singlet model at a 3 TeV muon collider, after applying current theory and collider constraints.",
+  "abstract": "We investigate the Two-Real-Singlet Model (TRSM), an extension of the Standard Model (SM) by two real singlets with a spontaneously broken $\\mathbb{Z}_2\\otimes\\mathbb{Z}_2^{\\prime}$ symmetry, in which three CP-even scalars $h_{1,2,3}$ mix and can decay into one another through symmetric, asymmetric and cascade channels. We study the production of the heaviest state in $W^+W^-$ fusion at a $\\sqrt{s}=3$ \\tev muon collider (MuC), $\\mu^+\\mu^-\\to \\nu_\\mu\\bar{\\nu}_\\mu h_3$, followed by $h_3 \\to h_1h_1, h_1h_2$ and $h_2h_2$, with $h_1$ identified with the observed Higgs boson. The parameter space is scanned thoroughly with \\texttt{ScannerS} subject to theoretical requirements and the latest collide",
+  "interest": [
+   "Chaudhary",
+   "Barducci"
+  ]
+ },
+ {
+  "id": "2612.41150",
+  "title": "Chemical or Mechanical: Cosmological Collider Trispectrum from a Hidden Resonance",
+  "authors": "Y. Ma, Y. Wang, X. Zhang",
+  "area": "hep-ph",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Computes the cosmological-collider trispectrum when the inflaton gives a chemical potential to a heavy complex scalar. Finds an unsuppressed oscillating signal from a hidden resonance.",
+  "abstract": "We study the primordial trispectrum in a model where the rolling inflaton generates a so-called chemical potential for a heavy complex scalar. In the presence of a linear $U(1)$-breaking interaction, a field redefinition reveals a hidden resonance underlying the production of heavy particles. When the chemical potential $\\lambda$ exceeds the mass parameter $\\mu$ of the heavy scalar, the leading local signal in the collapsed limit oscillates at frequency $\\lambda-\\mu$ without exponential suppression. The nonlocal signal, however, remains suppressed by $e^{-\\pi\\mu}$. We also find an unsuppressed oscillation at the same frequency in the external single-soft limit. In both limits, summing all tr",
+  "interest": [
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.40034",
+  "title": "Exothermic inelastic scattering in two-fermion Higgs-portal dark matter",
+  "authors": "P. Ghorbani",
+  "area": "hep-ph",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Proposes inelastic exothermic scattering of two-component Higgs-portal dark matter as an explanation of the 248 keV recoil excess seen by LZ, while keeping the relic density and photon limits.",
+  "abstract": "We investigate exothermic inelastic scattering off xenon nuclei in a model of two-component fermionic dark matter. The two nearly degenerate Majorana fermions, $\\chi_1$ and $\\chi_2$, couple through an off-diagonal Yukawa interaction to a real scalar singlet that mixes with the Standard Model Higgs boson. We find that this mechanism offers a viable interpretation of the excess associated with the $248\\,\\mathrm{keV}$ recoil candidate reported by LUX-ZEPLIN (LZ). For the parameters in our scan that reproduce the observed relic abundance, $\\chi_2$ accounts for nearly half of the dark matter today. Despite this sizable population, the predicted photon flux from $\\chi_2\\to\\chi_1\\gamma\\gamma$ remai",
+  "interest": [
+   "Di Lecce",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.40679",
+  "title": "A search for oscillating parity non-conservation",
+  "authors": "D. Antypas et al.",
+  "area": "hep-ph",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Searches for time oscillations of atomic parity violation in ytterbium data, probing cosmic fields that modulate the weak interaction. No signal; sets limits over a range of ultralight frequencies.",
+  "abstract": "We report on a search for temporal oscillations of atomic parity non-conservation (PNC) using previous measurements in four spin-zero ytterbium isotopes. Such oscillations may arise if a cosmic field modulates the electron--nucleon weak interaction, or if atomic electrons interact with pseudoscalar or pseudovector cosmic fields. No statistically significant signal is observed for frequencies from $5.62\\times10^{-7}$ to $2.5\\times10^{-4}$\\,Hz. We exclude, at the 95\\% confidence level, fractional oscillations of the neutral-current interaction strength with amplitudes above 2.3\\% at low frequencies and 3.3\\% at the upper end of the range. We derive corresponding limits on oscillating proton an",
+  "interest": [
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.41363",
+  "title": "Naturalness and the hierarchy problems",
+  "authors": "G. Dvali, M. Shaposhnikov",
+  "area": "hep-th",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Revisits what naturalness means for the very different scales of nature (vacuum energy, QCD, Fermi, Planck) and discusses the hierarchy problems in this light.",
+  "abstract": "Nature contains several seemingly independent mass scales that are fixed via different types of experiments and interactions. The smallest of them is associated with the accelerated expansion of the Universe, which can be explained by the vacuum energy $(\\epsilon_V)^{1/4}\\sim 2.26\\times 10^{-3}$ eV. The next one is the QCD confinement scale, which establishes the typical size of hadrons, $\\Lambda_{QCD} \\sim 100$ MeV. The Fermi scale is related to the mass of the weak intermediate vector bosons, $M_W \\sim 100$ GeV. The largest scale is associated with the strength of the gravitational interactions given by the Planck mass $M_P\\sim 10^{19}$ GeV. Is it \"natural\" to have so many hierarchical mas",
+  "interest": [
+   "Strumia",
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.41357",
+  "title": "The self-consistent rho: vector meson scattering at large $N$",
+  "authors": "J. Albert et al.",
+  "area": "hep-th",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Extends the large-N QCD bootstrap to rho-meson scattering. Crossing, unitarity and Regge bounds give two-sided bounds on the rho couplings.",
+  "abstract": "We extend the bootstrap program for large $N$ QCD to the scattering of rho mesons, particles of spin one and the lightest mesons above the Goldstone-boson pions. In contrast with pion scattering, mesons of all quantum numbers appear as intermediate states. Moreover, the exchanges of the rho and of the pion violate, by themselves, the Regge behavior required of the full amplitude, which forces heavier states to appear. From crossing symmetry, unitarity and the Regge bound, we derive bounds on the cubic couplings of the rho to itself and to the pion. The rho must exchange itself: its magnetic coupling is bounded from below as well as from above. The solution with the largest magnetic coupling ",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.41164",
+  "title": "Local Conservative Dynamics of Binary Systems at Sixth Post-Newtonian Order",
+  "authors": "Y. Fang et al.",
+  "area": "gr-qc",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Derives the local conservative two-body Hamiltonian at sixth post-Newtonian order for arbitrary mass ratio. Scattering and bound-orbit results agree, which checks the high-order G terms.",
+  "abstract": "We derive the local conservative Hamiltonian at sixth post-Newtonian order for two nonspinning point masses on general orbits and at arbitrary mass ratio. At this order the binding energy and periastron advance depend on interactions at sixth and seventh order in Newton's constant $G$, beyond the reach of a fifth-order scattering calculation. With a common prescription for subtracting the gravitational tail, scattering and bound motion agree on the $G^5$ term quadratic in the symmetric mass ratio. The eccentricity dependence of the radial action separates the $G^6$ interaction from the $G^7$ potential. The same velocity-dependent coefficient can be isolated near a circular orbit by combining",
+  "interest": [
+   "Brunello",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.40585",
+  "title": "On the impact of near-horizon vs. environmental effects on grey-body factors and Hawking radiation of black holes",
+  "authors": "T. D. Pappas",
+  "area": "gr-qc",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Shows that near-horizon modifications of the black-hole potential change grey-body factors and Hawking spectra at low frequency, while far-zone environmental effects barely matter.",
+  "abstract": "In this contribution, based on our previous work (JCAP 02 (2026) 038), we investigate how localized deformations of the effective potential barrier of black holes, modeling either near-horizon modifications or far-zone environmental effects, influence their grey-body factors and Hawking radiation. We show that near-horizon effects can substantially modify the grey-body factors and the Hawking spectrum, particularly in the low-frequency regime. In contrast, far-zone deformations have a negligible impact unless their amplitude is comparable with the height of the primary black-hole barrier, corresponding to unrealistically large environmental effects. Our results highlight the different sensit",
+  "interest": [
+   "Trincherini",
+   "Juliano"
+  ]
+ },
+ {
+  "id": "2612.41266",
+  "title": "Galaxy-Cluster Cool Cores as Calorimeters of Evaporating Primordial Black Holes",
+  "authors": "R. Santra, S. Mitra",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Uses heating of cool-core galaxy clusters by electrons and positrons from evaporating primordial black holes to bound the PBH dark-matter fraction, with X-ray cooling data.",
+  "abstract": "Primordial black holes (PBHs) can release electrons and positrons through Hawking evaporation. In cool-core galaxy clusters, part of the lepton kinetic energy is transferred to the hot gas by Coulomb collisions. We examine how much of this heating is allowed by the observed X-ray cooling luminosity. We calculate the complete final-state lepton emission with BlackHawk and Hazma, use shell-dependent cooling emissivities from ACCEPT, and model PBH injection with dark-matter rather than total-mass profiles. Lepton escape is estimated using a local diffusion timescale. For 22 systems, assuming Navarro-Frenk-White dark-matter profiles, a 2 kpc aperture and transport boundary, and energy-independen",
+  "interest": [
+   "Gaggero",
+   "Zantedeschi",
+   "Panci",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.40664",
+  "title": "Scalar-Induced Gravitational Waves from the Reheating of Multimodal, Spinning Primordial Black Holes",
+  "authors": "Y. Ouchhaine et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Computes the induced gravitational-wave background when a multimodal population of spinning primordial black holes dominates and then evaporates. Extends earlier single-mass, non-rotating results.",
+  "abstract": "Primordial black holes (PBHs), formed from gravitational collapse of large density perturbations, can arise through several mechanisms during the postinflationary expansion, so that a realistic population combines a multimodal mass function with a broad, merger-driven spin distribution. We study the scalar-induced gravitational-wave (SIGW) background produced when such a population comes to dominate the energy density of the early universe and reheats it through evaporation, resonantly amplifying the induced spectrum through the poltergeist mechanism. Within a Friedmann-Boltzmann framework, we extend existing single-channel, nonrotating calculations in three directions: a multimodal mixture ",
+  "interest": [
+   "Zantedeschi",
+   "Ferraz"
+  ]
+ },
+ {
+  "id": "2612.41336",
+  "title": "Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+  "authors": "IceCube Collaboration",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "Preliminary IceCube measurement of the astrophysical neutrino flavour ratio from 13 years of cascades, tagging tau neutrinos via double-cascade events with boosted decision trees.",
+  "abstract": "IceCube, the world's largest neutrino observatory, has been continuously collecting data since its completion in 2011. We present preliminary results on the diffuse astrophysical neutrino flavor composition using 13 years of IceCube double cascade data, combined with 8.2 years of through-going tracks and 10.5 years of single cascades. The analysis aims to tag tau neutrino ($\\nu_\\tau$) charged-current interactions by exploiting the characteristic double-cascade topology arising from tau production and decay in cascade events. By applying optimized quality cuts and Boosted Decision Trees, the muon- and electron-neutrino backgrounds of atmospheric and astrophysical origin in the pre-filtered co",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.40576",
+  "title": "The gamma-ray source catalog from ten years of DAMPE observations",
+  "authors": "DAMPE Collaboration",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "DAMPE's ten-year gamma-ray catalogue from 2 to 814 GeV lists 421 sources, mostly active galactic nuclei and pulsars. Only 14 are unassociated.",
+  "abstract": "We present a catalog of gamma-ray sources in the 2 GeV-814 GeV range obtained with the DArk Matter Particle Explorer (DAMPE) from ten years of observation between January 2016 and January 2026, corresponding to 2803 days of effective exposure. The catalog is the union of two analyses of the same data, a blind search driven by the local significance and an analysis seeded by the fourth Fermi-LAT catalog (4FGL-DR4). Of the 421 sources detected above a test statistic of 25, active galactic nuclei dominate the sample (312 sources, 74%), followed by pulsars (70, 17%) and supernova remnants or pulsar wind nebulae (16); only 14 sources remain unassociated. Seventeen of the pulsars are confirmed ind",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.40369",
+  "title": "First observation of an H-dibaryon state between the $\\Lambda\\Lambda$ and $\\Xi^- p$ thresholds",
+  "authors": "W. S. Jung et al.",
+  "area": "nucl-ex",
+  "announced": "2026-12-25",
+  "digest": "2026-12-25",
+  "gist": "First observation of an H-dibaryon candidate (six quarks) in kaon-induced reactions on carbon, seen as a Lambda-Lambda invariant-mass peak below the Xi-p threshold.",
+  "abstract": "Understanding how quantum chromodynamics organizes multiquark systems, particularly those containing six quarks, remains a central challenge in hadron physics. The H-dibaryon, a hypothetical flavor-singlet state composed of two up, two down, and two strange quarks, remains experimentally unconfirmed. At high energies, numerous reaction channels can produce multiple strangeness and baryon combinations, making it challenging to identify a signal unique to the H-dibaryon. To address this, we employ kaon-induced reactions on carbon nuclei at 1.8 GeV$/c$, which selectively yield a single $S=-2$ system in the final state, allowing a clean measurement of the $\\Lambda\\Lambda$ invariant-mass spectrum",
+  "interest": []
  }
 ]
