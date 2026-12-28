@@ -1,0 +1,191 @@
+{
+ "paper": "2612.37732",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Strong first-order transitions and LISA",
+   "text": [
+    "A first-order phase transition proceeds by bubble nucleation at rate per volume $\\Gamma\\sim T^4e^{-S_3/T}$. Strong and slow transitions can produce a stochastic gravitational-wave background within reach of LISA."
+   ],
+   "math": [
+    "\\Gamma(T)\\simeq T^4\\left(\\frac{S_3}{2\\pi T}\\right)^{3/2}e^{-S_3/T}"
+   ],
+   "figure": {
+    "type": "potential",
+    "barrierLabel": "barrier",
+    "tunnelLabel": "bubble nucleation"
+   }
+  },
+  {
+   "title": "What 'natural' means here",
+   "text": [
+    "Wilson's naturalness criterion: an observable should not depend too sensitively on the fundamental parameters. A standard way to quantify it is a sensitivity (Barbieri-Giudice-like) measure:"
+   ],
+   "math": [
+    "\\Delta_{p}=\\left|\\frac{\\partial\\ln \\mathcal{O}}{\\partial\\ln p}\\right|"
+   ],
+   "bullets": [
+    "The paper applies a modified version of Wilson's criterion to the Abelian Higgs model"
+   ]
+  },
+  {
+   "title": "Strength costs naturalness",
+   "text": [
+    "Naturalness is progressively lost as the transition becomes strong enough to be observed by LISA."
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: loss of naturalness (rising sensitivity) as the transition gets stronger. Not the paper's curve.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     0,
+     10
+    ],
+    "xlabel": "transition strength (arbitrary)",
+    "ylabel": "fine-tuning (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        0.3
+       ],
+       [
+        0.5,
+        0.3225
+       ],
+       [
+        1.0,
+        0.39
+       ],
+       [
+        1.5,
+        0.5025
+       ],
+       [
+        2.0,
+        0.66
+       ],
+       [
+        2.5,
+        0.8625
+       ],
+       [
+        3.0,
+        1.11
+       ],
+       [
+        3.5,
+        1.4025
+       ],
+       [
+        4.0,
+        1.74
+       ],
+       [
+        4.5,
+        2.1225
+       ],
+       [
+        5.0,
+        2.55
+       ],
+       [
+        5.5,
+        3.0225
+       ],
+       [
+        6.0,
+        3.54
+       ],
+       [
+        6.5,
+        4.1025
+       ],
+       [
+        7.0,
+        4.71
+       ],
+       [
+        7.5,
+        5.3625
+       ],
+       [
+        8.0,
+        6.06
+       ],
+       [
+        8.5,
+        6.8025
+       ],
+       [
+        9.0,
+        7.59
+       ],
+       [
+        9.5,
+        8.4225
+       ],
+       [
+        10.0,
+        9.3
+       ]
+      ],
+      "label": "sensitivity",
+      "labelAt": 2,
+      "labelY": 4
+     },
+     {
+      "points": [
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        10
+       ]
+      ],
+      "label": "LISA reach",
+      "labelAt": 6.1,
+      "labelY": 9,
+      "dashed": true
+     }
+    ]
+   }
+  },
+  {
+   "title": "A silver lining",
+   "text": [
+    "The same large sensitivity to parameters implies that a detection would determine a combination of them with high precision."
+   ],
+   "figure": {
+    "type": "flow",
+    "uvLabel": "model parameters",
+    "irLabel": "GW signal",
+    "note": "Schematic: a large sensitivity works both ways: GW signal $\\leftrightarrow$ parameter combination."
+   }
+  },
+  {
+   "title": "Technical results",
+   "bullets": [
+    "Effective theory for strong transitions",
+    "Gauge-invariant effective potential derived within it",
+    "Nucleation rate computed at next-to-next-to-leading order",
+    "Model: the Abelian Higgs model"
+   ]
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Is Wilson's criterion the right notion of naturalness for a cosmological observable?",
+    "How general is the result beyond the Abelian Higgs model?",
+    "If LISA saw a signal, which combination of parameters would be fixed?",
+    "How do uncertainties in the nucleation rate propagate to the GW prediction?"
+   ]
+  }
+ ]
+}

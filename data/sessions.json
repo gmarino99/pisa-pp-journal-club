@@ -1,84 +1,96 @@
 [
-  {
-    "date": "2026-11-24",
-    "talks": [
-      {
-        "speaker": "Giulio Marino",
-        "title": "Learning from one-point correlators: new observables at LEP",
-        "minutes": 20,
-        "slides": "data/talks/2026-11-24-marino-correlators.html"
-      }
-    ],
-    "papers": [
-      "2611.22092",
-      "2611.23368",
-      "2611.23385",
-      "2611.23370",
-      "2611.23580"
-    ],
-    "notes": "Two 15-minute talks, then a quick run through the papers and the draw for next week.",
-    "room": "Room 230",
-    "time": "14:30"
-  },
-  {
-    "date": "2026-12-01",
-    "talks": [
-      {
-        "speaker": "Mateusz Duch",
-        "title": "Cosmological vacuum selection in dynamical symmetry breaking at zero vacuum energy",
-        "minutes": 15
-      }
-    ],
-    "papers": [
-      "2611.31587",
-      "2611.30113",
-      "2611.31388",
-      "2611.33295",
-      "2611.30487"
-    ],
-    "notes": "",
-    "room": "Room 230"
-  },
-  {
-    "date": "2026-12-08",
-    "talks": [],
-    "papers": [
-      "2612.04481",
-      "2612.07949",
-      "2612.02565",
-      "2612.02563",
-      "2612.06394"
-    ],
-    "notes": ""
-  },
-  {
-    "date": "2026-12-15",
-    "talks": [],
-    "papers": [
-      "2612.11444",
-      "2612.13695",
-      "2612.18437",
-      "2612.13677",
-      "2612.13626"
-    ],
-    "notes": ""
-  },
-  {
-    "date": "2026-12-22",
-    "talks": [],
-    "papers": [
-      "2612.25277",
-      "2612.19331",
-      "2612.31329",
-      "2612.29529",
-      "2612.22067"
-    ],
-    "notes": ""
-  },
-  {
-    "date": "2026-12-29",
-    "talks": [],
-    "papers": [],
-    "notes": ""
-  }
+ {
+  "date": "2026-11-24",
+  "talks": [
+   {
+    "speaker": "Giulio Marino",
+    "title": "Learning from one-point correlators: new observables at LEP",
+    "minutes": 20,
+    "slides": "data/talks/2026-11-24-marino-correlators.html"
+   }
+  ],
+  "papers": [
+   "2611.22092",
+   "2611.23368",
+   "2611.23385",
+   "2611.23370",
+   "2611.23580"
+  ],
+  "notes": "Two 15-minute talks, then a quick run through the papers and the draw for next week.",
+  "room": "Room 230",
+  "time": "14:30"
+ },
+ {
+  "date": "2026-12-01",
+  "talks": [
+   {
+    "speaker": "Mateusz Duch",
+    "title": "Cosmological vacuum selection in dynamical symmetry breaking at zero vacuum energy",
+    "minutes": 15
+   }
+  ],
+  "papers": [
+   "2611.31587",
+   "2611.30113",
+   "2611.31388",
+   "2611.33295",
+   "2611.30487"
+  ],
+  "notes": "",
+  "room": "Room 230"
+ },
+ {
+  "date": "2026-12-08",
+  "talks": [],
+  "papers": [
+   "2612.04481",
+   "2612.07949",
+   "2612.02565",
+   "2612.02563",
+   "2612.06394"
+  ],
+  "notes": ""
+ },
+ {
+  "date": "2026-12-15",
+  "talks": [],
+  "papers": [
+   "2612.11444",
+   "2612.13695",
+   "2612.18437",
+   "2612.13677",
+   "2612.13626"
+  ],
+  "notes": ""
+ },
+ {
+  "date": "2026-12-22",
+  "talks": [],
+  "papers": [
+   "2612.25277",
+   "2612.19331",
+   "2612.31329",
+   "2612.29529",
+   "2612.22067"
+  ],
+  "notes": ""
+ },
+ {
+  "date": "2026-12-29",
+  "talks": [],
+  "papers": [
+   "2612.35626",
+   "2612.37732",
+   "2612.41363",
+   "2612.37658",
+   "2612.40298"
+  ],
+  "notes": ""
+ },
+ {
+  "date": "2027-01-05",
+  "talks": [],
+  "papers": [],
+  "notes": ""
+ }
 ]

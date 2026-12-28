@@ -1,0 +1,219 @@
+{
+ "paper": "2612.35626",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Energy correlators and hadronization",
+   "text": [
+    "The energy-energy correlator (EEC) weights pairs of particles in an event by their energies and bins them in angle. In the back-to-back limit it is controlled by soft radiation and by nonperturbative QCD."
+   ],
+   "math": [
+    "\\mathrm{EEC}(\\chi)=\\sum_{i,j}\\int d\\sigma\\,\\frac{E_iE_j}{Q^2}\\,\\delta(\\cos\\chi-\\cos\\theta_{ij})"
+   ],
+   "figure": {
+    "type": "events",
+    "caption": "Schematic: a perturbative jet-like event versus a more isotropic one.",
+    "panels": [
+     {
+      "label": "back-to-back jets",
+      "mode": "jets"
+     },
+     {
+      "label": "isotropic",
+      "mode": "isotropic"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The new observables: $\\mathrm{EEC}_n$",
+   "text": [
+    "The authors augment the back-to-back EEC, $\\mathrm{EEC}_0(z)$, with $n$ additional energy measurements at fixed angular variables $\\zeta_a$."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Schematic: the back-to-back EEC plus extra energy measurements.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "back-to-back\nEEC$_0(z)$",
+      "x": 18,
+      "y": 50,
+      "step": 0,
+      "accent": true
+     },
+     {
+      "id": "b",
+      "label": "+ $n$ energy\nmeasurements at $\\zeta_a$",
+      "x": 50,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "EEC$_n(z,\\{\\zeta_a\\})$",
+      "x": 85,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Factorization",
+   "text": [
+    "$\\mathrm{EEC}_n$ obeys a $\\mathrm{SCET}_{\\rm II}$ factorization similar to the standard back-to-back EEC, with a generalized soft function that contains the additional measurements at $\\zeta_a$. Schematically:"
+   ],
+   "math": [
+    "\\mathrm{EEC}_n\\sim H\\otimes J\\otimes J\\otimes S_n(\\zeta_1,\\ldots,\\zeta_n)"
+   ],
+   "bullets": [
+    "The nonperturbative part of the soft function is described by universal matrix elements $\\Omega_n(\\zeta_1,\\ldots,\\zeta_n)$"
+   ]
+  },
+  {
+   "title": "Extracting the matrix elements",
+   "text": [
+    "Exploiting the $z$ dependence of the ratio $\\mathrm{EEC}_n/\\mathrm{EEC}_0$ enables the extraction of $\\Omega_n$. The idea is that the perturbative parts cancel in the ratio, leaving the nonperturbative shape."
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic: ratio of $\\mathrm{EEC}_n$ to $\\mathrm{EEC}_0$ versus $z$. Not the paper's curve.",
+    "xrange": [
+     0,
+     10
+    ],
+    "yrange": [
+     0,
+     2
+    ],
+    "xlabel": "z (arbitrary)",
+    "ylabel": "EEC$_n$/EEC$_0$ (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0.0,
+        0.4
+       ],
+       [
+        0.5,
+        0.4703
+       ],
+       [
+        1.0,
+        0.5414
+       ],
+       [
+        1.5,
+        0.6131
+       ],
+       [
+        2.0,
+        0.6856
+       ],
+       [
+        2.5,
+        0.7588
+       ],
+       [
+        3.0,
+        0.8326
+       ],
+       [
+        3.5,
+        0.9071
+       ],
+       [
+        4.0,
+        0.9824
+       ],
+       [
+        4.5,
+        1.0583
+       ],
+       [
+        5.0,
+        1.135
+       ],
+       [
+        5.5,
+        1.2123
+       ],
+       [
+        6.0,
+        1.2904
+       ],
+       [
+        6.5,
+        1.3691
+       ],
+       [
+        7.0,
+        1.4486
+       ],
+       [
+        7.5,
+        1.5288
+       ],
+       [
+        8.0,
+        1.6096
+       ],
+       [
+        8.5,
+        1.6911
+       ],
+       [
+        9.0,
+        1.7734
+       ],
+       [
+        9.5,
+        1.8563
+       ],
+       [
+        10.0,
+        1.94
+       ]
+      ],
+      "label": "ratio",
+      "labelAt": 6,
+      "labelY": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "title": "Test on event generators",
+   "text": [
+    "The authors extract $\\Omega_1$ and $\\Omega_2$ from Pythia and Herwig parton-shower simulations and check their predicted boost-symmetry properties."
+   ],
+   "bullets": [
+    "Two generators with different hadronization models: a direct comparison of the matrix elements",
+    "Measuring $\\Omega_n$ would test the field-theory structure of hadronization and constrain event-generator models",
+    "The matrix elements give a basis to predict many collider observables"
+   ]
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How universal are the $\\Omega_n$ across processes (e+e-, DIS, hadron colliders)?",
+    "What angular resolution and statistics are needed to measure the extra energy insertions?",
+    "How would such matrix elements feed into tuning of Pythia/Herwig hadronization?",
+    "Could it connect to the one-point and multi-point correlators studied at LEP?"
+   ]
+  }
+ ]
+}

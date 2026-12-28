@@ -1,0 +1,189 @@
+{
+ "paper": "2612.40298",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Why long-lived particles at a muon collider?",
+   "text": [
+    "Light neutral particles $X$ with a small coupling to the Standard Model can have a macroscopic proper decay length $c\\tau$. The probability to decay inside a detector of size $L$ is:"
+   ],
+   "math": [
+    "P_{\\rm decay}=e^{-L_1/(\\beta\\gamma c\\tau)}-e^{-L_2/(\\beta\\gamma c\\tau)}"
+   ],
+   "figure": {
+    "type": "events",
+    "caption": "Schematic: prompt decay versus a displaced decay.",
+    "panels": [
+     {
+      "label": "prompt",
+      "mode": "jets"
+     },
+     {
+      "label": "displaced",
+      "mode": "isotropic"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The model: Higgs-singlet mixing",
+   "text": [
+    "In a Higgs-singlet mixing framework, $h$ (125 GeV) and a heavier scalar $H$ both can decay to a pair of LLPs $X$. Both are produced via $WW$ fusion at a muon collider."
+   ],
+   "math": [
+    "\\mu^+\\mu^-\\to\\bar\\nu\\nu\\,(h,H)\\to\\bar\\nu\\nu\\,XX"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Production and decay chain.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "$\\mu^+\\mu^-$",
+      "x": 10,
+      "y": 50,
+      "step": 0
+     },
+     {
+      "id": "b",
+      "label": "$WW$ fusion",
+      "x": 35,
+      "y": 50,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "$h$ / $H$",
+      "x": 60,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     },
+     {
+      "id": "d",
+      "label": "$X X$\n(long-lived)",
+      "x": 88,
+      "y": 50,
+      "step": 3,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     },
+     {
+      "from": "c",
+      "to": "d"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Set-up of the sensitivity estimate",
+   "bullets": [
+    "$\\sqrt s=3$ TeV with 1 ab$^{-1}$ and $\\sqrt s=10$ TeV with 10 ab$^{-1}$",
+    "Geometric sensitivity: three expected LLP decays inside the fiducial tracking volume",
+    "Idealised: zero background, unit visible branching fraction, unit reconstruction and selection efficiency"
+   ]
+  },
+  {
+   "title": "Reach for the 125 GeV Higgs",
+   "text": [
+    "For $m_X=10$ GeV, the best sensitivity to ${\\rm BR}(h\\to XX)$ is at proper decay lengths around 3 cm: about $4.1\\times10^{-6}$ at 3 TeV and $3.0\\times10^{-7}$ at 10 TeV."
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic shape of a geometric LLP reach versus $c\\tau$: weak for very short and very long lifetimes. Not the paper's curve.",
+    "xrange": [
+     0.001,
+     1000
+    ],
+    "yrange": [
+     1,
+     1000
+    ],
+    "xlog": true,
+    "ylog": true,
+    "xlabel": "proper decay length (arbitrary)",
+    "ylabel": "BR limit (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0.001,
+        800
+       ],
+       [
+        0.01,
+        60
+       ],
+       [
+        0.1,
+        6
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        10,
+        6
+       ],
+       [
+        100,
+        60
+       ],
+       [
+        1000,
+        600
+       ]
+      ],
+      "label": "reach",
+      "labelAt": 0.01,
+      "labelY": 300,
+      "fill": "above"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Reach for the heavy scalar",
+   "text": [
+    "For $H$ the sensitivity is expressed as $R_{HXX}=\\sin^2\\alpha\\,{\\rm BR}(H\\to XX)$. At 10 TeV the minimum values are about $5.1\\times10^{-6}$ for $(m_H,m_X)=(5,1.6)$ TeV and $2.8\\times10^{-5}$ for $(7,2.6)$ TeV."
+   ],
+   "figure": {
+    "type": "spectrum",
+    "caption": "Schematic: scalar resonances $h$ and $H$ in the $XX$ system.",
+    "xrange": [
+     0,
+     10
+    ],
+    "xlabel": "mass (arbitrary)",
+    "fixed": {
+     "x": 2,
+     "label": "$h$"
+    },
+    "moving": {
+     "from": 9,
+     "to": 5,
+     "label": "$H$"
+    }
+   }
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How realistic is the zero-background assumption with beam-induced backgrounds?",
+    "What detector geometry and timing are needed to reach these decay lengths?",
+    "How does the reach compare with HL-LHC and FCC-ee for the same model?",
+    "Which other benchmark models would benefit from the muon-collider environment?"
+   ]
+  }
+ ]
+}

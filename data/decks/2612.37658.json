@@ -1,0 +1,165 @@
+{
+ "paper": "2612.37658",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Dark matter spikes around black holes",
+   "text": [
+    "A black hole can grow a dense dark-matter (DM) 'spike'. In a binary, the companion moves through it and feels dynamical friction, which can imprint environmental signatures on the gravitational-wave (GW) signal."
+   ],
+   "math": [
+    "\\vec F_{\\rm DF}=-4\\pi G^2m_2^2\\,\\rho\\,\\ln\\Lambda\\,\\frac{\\vec v}{v^3}\\quad\\text{(Chandrasekhar, standard form)}"
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Schematic setup.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "black hole $m_1$\n+ DM spike",
+      "x": 20,
+      "y": 50,
+      "step": 0,
+      "accent": true
+     },
+     {
+      "id": "b",
+      "label": "companion $m_2$",
+      "x": 55,
+      "y": 22,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "dynamical friction\nand energy injection",
+      "x": 55,
+      "y": 78,
+      "step": 2
+     },
+     {
+      "id": "d",
+      "label": "GW phase\nshift?",
+      "x": 90,
+      "y": 50,
+      "step": 3,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b"
+     },
+     {
+      "from": "b",
+      "to": "c"
+     },
+     {
+      "from": "c",
+      "to": "a",
+      "dashed": true
+     },
+     {
+      "from": "c",
+      "to": "d"
+     }
+    ]
+   }
+  },
+  {
+   "title": "The problem: depletion",
+   "text": [
+    "Orbiting compact objects inject energy into the spike and deplete it substantially. How fast? The paper measures it with Newtonian $N$-body simulations for mass ratios:"
+   ],
+   "math": [
+    "q=\\frac{m_2}{m_1}=10^{-3}-0.7"
+   ]
+  },
+  {
+   "title": "Main result: the depletion timescale",
+   "text": [
+    "In units of the orbital period, the depletion timescale is independent of the local density and of the total mass, and scales as $q^{-2}$ for small $q$."
+   ],
+   "math": [
+    "\\frac{t_{\\rm depl}}{T_{\\rm orb}}\\propto q^{-2}\\quad(q\\ll1)"
+   ],
+   "figure": {
+    "type": "curves",
+    "caption": "Schematic of a $q^{-2}$ scaling (log-log). Not the paper's data.",
+    "xrange": [
+     0.001,
+     1
+    ],
+    "yrange": [
+     1,
+     1000000
+    ],
+    "xlog": true,
+    "ylog": true,
+    "xlabel": "mass ratio q",
+    "ylabel": "$t_{\\rm depl}/T_{\\rm orb}$ (arbitrary)",
+    "curves": [
+     {
+      "points": [
+       [
+        0.001,
+        100000.0
+       ],
+       [
+        0.003,
+        11000.0
+       ],
+       [
+        0.01,
+        1000.0
+       ],
+       [
+        0.03,
+        111
+       ],
+       [
+        0.1,
+        10
+       ],
+       [
+        0.3,
+        1.1
+       ]
+      ],
+      "label": "$q^{-2}$",
+      "labelAt": 0.003,
+      "labelY": 30000
+     }
+    ]
+   }
+  },
+  {
+   "title": "An analytic model",
+   "text": [
+    "The authors derive a simple analytical model with no fitted parameters, relating the timescale to the phase-space distribution of DM particles; it matches the simulations to roughly 10%."
+   ],
+   "figure": {
+    "type": "waves",
+    "mode": "granules",
+    "label": "Schematic: DM particles in the spike being stirred by the companion"
+   }
+  },
+  {
+   "title": "Dynamical friction and consequences",
+   "bullets": [
+    "Dynamical friction at fixed orbital radius decays exponentially, then as a power law, following one curve for all mass ratios",
+    "As depletion proceeds, friction no longer tracks the local density: a full phase-space treatment is needed",
+    "Relevant for spike survival, GW environmental signatures and anomalous period decay in low-mass X-ray binaries"
+   ]
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "How robust are Newtonian $N$-body results for relativistic inspirals?",
+    "Which GW sources (EMRIs, IMRIs) are most affected by depletion?",
+    "How does depletion change forecasts for detecting DM with LISA?",
+    "What happens with self-interacting or non-particle DM?"
+   ]
+  }
+ ]
+}

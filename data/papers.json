@@ -3947,6 +3947,12 @@
   "abstract": "We introduce a new family of observables, $\\mathrm{EEC}_n(z,\\{\\zeta_a\\})$, formed by augmenting the back-to-back energy-energy correlator $\\mathrm{EEC}_0(z)$ with $n$ additional energy measurements at fixed angular variable $\\zeta_a$. We demonstrate that $\\mathrm{EEC}_n$ obeys a $\\mathrm{SCET}_{II}$ factorization similar to that of the standard back-to-back EEC, but with a generalized soft function containing additional measurements at $\\zeta_a$. The observable $\\mathrm{EEC}_n$ is sensitive to universal nonperturbative field theory matrix elements $\\Omega_{n}(\\zeta_1,\\ldots,\\zeta_n)$ and exploiting the $z$ dependence of the ratio $\\mathrm{EEC}_n/\\mathrm{EEC}_0$ enables their extraction. The ",
   "interest": [
    "Marino"
+  ],
+  "explain": [
+   "Question: can extra energy measurements in the back-to-back EEC isolate universal nonperturbative hadronization effects?",
+   "Method: EEC_n adds n energy measurements at fixed angles; SCET_II factorization with a generalized soft function.",
+   "Result: ratio EEC_n/EEC_0 extracts matrix elements Omega_n; Omega_1, Omega_2 extracted from Pythia and Herwig.",
+   "Why it matters: a direct test of hadronization's field-theory structure and of event-generator models."
   ]
  },
  {
@@ -3990,6 +3996,12 @@
    "Strumia",
    "Fadakar",
    "Ekhterachian"
+  ],
+  "explain": [
+   "Question: how natural are strong first-order transitions whose gravitational waves LISA could see?",
+   "Method: a modified Wilson naturalness criterion applied to the Abelian Higgs model, using an effective theory for strong transitions.",
+   "Result: naturalness is progressively lost as the signal reaches LISA; a detection would fix a parameter combination precisely.",
+   "Why it matters: it quantifies the fine-tuning cost of observable GW signals from phase transitions."
   ]
  },
  {
@@ -4071,6 +4083,12 @@
   "interest": [
    "Gaggero",
    "Trincherini"
+  ],
+  "explain": [
+   "Question: how fast does an orbiting companion erode a dark matter spike around a black hole?",
+   "Method: Newtonian N-body simulations for mass ratios q = 10^-3 to 0.7, plus a parameter-free analytic model.",
+   "Result: depletion time in orbital periods is independent of density and total mass and scales as q^-2 for small q.",
+   "Why it matters: spike survival controls dark matter imprints on gravitational-wave signals."
   ]
  },
  {
@@ -4341,6 +4359,12 @@
    "Barducci",
    "Buttazzo",
    "Chaudhary"
+  ],
+  "explain": [
+   "Question: how well can multi-TeV muon colliders detect neutral long-lived particles from Higgs and heavy-scalar decays?",
+   "Method: Higgs-singlet mixing, WW fusion at 3 and 10 TeV, three LLP decays in the tracker, idealised zero background.",
+   "Result: for m_X = 10 GeV, BR(h->XX) reach about 4.1e-6 at 3 TeV and 3.0e-7 at 10 TeV.",
+   "Why it matters: shows the potential of muon colliders for light, feebly coupled hidden sectors, with idealised assumptions."
   ]
  },
  {
@@ -4409,6 +4433,12 @@
   "interest": [
    "Strumia",
    "Ekhterachian"
+  ],
+  "explain": [
+   "Context: nature has very different scales: vacuum energy, QCD, Fermi and Planck; is such a spread 'natural'?",
+   "Method: a review presenting two sharply different views on naturalness, emphasizing the role of gravity.",
+   "Result: explores proposed connections between the Fermi and Planck scales and what they imply for new physics.",
+   "Why it matters: frames how the hierarchy problems should guide model building and experimental searches."
   ]
  },
  {

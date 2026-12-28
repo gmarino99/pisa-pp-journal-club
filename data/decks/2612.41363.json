@@ -1,0 +1,159 @@
+{
+ "paper": "2612.41363",
+ "note": "Explanatory slides for the journal club. Figures marked 'schematic' are illustrations, not data from the paper.",
+ "slides": [
+  {
+   "title": "Many scales, no obvious reason",
+   "text": [
+    "Nature contains several seemingly independent mass scales, fixed by different interactions and experiments. The paper asks whether it is 'natural' for them to be so hierarchical."
+   ],
+   "figure": {
+    "type": "hierarchy",
+    "caption": "The four scales named in the abstract, in eV (approximate orders of magnitude from the abstract).",
+    "sets": [
+     {
+      "label": "Planck $M_P$"
+     },
+     {
+      "label": "Fermi $M_W$"
+     },
+     {
+      "label": "QCD $\\Lambda_{\\rm QCD}$"
+     },
+     {
+      "label": "vacuum energy"
+     }
+    ],
+    "axis": {
+     "label": "scale",
+     "range": [
+      -3,
+      28
+     ],
+     "marks": [
+      {
+       "at": -2.6,
+       "label": "2 meV"
+      },
+      {
+       "at": 8,
+       "label": "100 MeV"
+      },
+      {
+       "at": 11,
+       "label": "100 GeV"
+      },
+      {
+       "at": 28,
+       "label": "$10^{19}$ GeV"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "title": "The four scales",
+   "math": [
+    "(\\epsilon_V)^{1/4}\\sim 2.26\\times10^{-3}\\ {\\rm eV},\\quad \\Lambda_{\\rm QCD}\\sim100\\ {\\rm MeV},\\quad M_W\\sim100\\ {\\rm GeV},\\quad M_P\\sim10^{19}\\ {\\rm GeV}"
+   ],
+   "bullets": [
+    "Vacuum energy: accelerated expansion of the Universe",
+    "QCD: confinement, size of hadrons",
+    "Fermi scale: mass of the weak vector bosons",
+    "Planck: strength of gravity"
+   ]
+  },
+  {
+   "title": "The textbook hierarchy problem",
+   "text": [
+    "In a theory with a heavy scale $\\Lambda$, quantum corrections to a scalar mass are sensitive to it. 'Naturalness' asks that no delicate cancellation is needed:"
+   ],
+   "math": [
+    "\\delta m_h^2\\sim\\frac{y^2}{16\\pi^2}\\Lambda^2,\\qquad \\Delta\\sim\\frac{\\delta m_h^2}{m_h^2}"
+   ],
+   "figure": {
+    "type": "flow",
+    "uvLabel": "UV: Planck-scale physics",
+    "irLabel": "IR: Fermi scale",
+    "note": "Schematic: low-energy scales versus the UV completion."
+   }
+  },
+  {
+   "title": "Two views, one review",
+   "text": [
+    "The authors hold sharply different views on naturalness, so the review presents both perspectives."
+   ],
+   "figure": {
+    "type": "diagram",
+    "caption": "Structure of the review, as described in the abstract.",
+    "nodes": [
+     {
+      "id": "a",
+      "label": "hierarchy of\nscales",
+      "x": 15,
+      "y": 50,
+      "step": 0,
+      "accent": true
+     },
+     {
+      "id": "b",
+      "label": "view 1",
+      "x": 52,
+      "y": 22,
+      "step": 1
+     },
+     {
+      "id": "c",
+      "label": "view 2",
+      "x": 52,
+      "y": 78,
+      "step": 1
+     },
+     {
+      "id": "d",
+      "label": "role of gravity;\nFermi-Planck links",
+      "x": 88,
+      "y": 50,
+      "step": 2,
+      "accent": true
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b"
+     },
+     {
+      "from": "a",
+      "to": "c"
+     },
+     {
+      "from": "b",
+      "to": "d"
+     },
+     {
+      "from": "c",
+      "to": "d"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Gravity and the Fermi-Planck connection",
+   "bullets": [
+    "The review emphasizes the role of gravity in the hierarchy problems",
+    "It explores proposed connections between the Fermi and Planck scales",
+    "It asks whether the spread of scales points to undiscovered particles or forces"
+   ]
+  },
+  {
+   "title": "For the discussion",
+   "bullets": [
+    "Which hierarchy is the most pressing: vacuum energy, Fermi scale or QCD?",
+    "Is the absence of new physics at the LHC an argument against naturalness?",
+    "What would a non-anthropic connection between Fermi and Planck scales look like?",
+    "Can the different hierarchies be treated with a single criterion?"
+   ]
+  }
+ ]
+}
