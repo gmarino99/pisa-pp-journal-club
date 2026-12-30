@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:51Z",
+ "updated": "2026-12-30T17:03Z",
  "papers": {
   "2611.22092": {
    "up": 1,
@@ -2359,8 +2359,24 @@
    "up": 0,
    "down": 0,
    "url": "https://github.com/gmarino99/pisa-pp-journal-club/discussions/339",
-   "ncomments": 0,
-   "comments": []
+   "ncomments": 3,
+   "comments": [
+    {
+     "login": "eltonaguiar",
+     "at": "2026-12-30",
+     "text": "full session worklog posted as a comment."
+    },
+    {
+     "login": "eltonaguiar",
+     "at": "2026-12-30",
+     "text": "session worklog - full body coming in a separate comment."
+    },
+    {
+     "login": "eltonaguiar",
+     "at": "2026-12-30",
+     "text": "session worklog"
+    }
+   ]
   },
   "2612.46817": {
    "up": 0,
