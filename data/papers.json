@@ -4548,5 +4548,199 @@
   "gist": "First observation of an H-dibaryon candidate (six quarks) in kaon-induced reactions on carbon, seen as a Lambda-Lambda invariant-mass peak below the Xi-p threshold.",
   "abstract": "Understanding how quantum chromodynamics organizes multiquark systems, particularly those containing six quarks, remains a central challenge in hadron physics. The H-dibaryon, a hypothetical flavor-singlet state composed of two up, two down, and two strange quarks, remains experimentally unconfirmed. At high energies, numerous reaction channels can produce multiple strangeness and baryon combinations, making it challenging to identify a signal unique to the H-dibaryon. To address this, we employ kaon-induced reactions on carbon nuclei at 1.8 GeV$/c$, which selectively yield a single $S=-2$ system in the final state, allowing a clean measurement of the $\\Lambda\\Lambda$ invariant-mass spectrum",
   "interest": []
+ },
+ {
+  "id": "2612.45411",
+  "title": "Hunting Axions with Altermagnets",
+  "authors": "F. Millo, R. Tito D'Agnolo",
+  "area": "hep-ph",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Proposes detecting axion dark matter through its coupling to spin excitations in altermagnets, potentially reaching the QCD axion line near 1 meV.",
+  "abstract": "Axions, originally proposed to solve the strong CP problem, are a leading dark matter candidate whose weak interactions make their detection especially challenging. We propose to discover axion dark matter through its coupling to magnetic eigenexcitations in altermagnets. We discuss a proposal that leverages the large number of spins and the high characteristic resonant frequencies in altermagnets to potentially reach the QCD axion line for masses around one meV. Our setup can also probe new axion dark matter parameter space above the QCD line for masses below one meV.",
+  "interest": [
+   "Panci",
+   "Zantedeschi",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.45415",
+  "title": "Quantum gravity despite ghosts?",
+  "authors": "A. Strumia",
+  "area": "hep-th",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Argues that ghosts, including fakeons and Lee-Wick states, become problematic when degenerate with normal particles, challenging four-derivative gravity as a quantum theory.",
+  "abstract": "Four-derivative gravity is a renormalizable theory of quantum gravity, but contains a massive spin-2 ghost. We show that ghosts (classical or quantum) become problematic when degenerate with normal particles, and that this degeneracy is unavoidable in relativistic quantum field theories. We find that the problem at degeneracy is not solved by known attempts to make sense of ghosts: negative energy, indefinite norm, positivized PT norm, norm operator, Lee--Wick, fakeons. For fakeons, the open question was what happens if a collider produces one on-shell. We find that a fakeon then behaves as a Lee--Wick resonance, dynamically acquiring an arrow of time opposite to that of normal particles, wh",
+  "interest": [
+   "Strumia",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.45448",
+  "title": "Superradiant dark photon clouds around slowly spinning primordial black holes",
+  "authors": "N. P. Branco, J. G. Rosa",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Shows sub-solar-mass primordial black holes can host stable dark photon superradiant clouds even with tiny spins, opening a new link between PBHs and dark sectors.",
+  "abstract": "We show that sub-solar mass primordial black holes (PBHs) can grow cosmologically stable dark photon clouds around them through rotational superradiance, even for the sub-percent level spin parameters expected in standard PBH formation scenarios. This holds for a broad range of dark photon masses above the well-studied ultralight regime. Primordial dark photon clouds are stable against self-gravitational scattering processes and gravitational wave emission in most of the parameter space, and superradiant growth is generically not quenched by medium effects given current bounds on the kinetic mixing with the Standard Model photon. Self-interactions potentially induced by electrons, a dark Hig",
+  "interest": [
+   "Zantedeschi",
+   "Gaggero",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.45430",
+  "title": "How virtual tau leptons hide large primordial lepton flavor asymmetries",
+  "authors": "M. Ovchynnikov",
+  "area": "hep-ph",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Finds that virtual tau leptons drive neutrino flavour conversion in the early universe, so large primordial lepton flavour asymmetries can be nearly erased before BBN.",
+  "abstract": "Cosmological bounds on primordial lepton flavor asymmetries depend on how much survives until big bang nucleosynthesis (BBN). At MeV temperatures, oscillations redistribute lepton number among neutrino flavors. Electrons and positrons scatter electron neutrinos more strongly than muon and tau neutrinos, making this redistribution irreversible. We find that virtual tau leptons can dominate flavor-dependent refraction at these temperatures. For normal mass ordering, their one-loop contribution to neutrino self-refraction allows flavor conversion to prolong resonant mixing while collisions are frequent. Oscillations and collisions can nearly equalize the asymmetries, erasing most of them if the",
+  "interest": [
+   "Ekhterachian"
+  ]
+ },
+ {
+  "id": "2612.45479",
+  "title": "Bootstrapping the Froissart bound at Finite Energy",
+  "authors": "M. Correia, A. Georgoudis, A. L. Guerrieri",
+  "area": "hep-th",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Uses the S-matrix bootstrap to derive a finite-energy version of the Froissart bound and compares it with proton-proton data, showing TeV scattering is far from saturation.",
+  "abstract": "The Froissart--Martin bound has long provided the only universal constraint on the high-energy growth of total cross-sections, but its asymptotic nature has limited its use at collider energies. We use the nonperturbative S-matrix bootstrap to derive a universal finite-energy bound on an averaged total cross-section. The bound reproduces Froissart growth at high energy and determines subleading corrections: the leading correction is universal, while the first theory-dependent term is controlled by low-energy S-matrix data that can itself be bounded by the bootstrap. Comparing the finite-energy bound with proton--proton data shows that TeV-scale scattering remains far from the asymptotic {Fro",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.45588",
+  "title": "A Non-Abelian QCD Axion and CP-violating Cosmic Ribbons",
+  "authors": "I. Garcia Garcia, J. March-Russell, R. Petrossian-Byrne",
+  "area": "hep-ph",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Studies a QCD axion living on a larger manifold, giving new cosmic string species and stable 'cosmic ribbons' with distinctive cosmological signatures.",
+  "abstract": "We explore consequences of a QCD axion whose field space is part of a larger manifold characterised by non-Abelian isometries, focusing in particular on the qualitatively different spectrum of topological defects. We consider the simplest realisation, where the axion is the azimuthal angle of an $S^2$ of (pseudo-)Nambu--Goldstone bosons. Cosmic strings of the same winding come in two species, distinguished by whether their core resolves the north or south pole of the $S^2$. Depending on the UV completion, north and south strings either recombine through global monopole junctions or bind into stable dipolar strings, which we call \\emph{cosmic ribbons}. Inside the ribbons, the QCD axion is pin",
+  "interest": [
+   "Zantedeschi",
+   "Strumia",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.45733",
+  "title": "Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?",
+  "authors": "D. Jeong, J. Kim, J. Gong et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Shows self-interacting dark matter spikes cannot supply enough mass ejection to shrink supermassive black hole binaries, so they do not solve the final parsec problem.",
+  "abstract": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike. Each e-fold of hardening by three-body slingshots demands ejecting dark matter comparable to the binary mass. The spike must supply this mass per hardening time, but self-interactions replace only one spike mass per relaxation time. For example, in the hardening time predicted by Alonso-\\'Alvarez et al. [Phys. Rev. Lett. 133, 021401 (2024)], they supply under 1% of the binary mass, too little to solve the final parsec problem.",
+  "interest": [
+   "Gaggero",
+   "Duch"
+  ]
+ },
+ {
+  "id": "2612.46616",
+  "title": "A light Higgs-like dilaton at the crossroads of colliders, naturalness and baryogenesis",
+  "authors": "O. Matsedonskyi, G. Servant",
+  "area": "hep-ph",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Identifies a light dilaton window between about 30 and 130 GeV that survives collider and flavour constraints and is tied to composite Higgs naturalness and baryogenesis.",
+  "abstract": "The dilaton is a well-motivated Higgs-like scalar that can arise from the same dynamics that stabilises the electroweak scale through Higgs compositeness. As the pseudo-Nambu-Goldstone boson of spontaneously broken approximate scale invariance, the dilaton can remain light even when other new particles are beyond direct experimental reach. We demonstrate the existence of a light dilaton window -- between approximately 30 and 130~GeV -- that remains open after direct-search and flavour constraints. This experimental window overlaps with important theoretical constraints: its lower edge is compatible with radiative stability, while its upper edge is close to the maximal mass reached in perturb",
+  "interest": [
+   "Ekhterachian",
+   "Buttazzo"
+  ]
+ },
+ {
+  "id": "2612.46420",
+  "title": "Causal Onset of Kerr Black Hole Ringdown",
+  "authors": "J. Wu, Z. Pan",
+  "area": "gr-qc",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Gives a unified criterion for when the quasinormal-mode sum describing black hole ringdown converges, for both Schwarzschild and Kerr black holes.",
+  "abstract": "Black hole (BH) spectroscopy models gravitational-wave ringdown with constant-amplitude quasinormal modes (QNMs), yet a unified causal convergence criterion for Schwarzschild and Kerr BHs has been lacking. For a point particle plunging into a Kerr BH of mass $M$, we show that a dominant interior fold $u'(r_f)=0$ of the retarded time along the trajectory fixes a common onset $U_f=\\Real[u(r_f)]$. Provided the remaining prefactors are subexponential, the QNM series of every gravitational multipole converges absolutely for $u>U_f$ and diverges for $u<U_f$. As the BH spin $a\\to0^+$, the equatorial fold $r_f\\simeq(2M)^{1/3}a^{2/3}\\to0^+$ continuously recovers the Schwarzschild onset $U_f=u_S=v_S$ ",
+  "interest": [
+   "Juliano",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.46817",
+  "title": "Convexity restoration from perturbation theory",
+  "authors": "\\. Pastor-Guti\\'errez, A. Codello",
+  "area": "hep-th",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Shows that convexity of the effective potential can be recovered in one-loop perturbation theory in dimensional regularisation, and compares with functional RG results.",
+  "abstract": "The effective potential is a convex function of the field, a property that follows from its definition as a Legendre transform. Its derivation from standard perturbation theory is, however, less clear and convexity is commonly attributed to genuinely non-perturbative effects. We show how convexity can be recovered within one-loop perturbation theory in dimensional regularisation (DR), provided that the poles in all critical dimensions are summed and the beta function is RG improved. This procedure is the basis of the recently proposed functional DR scheme. We study the deep-infrared scaling of the resulting flow and compare it with results from the Functional Renormalisation Group. Between t",
+  "interest": [
+   "Fadakar"
+  ]
+ },
+ {
+  "id": "2612.47112",
+  "title": "The Five-Loop Cusp Anomalous Dimension in Planar N=4 Super Yang-Mills Theory",
+  "authors": "G. Salvatori",
+  "area": "hep-th",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Computes the five-loop cusp anomalous dimension in planar N=4 SYM directly from amplitudes, agreeing with integrability and testing the BDS ansatz.",
+  "abstract": "We compute the five-loop lightlike cusp anomalous dimension in planar N=4 SYM super Yang--Mills theory directly from the four-gluon amplitude in dimensional regularization, using a tropical subtraction scheme that we recently introduced. The result agrees with the integrability prediction, including both terms sensitive to the dressing phase. The extraction requires the finite part of the four-loop amplitude, which we compute for arbitrary Euclidean Mandelstam invariants. We verify the Bern--Dixon--Smirnov ansatz and confirm a very recent prediction by Basso for the four-gluon hard function through four loops.",
+  "interest": [
+   "Brunello"
+  ]
+ },
+ {
+  "id": "2612.46960",
+  "title": "Recent developments in Particle Flow Calorimetry - A snapshot",
+  "authors": "M. Cruz Fouz, R. P\\\"oschl",
+  "area": "hep-ex",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Reviews approaches to particle flow calorimetry, a key design principle for detectors at future colliders, based on LCWS2025 talks.",
+  "abstract": "The Particle Flow Paradigm is a driver for most if not all detector concepts for current and future colliders. There are several approaches to implement particle flow in detectors. These include a high three-dimensional segmentation or the emphasis on measuring subcomponents of jets with high precision. This article reviews briefly the status of the various approaches mainly based on material shown at the LCWS2025 in Valencia.",
+  "interest": [
+   "Barducci",
+   "Chaudhary"
+  ]
+ },
+ {
+  "id": "2612.46595",
+  "title": "Optimal Statistic for Searching for Alternative Polarizations in Pulsar Timing Arrays: Distribution and Significance",
+  "authors": "Y. Hu, J. Yu, C. Shao",
+  "area": "gr-qc",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Studies how cosmic variance limits searches for non-GR gravitational-wave polarizations in pulsar timing array data, and builds an optimal statistic.",
+  "abstract": "Pulsar timing arrays are capable of detecting nanohertz stochastic gravitational-wave backgrounds (SGWBs) and offer a direct test of gravitational-wave polarizations beyond general relativity. The spatial correlation patterns corresponding to these polarizations serve as the primary signature for identifying them within PTA data. However, even disregarding the influence of noise, the measured correlation will deviate from theoretical curves due to the cosmic variance arising from the stochastic nature of the SGWB. In this work, we investigate the significance of the frequentist approach to searching for alternative polarizations and the impact of cosmic variance upon it. We first derived the",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.46947",
+  "title": "Broadband constraints on axion-like particle dark matter from the Coma cluster radio halo and prospects for the SKA",
+  "authors": "R. Santra, S. Mitra, A. Nath",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-30",
+  "digest": "2026-12-30",
+  "gist": "Sets upper limits on the axion-like particle photon coupling for masses 0.26-55.9 micro-eV using the Coma cluster radio halo spectrum.",
+  "abstract": "We present upper limits on the axion-like particle (ALP) photon coupling $g_{a\\gamma\\gamma}$ using 23 radio flux density measurements of the Coma cluster halo spanning 30.9 MHz to 6.6 GHz, probing ALP masses of 0.26--55.9 $\\mu$eV, the widest continuous mass coverage from any single cluster to date. We model the curved synchrotron foreground with a physically motivated in-situ reacceleration spectrum and fit the full radio spectrum at each axion mass using an aperture-matched profile-likelihood analysis. At $m_a=55.9,\\mu$eV, the $2\\sigma$ upper limits are $\\simeq4.35\\times10^{-8}$ GeV$^{-1}$ for both the cosmic microwave background (CMB) alone and the CMB combined with the extragalactic radio",
+  "interest": [
+   "Gaggero",
+   "Panci"
+  ]
  }
 ]
