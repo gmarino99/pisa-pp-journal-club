@@ -4742,5 +4742,190 @@
    "Gaggero",
    "Panci"
   ]
+ },
+ {
+  "id": "2612.48773",
+  "title": "Flavour Signatures of Axion-like Particles at FCC-$ee$",
+  "authors": "T. Biswas",
+  "area": "hep-ph",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Searches for heavy axion-like particles decaying to b, c and s quarks at FCC-ee, reconstructing the ALP mass from the recoiling system and tagging jet flavour. Covers masses up to 100 GeV.",
+  "abstract": "Rare meson and quarkonium decays probe the couplings of axion-like particles (ALPs) to quarks for ALP masses up to about 10 GeV. For heavier ALPs these couplings remain largely untested, since light hadronic resonances are hard to isolate at hadron colliders. We show that the FCC-ee can explore this regime. We exploit ALP production through its electroweak couplings, in association with a photon, a $Z$ boson or an $e^+e^-$ pair. From the system that recoils against the ALP, we reconstruct its mass without reference to its decay products. We then tag the flavour of the jets from its decay and thus distinguish the decays into bottom, charm and strange quarks. We study ALP masses up to 100 GeV,",
+  "interest": [
+   "Buttazzo",
+   "Barducci"
+  ]
+ },
+ {
+  "id": "2612.48922",
+  "title": "Lepton Number Violation in the Type-II Seesaw Model at a Muon Collider",
+  "authors": "K. S. Babu, R. Kumar Barman, D. Gon\\c{c}alves",
+  "area": "hep-ph",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Studies lepton-number-violating signals of doubly charged scalars in the type-II seesaw at a 10 TeV muon collider. The same-sign lepton plus same-sign W final state gives a clean probe of Majorana neutrinos.",
+  "abstract": "The observation of lepton number violation (LNV) by two units at colliders would provide compelling evidence for the Majorana nature of neutrinos. In the type-II seesaw model for neutrino mass generation, however, the four-lepton and four-$W$ channels that drive the current LHC searches for doubly charged scalars conserve lepton number. We investigate the prospects for probing LNV at a $\\sqrt{s}=10~\\mathrm{TeV}$ muon collider through the process $\\mu^+\\mu^-\\to\\delta^{++}\\delta^{--}\\to \\ell^\\pm\\ell^{\\prime\\pm}+\\mathrm{jets}$, where one scalar decays into same-sign leptons and the other into same-sign $W$ bosons, both decaying hadronically. This final state carries two units of lepton number a",
+  "interest": [
+   "Barducci",
+   "Buttazzo"
+  ]
+ },
+ {
+  "id": "2612.49064",
+  "title": "Gravitational waves from phase transitions: what can simulations teach us?",
+  "authors": "J. P. Garc\\'es, M. Hager, D. J. Weir",
+  "area": "hep-ph",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Lecture notes on Monte Carlo and real-time simulations of first-order phase transitions, bubble walls and the resulting gravitational waves, with a view to LISA.",
+  "abstract": "These lecture notes are based on a four-day lecture series (originally titled \"Primordial sources of gravitational waves: what can simulations teach us?\") given by David J. Weir at the 56th Heidelberg Physics Graduate Days and written by Juan P. Garc\\'es and Maya Hager. We first discuss how to determine the dynamics of phase transitions using Monte Carlo simulations, and then how to describe the evolution of bubble walls and the associated gravitational wave production via \"real-time\" simulations. In addition, recent results on the production of gravitational waves sourced by first-order phase transitions are discussed, as well as specifics of the upcoming LISA experiment and the correspondi",
+  "interest": [
+   "Strumia",
+   "Fadakar"
+  ]
+ },
+ {
+  "id": "2612.48187",
+  "title": "Xenon Recoil Spectra from Anapole Dark Matter: Mass and Halo Dependence",
+  "authors": "J. Gamboa, F. Mendez, N. Arellano",
+  "area": "hep-ph",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Computes xenon recoil spectra for Majorana dark matter with axial coupling to a kinetically mixed dark photon. Shows how the spectral features depend on dark-sector masses and halo speed distribution.",
+  "abstract": "We investigate xenon nuclear recoils induced by Majorana dark matter coupled axially to a massive dark photon kinetically mixed with the electromagnetic field. Using isotope-resolved nuclear responses, we examine the dependence of the recoil spectrum on both dark-sector masses and the incident speed distribution. For the reference masses $m_\\chi=300$ GeV and $M=0.3$ GeV, the minimum and secondary maximum occur at 92.92 and 166.86 keV, respectively, for the phenomenological speed distribution. Throughout the 899 sampled mass pairs within $200\\leq m_\\chi/\\mathrm{GeV}\\leq500$ and $0.3\\leq M/\\mathrm{GeV}\\leq3$, the minimum remains between 90.42 and 93.22 keV. The non-monotonic structure persists",
+  "interest": [
+   "Di Lecce",
+   "Panci"
+  ]
+ },
+ {
+  "id": "2612.47840",
+  "title": "Primordial Black Holes and Antimatter in the Universe and Milky Way",
+  "authors": "A. D. Dolgov",
+  "area": "hep-ph",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Review of the possible existence of antimatter in the universe, how large-scale charge asymmetry could arise, and the predicted antimatter content of the Milky Way with its observational checks.",
+  "abstract": "Possible existence of antimatter in the universe is considered. The necessary conditions for generation of charge asymmetry at cosmologically large scales are analyzed. The problems of domain walls and spontaneous symmetry breaking are described. The prediction of a considerable amount of antimatter in the Milky Way and its observational confirmations are discussed.",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.49138",
+  "title": "UNICA: Bootstrapping Feynman Integrals from Differential Equations",
+  "authors": "J. M. Henn",
+  "area": "hep-ph",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Presents UNICA, an algorithm that fixes boundary constants of Feynman-integral differential equations from singular-point exponents, tested on nonplanar three-loop integrals. Often faster than AMFlow.",
+  "abstract": "Differential equations fix the kinematic dependence of Feynman integrals but leave boundary constants free. Computing these is a bottleneck. Our algorithm, UNICA, obtains them from the exponents allowed at singular points. No canonical basis is needed. For 245 new nonplanar three-loop integrals for vector-boson pair production, one line fixes all but the normalization; analyticity alone leaves 33 constants. We also treat two-loop integrals with six particles and with two masses. In most tests UNICA is faster than AMFlow, and much faster for known equations.",
+  "interest": [
+   "Brunello"
+  ]
+ },
+ {
+  "id": "2612.47222",
+  "title": "Bootstrapping BFSS at finite and infinite $N$",
+  "authors": "K. Bajaj, V. Dommes, H. W. Lin, et al.",
+  "area": "hep-th",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Applies the quantum matrix bootstrap to the BFSS matrix model at finite and infinite N, obtaining islands and a peninsula of allowed correlators and precise bounds on multi-trace operators.",
+  "abstract": "We develop the quantum matrix bootstrap for the BFSS matrix model with gauge group SU($N$). We study the ground state of the model at both finite and infinite $N$. For $N=2$ and $N=3$ we find an island in the allowed region of simple correlation functions. At higher levels in the bootstrap, these islands shrink rapidly, giving precise determinations of expectation values of multi-trace operators. At infinite $N$, we find a peninsula up to level 13 and argue that the peninsula persists at arbitrary level due to the Coulomb branch of the model. To achieve bounds at these levels, we find it essential to systematize the necessary group theory. At infinite $N$ we also study the adjoint gaps as a ",
+  "interest": [
+   "Vichi"
+  ]
+ },
+ {
+  "id": "2612.47298",
+  "title": "Lepton Flavor Universality tests in tree-level b-hadron decays at LHCb",
+  "authors": "A. Hicheur",
+  "area": "hep-ex",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Report on lepton flavour universality tests with tree-level semileptonic b-hadron decays at LHCb: current state of the art and mid- to long-term prospects.",
+  "abstract": "In the Standard Model of particle physics, the three lepton flavors couple equally to the electroweak gauge bosons. This feature is exploited to probe any deviation from this behavior through the measurement of ratios of branching fractions of decays involving different lepton families. Though challenging to reconstruct, tree-level b-hadron decays to semileptonic final states are abundant at LHCb and are thus a privileged ground for such studies. This report presents the state of the art of these measurements as well as the expected prospects in the mid to long terms.",
+  "interest": [
+   "Korajac"
+  ]
+ },
+ {
+  "id": "2612.47718",
+  "title": "Stable computation of black-hole ringdown across exceptional points with the Riesz projector",
+  "authors": "O. Morikawa, T. Hirose, S. Ogawa",
+  "area": "gr-qc",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Shows that black-hole ringdown contributions from a pair of quasinormal modes near an exceptional point can be computed stably with a Riesz projector, extending black-hole spectroscopy to spectral subspaces.",
+  "abstract": "Near an exceptional point (EP), two black-hole quasinormal modes (QNMs) become almost linearly dependent: their contributions to ringdown are large and nearly cancel each other, and a mode-by-mode calculation becomes numerically unstable. This raises the question of whether black-hole spectroscopy can be extended from individual QNMs to spectral subspaces. We show that the contribution of such a pair can be computed stably as a whole with the Riesz projector of the complex-scaled resolvent, without resolving either mode. At a previously studied avoided crossing of a $\\mathrm{sech}^2$ perturbation of the Regge--Wheeler potential, the half-splitting of the squared frequencies is $|\\Delta|M^2\\s",
+  "interest": [
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.48853",
+  "title": "PTA-informed predictions of new physics at higher frequencies",
+  "authors": "J. M. Wachter, M. C. Lombardo",
+  "area": "gr-qc",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Shows that priors informed by NANOGrav 15-year data improve reconstruction of higher-frequency gravitational-wave backgrounds from cosmic strings, domain walls and phase transitions in the LISA band.",
+  "abstract": "We show how using prior distributions informed by pulsar timing array datasets enables more accurate reconstructions of gravitational-wave backgrounds (GWBs) produced by new physics sources at higher frequencies. Informed priors allow us to break degeneracies in the reconstructed parameter-space, so long as the injected parameters are reasonably near to the most-likely region of the prior distributions and the resulting signal is above the instrumental noise floor. We apply this technique to forecasts of GWBs from stable cosmic strings, collapsing domain walls, and first-order phase transitions, using public NANOGrav 15-year datasets, as seen in the LISA band. Domain walls illustrate how inf",
+  "interest": [
+   "Marino",
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.47981",
+  "title": "The high-energy neutrino halo of the Sun",
+  "authors": "S. Chan Park (Yonsei, KIAS)",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Calculates the high-energy neutrino halo around the Sun from cosmic rays hitting coronal gas, wind protons and fusion neutrinos. Gives its spectrum and angular profile.",
+  "abstract": "Cosmic rays colliding with coronal gas, solar wind protons, and solar fusion neutrinos produce a high-energy neutrino halo around the Sun. We calculate its spectrum and angular profile. The densities of wind protons and fusion neutrinos fall as $r^{-2}$ with distance $r$ from the solar center. Both components therefore have a surface brightness that falls approximately as $1/\\theta$ with angular separation $\\theta$ from the Sun. At neutrino energy $E=1$ TeV, the corona and wind yield an energy flux per logarithmic interval of $E^2\\Phi=(0.3-2.6)\\times10^{-14}~{\\rm GeV~cm^{-2}~s^{-1}}$, depending on the coronal density. Here $\\Phi$ is the differential $\\nu_\\mu+\\bar{\\nu}_\\mu$ flux integrated fr",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.48000",
+  "title": "Can residual extinction explain the SH0ES--Planck discrepancy?",
+  "authors": "Y. Mu, Z. Miao, Z. Zhou, et al.",
+  "area": "astro-ph.CO",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Tests with Pantheon+ and SH0ES simulations whether residual dust extinction can explain the Hubble tension. Finds that host-environment differences are unlikely to produce the needed bias.",
+  "abstract": "We test whether residual extinction can explain the historical discrepancy between the Planck and SH0ES estimates of the Hubble constant $H_0$, 67.4 and 73.0 km s$^{-1}$ Mpc$^{-1}$, respectively. Dust can bias $H_0$ high if calibrating Type Ia supernovae suffer more residual extinction than Hubble-flow supernovae. Using simulations of the Pantheon+ and SH0ES distance ladder, we investigate whether differences in host environment can produce the required bias. Compact clouds of large dust grains can dim individual supernovae with little reddening and no detectable light echo. However, most Hubble-flow supernovae occupy environments similar to those of the calibrators, so their dimming largely",
+  "interest": []
+ },
+ {
+  "id": "2612.48878",
+  "title": "Flavor composition and the two-point energy-correlator peak in proton-proton collisions from 200 GeV to 13 TeV",
+  "authors": "R. Esha",
+  "area": "nucl-ex",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Using Pythia 8, studies how jet quark/gluon fractions shift the peak of the two-point energy correlator in proton-proton collisions at 200 GeV and 13 TeV.",
+  "abstract": "The effect of jet flavor composition on the peak of the two-point energy correlator is studied in Pythia 8 simulations of proton-proton collisions at 200 GeV and 13 TeV. After underlying-event subtraction, the jet transverse momentum spectra are matched and the quark fractions are exchanged between the two energies. For 15-20 GeV jets, the change in quark fraction accounts for 61% of the inclusive peak shift under ancestry labeling and 46% under nearest-parton matching, averaged over all exchange orders. The difference in attribution for the same inclusive shift persists with a common tune and decreases when unlabeled jets are grouped with gluons. In a separate dijet study, quark fractions i",
+  "interest": [
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.48569",
+  "title": "Limits on Detecting Hellings-Downs Correlations with Gamma-Ray Pulsars",
+  "authors": "J. Zhang, Y. Zhang, R. Duan",
+  "area": "astro-ph.HE",
+  "announced": "2026-12-31",
+  "digest": "2026-12-31",
+  "gist": "Assesses whether Fermi-LAT gamma-ray pulsar timing could detect Hellings-Downs correlations from the nanohertz gravitational-wave background. Sets a strain limit and finds low detection power.",
+  "abstract": "Can gamma rays reveal Hellings-Downs correlations? Timing 24 pulsars with Fermi for 18.1 yr sets a 95% credible upper limit on strain $A<3.53\\times10^{-15}$ at $1 \\mathrm{yr}^{-1}$ for $h_c\\propto f^{-2/3}$ and $\\log_{10}A$ uniform on $[-20,-10]$. We simulate an isotropic Gaussian gravitational-wave background on the first 12 harmonics at $A=3.1\\times10^{-15}$, the upper end of the NANOGrav 15 yr 90% interval. With known timing, a quadratic test finds the pattern in 19.47% of trials and gives 5% false alarms for independent signals of equal power. At this rate, no phase test exceeds 30.85% power.",
+  "interest": [
+   "Marino"
+  ]
  }
 ]
