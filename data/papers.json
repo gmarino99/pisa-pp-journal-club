@@ -4927,5 +4927,191 @@
   "interest": [
    "Marino"
   ]
+ },
+ {
+  "id": "2612.49173",
+  "title": "The thermal QCD transition as a function of quark masses",
+  "authors": "O. Philipsen",
+  "area": "hep-ph",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Reviews how the QCD phase structure changes with quark masses, interpolating between the massless and static limits. Useful context for the nature of the thermal QCD transition.",
+  "abstract": "When hadronic matter is heated and/or compressed, its properties and dynamics change according to the effective realisation of the approximate global symmetries of QCD. The corresponding phase diagram in temperature and baryo-chemical potential specifies under which conditions such changes take place, and whether they proceed via phase transitions. Exact global symmetries exist in the opposite limits of either massless or static quarks only, where non-analytic phase transitions must occur associated with their spontaneous breaking or restoration. Theoretical determinations of the QCD phase structure for variable quark masses can interpolate between these situations, and thus infer how physic",
+  "interest": []
+ },
+ {
+  "id": "2612.50936",
+  "title": "Topological Freeze-in of Dark Matter",
+  "authors": "B. Das, S. Mukherjee, J. Unwin",
+  "area": "hep-ph",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Proposes UV freeze-in of dark matter through a topological portal: a confining dark sector whose conserved Skyrme current is gauged and kinetically mixed with hypercharge.",
+  "abstract": "A confining dark sector can carry an exactly conserved topological `Skyrme' current which measures dark baryon number. Gauging the Skyrme current gives rise to the topological portal, and the dark sector can be connected to the Standard Model via kinetic mixing of the $Z'$ with the hypercharge gauge boson, leading to a mass dimension seven portal operator of the form $Z'\\partial \\chi\\partial \\chi\\partial \\chi$. We highlight that such an operator construction is ideal for realizing a high-dimensional UV freeze-in scenario, which we call topological freeze-in. If the mass of the $Z'$ mediator is sufficiently large compared to the highest temperature of the Standard Model thermal bath ($m_{Z'}\\",
+  "interest": [
+   "Duch",
+   "Zantedeschi"
+  ]
+ },
+ {
+  "id": "2612.50169",
+  "title": "High-energy xenon recoils from thermal Majorana dark matter in the muon portal",
+  "authors": "D. Huang, J. Wu, C. Geng",
+  "area": "hep-ph",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Suggests thermal Majorana dark matter coupled to muons could explain the 248 keV nuclear-recoil candidate in LUX-ZEPLIN while giving few low-energy recoils.",
+  "abstract": "The LUX-ZEPLIN experiment has reported a nuclear recoil candidate at 248 keV. We show that thermal Majorana dark matter coupled to muons can account for it while producing very few recoils at low energies. Two Majorana fermions interact with the photon through loops of a muon and a charged scalar. They couple to muons with equal strength and form a pseudo-Dirac state, so that an approximate dark charge protects their small mass splitting of about 300 keV. Elastic scattering through one photon is weak, because a Majorana fermion has only an anapole moment. The transition to the heavier fermion has a charge radius that couples to the whole nucleus, and the energy it requires shifts the recoils",
+  "interest": [
+   "Di Lecce",
+   "Strumia",
+   "Marino"
+  ]
+ },
+ {
+  "id": "2612.51057",
+  "title": "Neutrino-Dark Matter Interactions in Spikes: Matter Potential, Flavor Composition, and Neutrino Mass",
+  "authors": "K. Babu, S. Bonthu, P. Dev et al.",
+  "area": "hep-ph",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Computes how neutrinos crossing dark matter spikes around AGN black holes get a matter potential and flavour change, and derives constraints on dark-sector Yukawa couplings.",
+  "abstract": "Coherent forward scattering of neutrinos propagating in a dark matter (DM) background can modify their flavor composition. This effect can be large for high-energy neutrinos from active galactic nuclei, which cross the dense DM spike expected around the central black hole. We derive general expressions for the neutrino matter potential and DM-dependent neutrino mass for the case of fermion, scalar and vector DM with an isotropic momentum distribution, interacting with spin-$(0,\\, \\frac{1}{2},\\, 1)$ messengers. We then focus on Yukawa interactions of neutrinos with a dark sector consisting of a complex scalar and a Dirac fermion, with the lighter of the two identified as the DM. We constrain ",
+  "interest": [
+   "Gaggero",
+   "Duch"
+  ]
+ },
+ {
+  "id": "2612.50329",
+  "title": "Looking for the unexpected in Higgs decays: a signal-agnostic machine-learning search for exotic Higgs decays at FCC-ee",
+  "authors": "R. Sahu",
+  "area": "hep-ph",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Proposes a signal-agnostic machine-learning search for exotic Higgs decays in recoil-tagged ZH events at FCC-ee, as a calibrated counting test.",
+  "abstract": "At a future electron-positron Higgs factory such as FCC-ee, Higgs bosons produced together with a Z boson that decays into electrons or muons can be identified from the recoil mass alone, whatever the Higgs boson decays into. These events form an unbiased sample of Higgs decays, in which new physics could appear as rare exotic decays. Studies so far have searched for one exotic final state at a time. We propose and study a search that does not assume what the signal looks like. A classifier is trained to distinguish the tagged Higgs decays from a simulated Standard Model reference, without signal labels, and its output is turned into a calibrated counting test. With the full FCC-ee luminosit",
+  "interest": [
+   "Buttazzo",
+   "Barducci",
+   "Chaudhary"
+  ]
+ },
+ {
+  "id": "2612.51087",
+  "title": "TASI Lectures on the S-Matrix Bootstrap and Applications to QCD",
+  "authors": "A. Guerrieri",
+  "area": "hep-th",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Lecture notes on the nonperturbative S-matrix bootstrap in four dimensions, with applications to pion scattering and the Froissart bound. Includes exercises.",
+  "abstract": "These lectures introduce the nonperturbative S-matrix bootstrap in four dimensions. Starting from causality, crossing symmetry and unitarity, we show how these principles bound the low-energy interactions of a massive scalar particle, and we construct numerically the amplitudes at the boundary of the allowed region. We then read their physics: bound states, virtual states, resonances and Regge trajectories. Two applications to the strong interactions follow: $\\pi\\pi$ scattering, where the bootstrap is combined with chiral symmetry and experimental data, and the growth of the total cross-section at high energy, where it leads to the Froissart bound and beyond. The notes include exercises with",
+  "interest": [
+   "Vichi",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.50618",
+  "title": "Line and surface defects in the interacting $\\mathrm{O}(N)$ model at finite temperature",
+  "authors": "Y. Li, H. Nakayama, T. Nishioka",
+  "area": "hep-th",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Computes thermal one-point functions for line and surface defects in the O(N) model in 4-epsilon dimensions, showing how defects affect bulk operators at finite temperature.",
+  "abstract": "We consider the interacting $\\mathrm{O}(N)$ model with a line defect or a surface defect in $d=4-\\epsilon$ dimensions. The model has non-trivial fixed points for both the bulk and defect couplings, where it becomes a defect conformal field theory (DCFT). We place these DCFTs on the thermal manifold $\\mathbb{S}^1 \\times \\mathbb{R}^{d-1}$, and calculate the thermal one-point functions of the bulk and defect operators to order $\\epsilon$. To this end, we remove the infrared divergences by resummation and resolve the mixing of the defect operators. In the high-temperature limit, the defect-induced parts of the bulk one-point functions decay exponentially as the distance to the defect increases, ",
+  "interest": [
+   "Vichi",
+   "Fadakar"
+  ]
+ },
+ {
+  "id": "2612.49402",
+  "title": "The classical five-point gravitational amplitude at four loops in multi-Regge kinematics",
+  "authors": "V. Del Duca, M. Long",
+  "area": "hep-th",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Computes the classical five-point gravitational amplitude at four loops in multi-Regge kinematics, using canonical differential equations and single-valued polylogarithms.",
+  "abstract": "We compute the classical leading-logarithmic amplitude for two massive bodies that scatter and emit one graviton in multi-Regge kinematics at four loops, order $G^{11/2}$. The integrand follows from the shock-wave formulation of the high-energy limit, including the terms that share the classical powers of $\\hbar$. The integrals depend on two ratios of transverse invariants. A canonical basis is constructed from an analysis of the integrands. The solution of the canonical differential equations is expressed in single-valued polylogarithms, with boundary data fixed by single-valuedness and regularity in the transverse plane, up to one product of bubbles. The amplitude, given through $\\mathcal ",
+  "interest": [
+   "Brunello"
+  ]
+ },
+ {
+  "id": "2612.49756",
+  "title": "A Biorthogonal Pseudospectral Approach to Green's Function Reconstruction for Late-Time Tails",
+  "authors": "Y. Hyun, M. Park",
+  "area": "gr-qc",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Recovers the continuum spectral measure behind Price-law late-time tails of Schwarzschild perturbations from pseudospectral eigenpairs, clarifying what the discrete data encode.",
+  "abstract": "We reconstruct the physically normalized continuum branch-cut spectral measure of scalar Schwarzschild perturbations from discrete Chebyshev pseudospectral eigenpairs. Previous studies have demonstrated that discrete pole sums can reproduce Price-law tails for prescribed initial data over resolved time intervals. These time-domain results, however, do not establish whether the eigenpairs encode the underlying two-point spectral measure. We show that this spectral information can be recovered even when the spatial factors of the original eigenpairs do not accurately satisfy the continuous radial equation. We identify the finite-resolution effects that obscure this information, including endpo",
+  "interest": [
+   "Juliano",
+   "Trincherini"
+  ]
+ },
+ {
+  "id": "2612.49271",
+  "title": "From MeV to PeV: supernova remnants across the gamma-ray sky",
+  "authors": "M. Lemoine-Goumard",
+  "area": "astro-ph.HE",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Reviews recent gamma-ray observations of supernova remnants, from GeV to ultra-high energies, and what they say about Galactic cosmic-ray acceleration and escape. Outlook for CTAO.",
+  "abstract": "Recent advances in gamma-ray astronomy offer new perspectives on the role of supernova remnants (SNRs) in the acceleration of Galactic cosmic rays (CRs). Spatially resolved observations and the extension of gamma-ray measurements to ultra-high energies provide complementary constraints on particle acceleration and transport throughout SNR evolution, revealing environments where different particle populations and acceleration sites coexist. Searches for escaped CRs also open new avenues for identifying other classes of accelerators, while novae allow us to probe shock acceleration in real time. We review these developments and discuss how CTAO, in synergy with other observatories, will advanc",
+  "interest": [
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.50136",
+  "title": "Relaxation-Driven Evolution of Gravitational-Wave Capture Kernels in Primordial Black Hole Clusters",
+  "authors": "S. Li, Y. Liang, J. Tao, M. Zhu",
+  "area": "gr-qc",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Models mass segregation and hierarchical mergers in primordial black hole clusters. The evolving capture rate gives a gravitational-wave background with higher amplitude and lower peak frequency.",
+  "abstract": "In isolated clusters of primordial black holes (PBHs), two-body relaxation reshapes the joint distribution of binary component masses. We couple a multimass Fokker--Planck model to a Smoluchowski solver to link mass segregation to hierarchical mergers and quantify how relaxation drives the evolution of the gravitational-wave capture kernel. In clusters with pronounced mass segregation, the evolving kernel predicts substantially more captures of massive pairs than a kernel frozen at cluster formation. Although fewer captures of light pairs partly offset this increase in the total count, the resulting stochastic gravitational-wave background peaks at a higher amplitude and a lower frequency.",
+  "interest": [
+   "Zantedeschi",
+   "Gaggero"
+  ]
+ },
+ {
+  "id": "2612.49415",
+  "title": "WI2easy 2.0: Mathematica and Fortran programs for the primordial spectrum of warm inflation",
+  "authors": "G. Rodrigues, R. Ramos",
+  "area": "astro-ph.CO",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Releases WI2easy 2.0, Mathematica and Fortran codes that compute the primordial curvature spectrum of warm inflation for general potentials and dissipation coefficients.",
+  "abstract": "In warm inflation the inflaton dissipates energy into a radiation bath while the universe expands. When the dissipation coefficient depends on the temperature, the inflaton and radiation perturbations are coupled, and the curvature spectrum has to be computed numerically for each model. We present the second release of WI2easy, which does this for any single-field potential and any dissipation coefficient which can be a function of temperature and/or inflaton field amplitude. This release has two programs that solve the same equations, offer the same options and write the same files: a Mathematica package, designed for ease of use, and a Fortran program with OpenMP and an optional graphical ",
+  "interest": [
+   "Strumia"
+  ]
+ },
+ {
+  "id": "2612.50954",
+  "title": "Improved $\\Lambda_b \\to p$ and $\\Lambda_b \\to \\Lambda_c$ form factors from lattice QCD and application to $|V_{ub}/V_{cb}|$ and $R(\\Lambda_c)$",
+  "authors": "S. Meinel",
+  "area": "hep-lat",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "New lattice-QCD form factors for Lambda_b to p and Lambda_b to Lambda_c decays, with more ensembles, for a determination of |V_ub|/|V_cb|.",
+  "abstract": "I present new lattice-QCD determinations of the $\\Lambda_b \\to p$ and $\\Lambda_b \\to \\Lambda_c$ vector and axial-vector form factors, based on RBC/UKQCD gauge configurations with 2+1 flavors of domain-wall fermions. Compared to the work published in 2015, the new calculations include three additional ensembles (one with an approximately physical pion mass, one with a finer lattice spacing, and one with another volume) and use only unitary light-quark masses with large $m_\\pi L$. Further improvements include a more accurate tuning of the charm and bottom anisotropic clover action parameters, the use of model averaging in the correlation-function-ratio fits, and the use of Gopal-Gubernari $z$-",
+  "interest": []
+ },
+ {
+  "id": "2612.49827",
+  "title": "Empirical mass--spin structure of individual merging black holes in GWTC-5.0",
+  "authors": "Y. Gong, Z. Cao",
+  "area": "astro-ph.HE",
+  "announced": "2027-01-01",
+  "digest": "2027-01-01",
+  "gist": "Clusters masses and spins of 554 black holes from GWTC-5.0 and finds a bimodal mass-spin density peaking near 9 and 32 solar masses.",
+  "abstract": "The masses and spins of merging black holes (BHs) encode their formation histories across isolated binary evolution and dynamical assembly. With hundreds of detections available, empirical clustering offers a direct view of the data alongside hierarchical population modeling. We analyze 554 individual BHs above 3 $M_\\odot$ across 281 events in the cumulative Gravitational-Wave Transient Catalog (GWTC-5.0). We fit full-covariance Gaussian mixtures to posterior medians in $\\log_{10}M$, aligned spin $a_z$, and in-plane spin magnitude $a_\\perp$. Event-grouped cross-validation selects $K=4$ components, yet the 3D density is bimodal, peaking at 9.2 and 32.1 $M_\\odot$ with a deep valley at 14.5 $M_",
+  "interest": []
  }
 ]
